@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T06:42:09.112235+00:00",
-  "generated_human": "2026-11-30 06:42 UTC",
+  "generated_at": "2026-12-01T01:17:40.893382+00:00",
+  "generated_human": "2026-12-01 01:17 UTC",
   "demo": false,
   "items": [
     {
@@ -216,12 +216,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110084598",
+      "id": "FCC ECFS:26110084600",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Notice",
       "title": "Correctional Leaders Association: NOTICE OF EXPARTE (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110084598/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110084600/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-11-13",
@@ -241,8 +241,8 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-11-27T20:47:14.591278+00:00",
-      "is_new": false
+      "first_seen": "2026-12-01T01:17:40.893382+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110084611",
@@ -340,35 +340,6 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110084404",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Notice",
-      "title": "GPS Innovation Alliance: NOTICE OF EXPARTE (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110084404/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-11-12",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-11-12T23:16:51.136954+00:00",
-      "is_new": false
-    },
-    {
       "id": "FCC ECFS:26110084412",
       "source": "FCC ECFS",
       "category": "regulatory",
@@ -398,35 +369,32 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110084211",
+      "id": "FCC ECFS:26110084404",
       "source": "FCC ECFS",
       "category": "regulatory",
-      "type": "Comment",
-      "title": "Haris M Islam: COMMENT (FCC 26-22)",
-      "url": "https://www.fcc.gov/ecfs/search/search-filings/filing/26110084211",
+      "type": "Notice",
+      "title": "GPS Innovation Alliance: NOTICE OF EXPARTE (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110084404/1",
       "agency": "FCC",
-      "identifier": "FCC 26-22",
-      "date": "2026-11-09",
+      "identifier": "FCC 26-74",
+      "date": "2026-11-12",
       "deadline": null,
-      "summary": "I strongly oppose the proposed FCC ban on DJI drones and urge the Commission to reject this overreach. DJI products are the industry standard for small businesses, farmers, public safety agencies, and hobbyists across the United States. Fire departments, search-and-rescue teams, and law enforcement rely on these drones because they are reliable, affordable, and easy to deploy—banning them would cr",
+      "summary": "",
       "score": 80,
       "domains": [
         "air",
+        "spectrum",
         "supply-chain"
       ],
-      "matched_terms": [
-        "dji",
-        "public safety",
-        "26-22"
-      ],
+      "matched_terms": [],
       "watchlist": {
-        "key": "et-26-22",
-        "label": "ET 26-22 / DA-26-592 (DJI Security Assessment — comment by Aug 28, 2026)"
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
       },
       "extra": {
-        "proceeding": "26-22"
+        "proceeding": "26-74"
       },
-      "first_seen": "2026-11-10T01:17:41.671836+00:00",
+      "first_seen": "2026-11-12T23:16:51.136954+00:00",
       "is_new": false
     },
     {
@@ -450,6 +418,38 @@
         "drone",
         "part 107",
         "dji",
+        "26-22"
+      ],
+      "watchlist": {
+        "key": "et-26-22",
+        "label": "ET 26-22 / DA-26-592 (DJI Security Assessment — comment by Aug 28, 2026)"
+      },
+      "extra": {
+        "proceeding": "26-22"
+      },
+      "first_seen": "2026-11-10T01:17:41.671836+00:00",
+      "is_new": false
+    },
+    {
+      "id": "FCC ECFS:26110084211",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Haris M Islam: COMMENT (FCC 26-22)",
+      "url": "https://www.fcc.gov/ecfs/search/search-filings/filing/26110084211",
+      "agency": "FCC",
+      "identifier": "FCC 26-22",
+      "date": "2026-11-09",
+      "deadline": null,
+      "summary": "I strongly oppose the proposed FCC ban on DJI drones and urge the Commission to reject this overreach. DJI products are the industry standard for small businesses, farmers, public safety agencies, and hobbyists across the United States. Fire departments, search-and-rescue teams, and law enforcement rely on these drones because they are reliable, affordable, and easy to deploy—banning them would cr",
+      "score": 80,
+      "domains": [
+        "air",
+        "supply-chain"
+      ],
+      "matched_terms": [
+        "dji",
+        "public safety",
         "26-22"
       ],
       "watchlist": {
@@ -670,7 +670,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-11-30T06:42:09.112235+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083243",
@@ -699,7 +699,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-11-30T06:42:09.112235+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2075,6 +2075,36 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-4558-1629",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
+      "agency": "FAA",
+      "identifier": "FAA-2026-4558",
+      "date": "2026-08-06",
+      "deadline": null,
+      "summary": "Comment from Karin L",
+      "score": 80,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "faa-2026-4558"
+      ],
+      "watchlist": {
+        "key": "section-2209",
+        "label": "Section 2209 (Critical Infrastructure UAS Restrictions)"
+      },
+      "extra": {
+        "docket_total_comments": 1669
+      },
+      "first_seen": "2026-12-01T01:17:40.893382+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-15659",
       "source": "Federal Register",
       "category": "regulatory",
@@ -2110,6 +2140,37 @@
       },
       "first_seen": "2026-08-01T08:23:41.032699+00:00",
       "is_new": false
+    },
+    {
+      "id": "Regulations.gov:FAA-2025-1908-3964",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Comment on Normalizing Unmanned Aircraft Systems Beyond Visual Line of Sight Operations: Comment from Vertical Aviation International (VAI)",
+      "url": "https://www.regulations.gov/comment/FAA-2025-1908-3964",
+      "agency": "FAA",
+      "identifier": "FAA-2025-1908",
+      "date": "2026-07-10",
+      "deadline": null,
+      "summary": "Comment from Vertical Aviation International (VAI)",
+      "score": 80,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "beyond visual line of sight",
+        "faa-2025-1908"
+      ],
+      "watchlist": {
+        "key": "bvlos-part-108",
+        "label": "BVLOS / Part 108 NPRM"
+      },
+      "extra": {
+        "docket_total_comments": 3929
+      },
+      "first_seen": "2026-12-01T01:17:40.893382+00:00",
+      "is_new": true
     },
     {
       "id": "Congress.gov:119-hr-8870",
@@ -2228,6 +2289,39 @@
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
       "is_new": false
+    },
+    {
+      "id": "Regulations.gov:BIS-2025-0059-0143",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Comment on Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Unmanned Aircraft Systems (UAS) and Their Parts and Components: Red Cat Holdings. 08/05/2025",
+      "url": "https://www.regulations.gov/comment/BIS-2025-0059-0143",
+      "agency": "BIS",
+      "identifier": "BIS-2025-0059",
+      "date": "2025-08-08",
+      "deadline": null,
+      "summary": "Red Cat Holdings. 08/05/2025",
+      "score": 80,
+      "domains": [
+        "air",
+        "supply-chain"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "uas",
+        "section 232",
+        "bis-2025-0059"
+      ],
+      "watchlist": {
+        "key": "commerce-icts-232",
+        "label": "Commerce ICTS / Section 232 (UAS supply chain)"
+      },
+      "extra": {
+        "docket_total_comments": 196
+      },
+      "first_seen": "2026-12-01T01:17:40.893382+00:00",
+      "is_new": true
     },
     {
       "id": "CourtListener:75075868",
@@ -4688,30 +4782,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2024-1717-0010",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Prairie Precision Drone LLC - Request for Renewal",
-      "url": "https://www.regulations.gov/document/FAA-2024-1717-0010",
-      "agency": "FAA",
-      "identifier": "FAA-2024-1717",
-      "date": "2026-10-30",
-      "deadline": null,
-      "summary": "Prairie Precision Drone LLC - Request for Renewal",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-10-30T22:01:37.867140+00:00",
-      "is_new": false
-    },
-    {
       "id": "Federal Register:2026-21053",
       "source": "Federal Register",
       "category": "regulatory",
@@ -4949,8 +5019,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "22 kept; 4 query error(s)",
-      "count": 22
+      "detail": "36 kept",
+      "count": 36
     },
     {
       "name": "FCC ECFS",
@@ -4984,17 +5054,17 @@
     }
   ],
   "stats": {
-    "total": 176,
-    "new": 2,
+    "total": 178,
+    "new": 4,
     "by_category": {
-      "regulatory": 100,
+      "regulatory": 102,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 152,
-      "supply-chain": 81,
+      "air": 154,
+      "supply-chain": 82,
       "spectrum": 16,
       "defense": 13,
       "ground": 6
@@ -5002,7 +5072,7 @@
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 22,
+      "Regulations.gov": 24,
       "Federal Register": 16,
       "CourtListener": 12,
       "Congress.gov": 4
@@ -5018,8 +5088,8 @@
         "air"
       ],
       "deadline": "2026-07-06",
-      "count": 0,
-      "latest": ""
+      "count": 1,
+      "latest": "2026-08-06"
     },
     {
       "key": "et-26-22",
@@ -5043,7 +5113,7 @@
         "air"
       ],
       "deadline": "2026-12-03",
-      "count": 2,
+      "count": 3,
       "latest": "2026-11-03"
     },
     {
@@ -5085,6 +5155,19 @@
       "deadline": null,
       "count": 3,
       "latest": "2026-03-09"
+    },
+    {
+      "key": "commerce-icts-232",
+      "label": "Commerce ICTS / Section 232 (UAS supply chain)",
+      "category": "regulatory",
+      "agency": "Commerce/BIS",
+      "domain": [
+        "supply-chain",
+        "air"
+      ],
+      "deadline": null,
+      "count": 1,
+      "latest": "2025-08-08"
     },
     {
       "key": "ustr-301",
@@ -5152,19 +5235,6 @@
       "latest": "2026-09-22"
     },
     {
-      "key": "commerce-icts-232",
-      "label": "Commerce ICTS / Section 232 (UAS supply chain)",
-      "category": "regulatory",
-      "agency": "Commerce/BIS",
-      "domain": [
-        "supply-chain",
-        "air"
-      ],
-      "deadline": null,
-      "count": 0,
-      "latest": ""
-    },
-    {
       "key": "ndaa",
       "label": "NDAA (UAS provisions)",
       "category": "legislative",
@@ -5192,7 +5262,7 @@
   "deadlines": [
     {
       "deadline": "2026-12-03",
-      "days": 3,
+      "days": 2,
       "title": "Privacy Act of 1974; System of Records",
       "identifier": "Docket No. DOT-OST-2026-3862",
       "category": "regulatory",
@@ -5201,7 +5271,7 @@
     },
     {
       "deadline": "2026-12-04",
-      "days": 4,
+      "days": 3,
       "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; SAFER SKIES State, Local, Tribal, and Territorial Counter-UAS Information Collection",
       "identifier": "OMB Number 1110-0090",
       "category": "regulatory",
