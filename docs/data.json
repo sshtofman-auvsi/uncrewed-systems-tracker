@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T01:17:40.893382+00:00",
-  "generated_human": "2026-12-01 01:17 UTC",
+  "generated_at": "2026-12-02T01:28:20.590367+00:00",
+  "generated_human": "2026-12-02 01:28 UTC",
   "demo": false,
   "items": [
     {
@@ -242,7 +242,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-01T01:17:40.893382+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110084611",
@@ -644,41 +644,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083192",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083192/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-11-30T06:42:09.112235+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083243",
+      "id": "FCC ECFS:26110083285",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083285/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -698,8 +669,37 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-11-30T06:42:09.112235+00:00",
-      "is_new": false
+      "first_seen": "2026-12-02T01:28:20.590367+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083338",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-02T01:28:20.590367+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2102,43 +2102,6 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-01T01:17:40.893382+00:00",
-      "is_new": true
-    },
-    {
-      "id": "Federal Register:2026-15659",
-      "source": "Federal Register",
-      "category": "regulatory",
-      "type": "Notice",
-      "title": "Seeking Comment on Prohibiting the Importation and Marketing of Certain Foreign-Produced Military-Grade Uncrewed Aircraft Systems (UAS) and UAS Critical Components for Non-U.S. Government, Including Those With Swarming Capabilities",
-      "url": "https://www.federalregister.gov/documents/2026/08/03/2026-15659/seeking-comment-on-prohibiting-the-importation-and-marketing-of-certain-foreign-produced",
-      "agency": "Federal Communications Commission",
-      "identifier": "PSHSB & OET: PS Docket No. 26-189",
-      "date": "2026-08-03",
-      "deadline": "2026-09-02",
-      "summary": "In this document, the Public Safety and Homeland Security Bureau (PSHSB) and the Office of Engineering and Technology (OET) seek comment on proposing to prohibit the continued importation and marketing of certain military-grade foreign-made UAS and UAS critical components that are found on the Federal Communications Commission's (FCC) Covered List. Through this Public Notice, acting pursuant to section 2.939 of the Federal Communications Commission's rules, PSHSB and OET propose to apply such prohibitions given that these devices have been found to pose an unacceptable risk to the national sec",
-      "score": 80,
-      "domains": [
-        "air",
-        "supply-chain"
-      ],
-      "matched_terms": [
-        "uas",
-        "covered list",
-        "public safety"
-      ],
-      "watchlist": {
-        "key": "et-26-22",
-        "label": "ET 26-22 / DA-26-592 (DJI Security Assessment — comment by Aug 28, 2026)"
-      },
-      "extra": {
-        "comment_url": null,
-        "dockets": [
-          "PSHSB & OET: PS Docket No. 26-189",
-          "DA 26-758",
-          "FR ID 359960"
-        ]
-      },
-      "first_seen": "2026-08-01T08:23:41.032699+00:00",
       "is_new": false
     },
     {
@@ -2170,7 +2133,7 @@
         "docket_total_comments": 3929
       },
       "first_seen": "2026-12-01T01:17:40.893382+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Congress.gov:119-hr-8870",
@@ -2321,7 +2284,7 @@
         "docket_total_comments": 196
       },
       "first_seen": "2026-12-01T01:17:40.893382+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:75075868",
@@ -4758,30 +4721,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-14456-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Malone Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-14456-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-14456",
-      "date": "2026-11-04",
-      "deadline": null,
-      "summary": "Malone Drone Services LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-04T23:18:49.468978+00:00",
-      "is_new": false
-    },
-    {
       "id": "Federal Register:2026-21053",
       "source": "Federal Register",
       "category": "regulatory",
@@ -5013,14 +4952,14 @@
     {
       "name": "Federal Register",
       "status": "ok",
-      "detail": "18 kept",
-      "count": 18
+      "detail": "17 kept",
+      "count": 17
     },
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "36 kept",
-      "count": 36
+      "detail": "35 kept",
+      "count": 35
     },
     {
       "name": "FCC ECFS",
@@ -5054,17 +4993,17 @@
     }
   ],
   "stats": {
-    "total": 178,
-    "new": 4,
+    "total": 176,
+    "new": 2,
     "by_category": {
-      "regulatory": 102,
+      "regulatory": 100,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 154,
-      "supply-chain": 82,
+      "air": 152,
+      "supply-chain": 81,
       "spectrum": 16,
       "defense": 13,
       "ground": 6
@@ -5072,8 +5011,8 @@
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 24,
-      "Federal Register": 16,
+      "Regulations.gov": 23,
+      "Federal Register": 15,
       "CourtListener": 12,
       "Congress.gov": 4
     }
@@ -5101,7 +5040,7 @@
         "air"
       ],
       "deadline": "2026-08-28",
-      "count": 49,
+      "count": 48,
       "latest": "2026-11-17"
     },
     {
@@ -5262,7 +5201,7 @@
   "deadlines": [
     {
       "deadline": "2026-12-03",
-      "days": 2,
+      "days": 1,
       "title": "Privacy Act of 1974; System of Records",
       "identifier": "Docket No. DOT-OST-2026-3862",
       "category": "regulatory",
@@ -5271,7 +5210,7 @@
     },
     {
       "deadline": "2026-12-04",
-      "days": 3,
+      "days": 2,
       "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; SAFER SKIES State, Local, Tribal, and Territorial Counter-UAS Information Collection",
       "identifier": "OMB Number 1110-0090",
       "category": "regulatory",
