@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T01:28:20.590367+00:00",
-  "generated_human": "2026-12-02 01:28 UTC",
+  "generated_at": "2026-12-03T06:28:07.324967+00:00",
+  "generated_human": "2026-12-03 06:28 UTC",
   "demo": false,
   "items": [
     {
@@ -43,6 +43,38 @@
       },
       "first_seen": "2026-11-18T15:14:58.662866+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:M6785426F0244",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "INVARIANT CORPORATION: PM GBAD HAS A REQUIREMENT FOR COUNTER-UNMANNED AIRCRAFT SYSTEM (C-UAS) ENGAGEMENT SYSTEM (CES) LOW-RATE INITIAL PRODUCTI",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_M6785426F0244_9700_M6785425D0056_9700",
+      "agency": "Department of Defense",
+      "identifier": "M6785426F0244",
+      "date": "2026-08-31",
+      "deadline": null,
+      "summary": "PM GBAD HAS A REQUIREMENT FOR COUNTER-UNMANNED AIRCRAFT SYSTEM (C-UAS) ENGAGEMENT SYSTEM (CES) LOW-RATE INITIAL PRODUCTION (LRIP) UNITS.",
+      "score": 82,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "unmanned aircraft system",
+        "uas",
+        "c-uas",
+        "counter-unmanned"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 20493179.41,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:112067301386",
@@ -615,12 +647,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083399",
+      "id": "FCC ECFS:26110083217",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083399/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083217/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -640,45 +672,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-11-18T00:39:19.615283+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083285",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083285/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-02T01:28:20.590367+00:00",
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083338",
+      "id": "FCC ECFS:26110083192",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083192/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -698,7 +701,36 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-02T01:28:20.590367+00:00",
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083280",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": true
     },
     {
@@ -2075,17 +2107,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1629",
+      "id": "Regulations.gov:FAA-2026-4558-1630",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from Karin L",
+      "summary": "Comment from American Chemistry Council",
       "score": 80,
       "domains": [
         "air"
@@ -2101,8 +2133,8 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-01T01:17:40.893382+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2577,17 +2609,47 @@
       "is_new": false
     },
     {
-      "id": "USAspending:70RSAT26FR0000009",
+      "id": "USAspending:W912CH26CA023",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "THE MITRE CORPORATION: THE PURPOSE OF THIS REQUISITION IS TO COMMIT $750,000.00 FOR A NEW TASK ORDER UNDER 70RSAT20D00000001 FOR UNMANNED AIRCR",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70RSAT26FR0000009_7001_70RSAT26D00000001_7001",
-      "agency": "Department of Homeland Security",
-      "identifier": "70RSAT26FR0000009",
-      "date": "2026-03-24",
+      "title": "DRONESHIELD LLC: COUNTER-SMALL UNMANNED AIRCRAFT SYSTEM (C-SUAS) SOLUTION TO EQUIP FOUR (4) FIXED-SITE ZONES AND SIX (6) MOBILE INFANTRY",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26CA023_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "W912CH26CA023",
+      "date": "2026-06-02",
       "deadline": null,
-      "summary": "THE PURPOSE OF THIS REQUISITION IS TO COMMIT $750,000.00 FOR A NEW TASK ORDER UNDER 70RSAT20D00000001 FOR UNMANNED AIRCRAFT SYSTEMS (UAS) AND COUNTER-UNMANNED AIRCRAFT SYSTEMS (C-UAS), PROVIDES DHS WITH DATA-DRIVEN INSIGHTS, OPERATIONAL RECOMMENDATIO",
+      "summary": "COUNTER-SMALL UNMANNED AIRCRAFT SYSTEM (C-SUAS) SOLUTION TO EQUIP FOUR (4) FIXED-SITE ZONES AND SIX (6) MOBILE INFANTRY SQUAD VEHICLES (ISVS).",
+      "score": 66,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "unmanned aircraft system",
+        "suas",
+        "small unmanned"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 15040337.29,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA875026FB005",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "BOOZ ALLEN HAMILTON INC: THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LR",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA875026FB005_9700_FA875021D1100_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA875026FB005",
+      "date": "2026-03-13",
+      "deadline": null,
+      "summary": "THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LRIP) UNMANNED AIRCRAFT SYSTEM (UAS) AND COUNTER UAS SOLUTIONS SUCH AS THE SMALL UNCREWED AIR DEFENSE SYSTEM (SUADS).",
       "score": 66,
       "domains": [
         "air",
@@ -2595,193 +2657,47 @@
       ],
       "matched_terms": [
         "unmanned aircraft",
+        "unmanned aircraft system",
         "uas",
-        "c-uas",
-        "counter-unmanned"
+        "counter uas"
       ],
       "watchlist": null,
       "extra": {
-        "amount": 3676836.0,
+        "amount": 28267402.0,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
-      "id": "USAspending:70CMSD26FC0000037",
+      "id": "USAspending:HQ072723F1601",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "ATLANTIC DIVING SUPPLY, INC.: THIS AWARD PROCURES SMALL UNMANNED AIRCRAFT SYSTEM WHICH PROVIDES HOMELAND SECURITY INVESTIGATION PERSONNEL WITH AERIAL",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FC0000037_7012_70B02C24A00000030_7014",
-      "agency": "Department of Homeland Security",
-      "identifier": "70CMSD26FC0000037",
-      "date": "2026-08-28",
+      "title": "RAYTHEON COMPANY: THIS TASK IS TO ANALYZE, INTEGRATE, MODIFY, PROCURE, AND DELIVER SOLUTIONS TO IMPROVE OPERATIONAL EFFECTIVENESS, ENHANCE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_HQ072723F1601_9700_HQ072716D0006_9700",
+      "agency": "Department of Defense",
+      "identifier": "HQ072723F1601",
+      "date": "2023-04-13",
       "deadline": null,
-      "summary": "THIS AWARD PROCURES SMALL UNMANNED AIRCRAFT SYSTEM WHICH PROVIDES HOMELAND SECURITY INVESTIGATION PERSONNEL WITH AERIAL CAPABILITIES WHEN CONDUCTING LAW ENFORCEMENT INVESTIGATIONS NATIONWIDE.",
-      "score": 52,
+      "summary": "THIS TASK IS TO ANALYZE, INTEGRATE, MODIFY, PROCURE, AND DELIVER SOLUTIONS TO IMPROVE OPERATIONAL EFFECTIVENESS, ENHANCE PERFORMANCE FOR ENHANCED COYOTE BLOCK 2 AND COYOTE BLOCK 3 COUNTER UNMANNED AIRCRAFT SYSTEM SOLUTIONS.",
+      "score": 54,
       "domains": [
-        "air"
+        "air",
+        "defense"
       ],
       "matched_terms": [
         "unmanned aircraft",
         "unmanned aircraft system",
-        "small unmanned"
+        "counter unmanned"
       ],
       "watchlist": null,
       "extra": {
-        "amount": 1892000.0,
-        "award_type": "BPA CALL"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:692M1522F00169",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.: FUNDING FOR UNMANNED AIRCRAFT SYSTEM DETECTION AND MITIGATION TECHNOLOGIES/SYSTEMS AND REMOTE IDENTIFICATION SUPPORT.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_692M1522F00169_6920_692M1522D00005_6920",
-      "agency": "Department of Transportation",
-      "identifier": "692M1522F00169",
-      "date": "2022-08-30",
-      "deadline": null,
-      "summary": "FUNDING FOR UNMANNED AIRCRAFT SYSTEM DETECTION AND MITIGATION TECHNOLOGIES/SYSTEMS AND REMOTE IDENTIFICATION SUPPORT.",
-      "score": 51,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "unmanned aircraft system",
-        "remote identification"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 3283556.65,
+        "amount": 253261774.0,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-25T07:22:30.050533+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:70RSAT26FR0000028",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "THE MITRE CORPORATION: FFRDC S&T CYBERSECURITY FOR SMALL UNMANNED AIRCRAFT SYSTEMS (SUAS) MISSIONS",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70RSAT26FR0000028_7001_70RSAT26D00000001_7001",
-      "agency": "Department of Homeland Security",
-      "identifier": "70RSAT26FR0000028",
-      "date": "2026-08-31",
-      "deadline": null,
-      "summary": "FFRDC S&T CYBERSECURITY FOR SMALL UNMANNED AIRCRAFT SYSTEMS (SUAS) MISSIONS",
-      "score": 50,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "suas",
-        "small unmanned"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1200000.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-19T07:05:32.477830+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:15DDHQ25C00000022",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "SKYCOPE C-UAS TECHNOLOGIES INC: PURCHASE OF 16 SKYEYE LONG RANGE DRONE DETECTION SYSTEMS",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_15DDHQ25C00000022_1524_-NONE-_-NONE-",
-      "agency": "Department of Justice",
-      "identifier": "15DDHQ25C00000022",
-      "date": "2025-09-15",
-      "deadline": null,
-      "summary": "PURCHASE OF 16 SKYEYE LONG RANGE DRONE DETECTION SYSTEMS",
-      "score": 48,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "uas",
-        "drone",
-        "c-uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1650000.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:70Z02325F71100013",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ARETE CONSULTING LLC: SUBJECT MATTER EXPERTISE SERVICES TO ESTABLISH NEW ROBOTICS AND AUTONOMOUS SYSTEMS DOMAIN FOR \"DRONE\" AND COUNTER-UNMANN",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02325F71100013_7008_47QRCA25DA145_4732",
-      "agency": "Department of Homeland Security",
-      "identifier": "70Z02325F71100013",
-      "date": "2025-09-22",
-      "deadline": null,
-      "summary": "SUBJECT MATTER EXPERTISE SERVICES TO ESTABLISH NEW ROBOTICS AND AUTONOMOUS SYSTEMS DOMAIN FOR \"DRONE\" AND COUNTER-UNMANNED AUTONOMOUS SYSTEMS.",
-      "score": 46,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "drone",
-        "counter-unmanned",
-        "autonomous systems"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 4432225.82,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:70T05026F7500N003",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "RELI GROUP INC: COUNTER-UNMANNED AIRCRAFT SYSTEMS ENTERPRISE PROGRAM MANAGEMENT AND TECHNICAL SUPPORT SERVICES",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70T05026F7500N003_7013_70T05024A7503N002_7013",
-      "agency": "Department of Homeland Security",
-      "identifier": "70T05026F7500N003",
-      "date": "2026-09-30",
-      "deadline": null,
-      "summary": "COUNTER-UNMANNED AIRCRAFT SYSTEMS ENTERPRISE PROGRAM MANAGEMENT AND TECHNICAL SUPPORT SERVICES",
-      "score": 38,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "counter-unmanned"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 3548464.0,
-        "award_type": "BPA CALL"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:70T05026F6116N004",
@@ -2842,17 +2758,17 @@
       "is_new": false
     },
     {
-      "id": "USAspending:6913G626F40012N",
+      "id": "USAspending:FA807521F0077",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "THE MITRE CORPORATION: ENGINEERING SERVICES TO SUPPORT GNSS ANTENNA TOUGHENING AND COUNTER-UNMANNED AIRCRAFT SYSTEMS FOR NATIONAL SECURITY AND",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_6913G626F40012N_6901_6913G623D300002_6901",
-      "agency": "Department of Transportation",
-      "identifier": "6913G626F40012N",
-      "date": "2025-12-17",
+      "title": "CACI, INC. - FEDERAL: COUNTER UNMANNED AIRCRAFT SYSTEMS RESEARCH, DEVELOPMENT, AND SUSTAINMENT FOR THE DIGITAL INTEGRATION SUPPORT CELL AND NA",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807521F0077_9700_FA807518D0006_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA807521F0077",
+      "date": "2021-09-27",
       "deadline": null,
-      "summary": "ENGINEERING SERVICES TO SUPPORT GNSS ANTENNA TOUGHENING AND COUNTER-UNMANNED AIRCRAFT SYSTEMS FOR NATIONAL SECURITY AND CRITICAL INFRASTRUCTURE. TASK ORDER AWARD.",
+      "summary": "COUNTER UNMANNED AIRCRAFT SYSTEMS RESEARCH, DEVELOPMENT, AND SUSTAINMENT FOR THE DIGITAL INTEGRATION SUPPORT CELL AND NAVAL SURFACE WARFARE CENTER, CRANE DIVISION",
       "score": 38,
       "domains": [
         "air",
@@ -2860,43 +2776,15 @@
       ],
       "matched_terms": [
         "unmanned aircraft",
-        "counter-unmanned"
+        "counter unmanned"
       ],
       "watchlist": null,
       "extra": {
-        "amount": 700000.0,
+        "amount": 81609881.63,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-27T07:08:03.790584+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:692M1522F00222",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.: UNMANNED AIRCRAFT SYSTEM PLATFORM SERVICES.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_692M1522F00222_6920_692M1522D00005_6920",
-      "agency": "Department of Transportation",
-      "identifier": "692M1522F00222",
-      "date": "2022-09-26",
-      "deadline": null,
-      "summary": "UNMANNED AIRCRAFT SYSTEM PLATFORM SERVICES.",
-      "score": 38,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "unmanned aircraft system"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 2256928.07,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:692M1523F00178",
@@ -2927,17 +2815,17 @@
       "is_new": false
     },
     {
-      "id": "USAspending:70CMSD26P00000078",
+      "id": "USAspending:FA807523F0009",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "AUTERION GOVERNMENT SOLUTIONS INC: THIS ORDER PROVIDES SMALL UNMANNED AIRCRAFT SYSTEMS FOR SUPPORT IN HOMELAND SECURITY OPERATIONS AND INVESTIGATIONS.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26P00000078_7012_-NONE-_-NONE-",
-      "agency": "Department of Homeland Security",
-      "identifier": "70CMSD26P00000078",
-      "date": "2026-08-31",
+      "title": "NAVAL SYSTEMS, INC.: SMALL UNMANNED AIRCRAFT SYSTEMS AND ENABLING TECHNOLOGIES ANALYSIS FOR NAVAL SURFACE WARFARE CENTER, PANAMA CITY DIVISIO",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807523F0009_9700_FA807519D0025_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA807523F0009",
+      "date": "2022-12-21",
       "deadline": null,
-      "summary": "THIS ORDER PROVIDES SMALL UNMANNED AIRCRAFT SYSTEMS FOR SUPPORT IN HOMELAND SECURITY OPERATIONS AND INVESTIGATIONS.",
+      "summary": "SMALL UNMANNED AIRCRAFT SYSTEMS AND ENABLING TECHNOLOGIES ANALYSIS FOR NAVAL SURFACE WARFARE CENTER, PANAMA CITY DIVISION",
       "score": 36,
       "domains": [
         "air"
@@ -2948,39 +2836,11 @@
       ],
       "watchlist": null,
       "extra": {
-        "amount": 1235350.0,
-        "award_type": "PURCHASE ORDER"
-      },
-      "first_seen": "2026-11-19T07:05:32.477830+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK21F01407",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "UNIVERSITY OF NORTH DAKOTA: CENTER OF EXCELLENCE UNMANNED AIRCRAFT SYSTEMS COMPANION IDIQ CONTRACTS  DRONE MITIGATION DEMONSTRATION AND TEST AND EVA",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK21F01407_6920_692M1518D00014_6920",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK21F01407",
-      "date": "2021-09-09",
-      "deadline": null,
-      "summary": "CENTER OF EXCELLENCE UNMANNED AIRCRAFT SYSTEMS COMPANION IDIQ CONTRACTS  DRONE MITIGATION DEMONSTRATION AND TEST AND EVALUATION TASK ORDER",
-      "score": 36,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 997082.72,
+        "amount": 12910801.42,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-21T05:57:06.938217+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "Federal Register:2026-22535",
@@ -3014,315 +2874,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:70T05026F6116N006",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "DEDRONE DEFENSE LLC: THIS SPLIT AWARD IS ISSUED UNDER THE EXISTING INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) 70RDA226D00000001 CONTRACT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70T05026F6116N006_7013_70RDA226D00000001_7001",
-      "agency": "Department of Homeland Security",
-      "identifier": "70T05026F6116N006",
-      "date": "2026-09-30",
-      "deadline": null,
-      "summary": "THIS SPLIT AWARD IS ISSUED UNDER THE EXISTING INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) 70RDA226D00000001 CONTRACT TO OBTAIN FIXED-SITE AND PORTABLE COUNTER-UAS CAPABILITY CONSISTING OF A D-FEND ENFORCEAIR2 MITIGATION SYSTEM INTEGRATE.",
-      "score": 34,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "uas",
-        "counter-uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1412398.64,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00168",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NA",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00168_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00168",
-      "date": "2026-09-22",
-      "deadline": null,
-      "summary": "BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1333200.7,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00188",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "RESILIENX, INC.: BAA CALL 001A-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE N",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00188_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00188",
-      "date": "2026-09-18",
-      "deadline": null,
-      "summary": "BAA CALL 001A-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1099926.54,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-19T07:05:32.477830+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00169",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "NAVMAR APPLIED SCIENCES CORP: BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NA",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00169_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00169",
-      "date": "2026-09-17",
-      "deadline": null,
-      "summary": "BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1001533.72,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-21T05:57:06.938217+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00170",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "SPS ARS LLC: BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NA",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00170_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00170",
-      "date": "2026-09-17",
-      "deadline": null,
-      "summary": "BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 627872.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-28T06:41:33.327536+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00206",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "LIGHTHOUSE AVIONICS INC.: BAA CALL 001A-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE N",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00206_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00206",
-      "date": "2026-09-16",
-      "deadline": null,
-      "summary": "BAA CALL 001A-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1322361.06,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00209",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "DEVORTO CORPORATION: BAA CALL 001-2026  DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE N",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00209_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00209",
-      "date": "2026-09-16",
-      "deadline": null,
-      "summary": "BAA CALL 001-2026  DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 705461.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-27T07:08:03.790584+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00174",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ANRA TECHNOLOGIES, INC.: BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NA",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00174_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00174",
-      "date": "2026-09-16",
-      "deadline": null,
-      "summary": "BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 630000.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-28T06:41:33.327536+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK26C00173",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ANRA TECHNOLOGIES, INC.: BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NA",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00173_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK26C00173",
-      "date": "2026-09-16",
-      "deadline": null,
-      "summary": "BAA CALL 001-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 611400.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-28T06:41:33.327536+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:693KA824F00073",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "LS TECHNOLOGIES LLC: TORFP 2354 - UNMANNED AIRCRAFT SYSTEMS (UAS) TRAFFIC MANAGEMENT (UTM) SYSTEMS ENGINEERING",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_693KA824F00073_6920_693KA822D00027_6920",
-      "agency": "Department of Transportation",
-      "identifier": "693KA824F00073",
-      "date": "2024-01-22",
-      "deadline": null,
-      "summary": "TORFP 2354 - UNMANNED AIRCRAFT SYSTEMS (UAS) TRAFFIC MANAGEMENT (UTM) SYSTEMS ENGINEERING",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 2804623.45,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:693KA823F00183",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "CROWN INNOVATIONS, INC.: TORFP 2222 ATO MISSION SUPPORT SERVICES UAS & ADVANCED AIR MOBILITY",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_693KA823F00183_6920_693KA822D00021_6920",
-      "agency": "Department of Transportation",
-      "identifier": "693KA823F00183",
-      "date": "2023-06-14",
-      "deadline": null,
-      "summary": "TORFP 2222 ATO MISSION SUPPORT SERVICES UAS & ADVANCED AIR MOBILITY",
-      "score": 34,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas",
-        "advanced air mobility"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 2733952.54,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
       "id": "Federal Register:2026-16628",
       "source": "Federal Register",
       "category": "regulatory",
@@ -3353,205 +2904,73 @@
       "is_new": false
     },
     {
-      "id": "USAspending:15F06726F0001929",
+      "id": "USAspending:FA480326P0056",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "W S DARLEY & CO: TACTICAL EQUIPMENT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_15F06726F0001929_1549_15F06725D0000763_1549",
-      "agency": "Department of Justice",
-      "identifier": "15F06726F0001929",
-      "date": "2026-11-30",
+      "title": "UAVIONICS TECHNOLOGIES SP. Z O.O.: FY26-7827-BATTLE LAB CTDO-30- Z0-20260714-KED-DINGOS UAVIONICS- ART 60430111635",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326P0056_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "FA480326P0056",
+      "date": "2026-10-01",
       "deadline": null,
-      "summary": "TACTICAL EQUIPMENT",
+      "summary": "FY26-7827-BATTLE LAB CTDO-30- Z0-20260714-KED-DINGOS UAVIONICS- ART 60430111635",
       "score": 30,
       "domains": [],
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 564961.83,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-29T06:02:04.140023+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:89233127FNA400832",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ANDURIL INDUSTRIES, INC.: THE TASK ORDER INCLUDES THE BASE YEAR TO INCLUDE OPERATIONS AND SUSTAINMENT. THE EFFORT SUPPORTS DEFENSE NUCLEAR SECURIT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_89233127FNA400832_8900_89233126DNA000072_8900",
-      "agency": "Department of Energy",
-      "identifier": "89233127FNA400832",
-      "date": "2026-11-26",
-      "deadline": null,
-      "summary": "THE TASK ORDER INCLUDES THE BASE YEAR TO INCLUDE OPERATIONS AND SUSTAINMENT. THE EFFORT SUPPORTS DEFENSE NUCLEAR SECURITY (DNS/NA-70) IN THE DESIGN, DEVELOPMENT, INTEGRATION, TESTING, DEPLOYMENT, AND SUSTAINMENT OF COLLABORATIVE AUTONOMOUS SYSTEMS FO",
-      "score": 30,
-      "domains": [
-        "defense"
-      ],
-      "matched_terms": [
-        "autonomous systems"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 2691600.4,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-21T05:57:06.938217+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:19AQMM27F0024",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "SKYDIO, INC: UNMANNED AIRCRAFT SYSTEMS (UAS) WITH ASSOCIATED SPARE PARTS AND OPERATOR PROFICIENCY TRAINING.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM27F0024_1900_19AQMM25D0186_1900",
-      "agency": "Department of State",
-      "identifier": "19AQMM27F0024",
-      "date": "2026-10-27",
-      "deadline": null,
-      "summary": "UNMANNED AIRCRAFT SYSTEMS (UAS) WITH ASSOCIATED SPARE PARTS AND OPERATOR PROFICIENCY TRAINING.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 690822.8,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-27T07:08:03.790584+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:15F06726F0001611",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "W S DARLEY & CO: TACTICAL EQUIPMENT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_15F06726F0001611_1549_15F06725D0000763_1549",
-      "agency": "Department of Justice",
-      "identifier": "15F06726F0001611",
-      "date": "2026-10-05",
-      "deadline": null,
-      "summary": "TACTICAL EQUIPMENT",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 557249.65,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-29T06:02:04.140023+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:1605C126P00014",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "SKYDIO, INC: SKYDIO DRONES",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_1605C126P00014_1605_-NONE-_-NONE-",
-      "agency": "Department of Labor",
-      "identifier": "1605C126P00014",
-      "date": "2026-09-25",
-      "deadline": null,
-      "summary": "SKYDIO DRONES",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 1114985.91,
+        "amount": 8352000.0,
         "award_type": "PURCHASE ORDER"
       },
-      "first_seen": "2026-11-19T07:05:32.477830+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
-      "id": "USAspending:70B06C26C00000158",
+      "id": "USAspending:FA868926CB011",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "CLEO ROBOTICS LABS INC.: SBIR PHASE III AWARD FOR CLEO DD1/DRONUT CONFINED-SPACE AERIAL DRONE SYSTEMS, AIR VEHICLES, FIELD REPAIR KITS, SHIPPING,",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70B06C26C00000158_7014_-NONE-_-NONE-",
-      "agency": "Department of Homeland Security",
-      "identifier": "70B06C26C00000158",
-      "date": "2026-09-24",
+      "title": "RAYTHEON COMPANY: KARMA 2 (K2) BIG APERTURE CAMERA (BAC) SYSTEMS INTEGRATION ON BLOCK 5 MQ-9",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868926CB011_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "FA868926CB011",
+      "date": "2026-09-01",
       "deadline": null,
-      "summary": "SBIR PHASE III AWARD FOR CLEO DD1/DRONUT CONFINED-SPACE AERIAL DRONE SYSTEMS, AIR VEHICLES, FIELD REPAIR KITS, SHIPPING, AND ON-SITE TRAINING AT THREE CBP LOCATIONS.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1036717.5,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-20T06:04:08.501044+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:15A00026CAQA00266",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ATLANTIC DIVING SUPPLY, INC.: EO 14398 - UNMANNED AIRCRAFT SYSTEMS - SKYDIO",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_15A00026CAQA00266_1560_-NONE-_-NONE-",
-      "agency": "Department of Justice",
-      "identifier": "15A00026CAQA00266",
-      "date": "2026-09-18",
-      "deadline": null,
-      "summary": "EO 14398 - UNMANNED AIRCRAFT SYSTEMS - SKYDIO",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1099366.7,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-19T07:05:32.477830+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:15F06726F0001351",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "W S DARLEY & CO: TACTICAL EQUIPMENT DELIVERY ORDER.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_15F06726F0001351_1549_15F06725D0000763_1549",
-      "agency": "Department of Justice",
-      "identifier": "15F06726F0001351",
-      "date": "2026-09-15",
-      "deadline": null,
-      "summary": "TACTICAL EQUIPMENT DELIVERY ORDER.",
+      "summary": "KARMA 2 (K2) BIG APERTURE CAMERA (BAC) SYSTEMS INTEGRATION ON BLOCK 5 MQ-9",
       "score": 30,
       "domains": [],
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 1706394.61,
+        "amount": 14447345.0,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA862926FB063",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "TANDEM DEFENSE LLC: THIS ORDER PROCURES GUARDIAN SYSTEM VARIANTS INCLUSIVE OF SUPPORT EQUIPMENT, TRAINING, TRAVEL, AND SHIPPING PROVIDED BY",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA862926FB063_9700_FA862926DB006_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA862926FB063",
+      "date": "2026-08-31",
+      "deadline": null,
+      "summary": "THIS ORDER PROCURES GUARDIAN SYSTEM VARIANTS INCLUSIVE OF SUPPORT EQUIPMENT, TRAINING, TRAVEL, AND SHIPPING PROVIDED BY THE OEM",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 82371705.0,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:W58RGZ26F0399",
@@ -3581,85 +3000,27 @@
       "is_new": false
     },
     {
-      "id": "USAspending:1202SA26K9803",
+      "id": "USAspending:SPE8EL26F1F2C",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "DRONE AMPLIFIED INC: ONE IGNIS III MINI WITH LYNX CAMERA",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_1202SA26K9803_12C2_1202SA26T9800_12C2",
-      "agency": "Department of Agriculture",
-      "identifier": "1202SA26K9803",
-      "date": "2026-08-17",
-      "deadline": null,
-      "summary": "ONE IGNIS III MINI WITH LYNX CAMERA",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1539442.76,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:19AQMM26C0675",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "HYLIO INC: UAS SYSTEMS, SPARE PARTS, AND SUPPORT.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26C0675_1900_-NONE-_-NONE-",
-      "agency": "Department of State",
-      "identifier": "19AQMM26C0675",
-      "date": "2026-08-07",
-      "deadline": null,
-      "summary": "UAS SYSTEMS, SPARE PARTS, AND SUPPORT.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 2800995.8,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:FA862926FB076",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ATLANTIC DIVING SUPPLY, INC.: SUAS SYSTEM AND TRAINING",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA862926FB076_9700_FA862920D5054_9700",
+      "title": "ATLANTIC DIVING SUPPLY, INC.: 4572616326!DRONESENTRYX MKII",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EL26F1F2C_9700_SPE8EJ21D1020_9700",
       "agency": "Department of Defense",
-      "identifier": "FA862926FB076",
-      "date": "2026-08-07",
+      "identifier": "SPE8EL26F1F2C",
+      "date": "2026-08-06",
       "deadline": null,
-      "summary": "SUAS SYSTEM AND TRAINING",
+      "summary": "4572616326!DRONESENTRYX MKII",
       "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "suas"
-      ],
+      "domains": [],
+      "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 718894.74,
+        "amount": 7584940.0,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-26T07:11:57.026849+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:89233126FNA400803",
@@ -3689,6 +3050,33 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W912CH26FA127",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "ANDURIL INDUSTRIES, INC.: MULTI-LAYERED, FIXED-SITE CUAS CAPABILITY AT THE DESIGNATED SOUTHCOM FACILITY TO DETECT, TRACK, IDENTIFY, AND DEFEAT GRO",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA127_9700_W9128Z26DA001_9700",
+      "agency": "Department of Defense",
+      "identifier": "W912CH26FA127",
+      "date": "2026-07-20",
+      "deadline": null,
+      "summary": "MULTI-LAYERED, FIXED-SITE CUAS CAPABILITY AT THE DESIGNATED SOUTHCOM FACILITY TO DETECT, TRACK, IDENTIFY, AND DEFEAT GROUP 1-3 UAS THREATS",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 14936036.96,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W58RGZ26F0359",
       "source": "USAspending",
       "category": "procurement",
@@ -3716,32 +3104,96 @@
       "is_new": false
     },
     {
-      "id": "USAspending:140D0426F0680",
+      "id": "USAspending:FA480326F0037",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "OVERWATCH AERO LLC: EXCLUSIVE USE (EU) UNMANNED AIRCRAFT SYSTEMS (UAS) EMERGENCY FIRE FLIGHT SERVICES",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0680_1406_140D0426D0056_1406",
-      "agency": "Department of the Interior",
-      "identifier": "140D0426F0680",
-      "date": "2026-06-15",
+      "title": "KRAUS HAMDANI AEROSPACE, INC.: FY26-CTDO-17-20260511-K1000 TO4 - ART 60506132525/60430111635 - 11 MAY 26 - 9 MAY 27 EST $1.855M 3080",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326F0037_9700_FA480326D0001_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA480326F0037",
+      "date": "2026-06-29",
       "deadline": null,
-      "summary": "EXCLUSIVE USE (EU) UNMANNED AIRCRAFT SYSTEMS (UAS) EMERGENCY FIRE FLIGHT SERVICES",
+      "summary": "FY26-CTDO-17-20260511-K1000 TO4 - ART 60506132525/60430111635 - 11 MAY 26 - 9 MAY 27 EST $1.855M 3080",
       "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas"
-      ],
+      "domains": [],
+      "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 1395125.0,
+        "amount": 18811293.7,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:W900KK26FA112",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "KRATOS UNMANNED AERIAL SYSTEMS, INC: TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TARGET SYSTEMS FOR USE IN SENSOR PRESENTATIONS OR LIVE FIRE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK26FA112_9700_W900KK23D0015_9700",
+      "agency": "Department of Defense",
+      "identifier": "W900KK26FA112",
+      "date": "2026-06-24",
+      "deadline": null,
+      "summary": "TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TARGET SYSTEMS FOR USE IN SENSOR PRESENTATIONS OR LIVE FIRE TRACKING AND ENGAGEMENT FOR WEAPONS SYSTEMS TESTING.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 8308088.44,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0001926F1093",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: MB2 AND B7 RETROFIT MATERIAL KITS AND INSTALLATIONS.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001926F1093_9700_N0001925G0003_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001926F1093",
+      "date": "2026-06-23",
+      "deadline": null,
+      "summary": "MB2 AND B7 RETROFIT MATERIAL KITS AND INSTALLATIONS.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 23399824.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:W900KK26FA104",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "KRATOS UNMANNED AERIAL SYSTEMS, INC: DELIVERY ORDER FOR BQM-167 AND MQM-178 TARGET PLATFORMS. TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TA",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK26FA104_9700_W900KK23D0015_9700",
+      "agency": "Department of Defense",
+      "identifier": "W900KK26FA104",
+      "date": "2026-05-20",
+      "deadline": null,
+      "summary": "DELIVERY ORDER FOR BQM-167 AND MQM-178 TARGET PLATFORMS. TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TARGET SYSTEMS FOR USE IN SENSOR PRESENTATIONS OR LIVE FIRE TRACKING AND ENGAGEMENT FOR WEAPONS SYSTEMS TESTING.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 6279408.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:89233126FNA400787",
@@ -3764,29 +3216,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-11-20T06:04:08.501044+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:15F06726F0000269",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ATLANTIC DIVING SUPPLY, INC.: TACTICAL EQUIPMENT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_15F06726F0000269_1549_15F06725D0000751_1549",
-      "agency": "Department of Justice",
-      "identifier": "15F06726F0000269",
-      "date": "2026-05-15",
-      "deadline": null,
-      "summary": "TACTICAL EQUIPMENT",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 1205744.98,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-19T07:05:32.477830+00:00",
       "is_new": false
     },
     {
@@ -3882,6 +3311,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:FA868126FB012",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC.: A2A DUAL MODE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868126FB012_9700_FA868126DB001_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868126FB012",
+      "date": "2026-02-12",
+      "deadline": null,
+      "summary": "A2A DUAL MODE",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 44676662.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:89233126FNA400748",
       "source": "USAspending",
       "category": "procurement",
@@ -3928,32 +3380,31 @@
       "is_new": false
     },
     {
-      "id": "USAspending:70B06C25P00000507",
+      "id": "USAspending:FA862926FB002",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "SENECA STRATEGIC PARTNERS, LLC: 8(A) DIRECT AWARD PURCHASE ORDER FOR DRONE AS FIRST RESPONDER",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70B06C25P00000507_7014_-NONE-_-NONE-",
-      "agency": "Department of Homeland Security",
-      "identifier": "70B06C25P00000507",
-      "date": "2025-09-30",
+      "title": "AEROVIRONMENT, INC: SUAS HURRICANE DRONES",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA862926FB002_9700_FA862926DB001_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA862926FB002",
+      "date": "2025-10-03",
       "deadline": null,
-      "summary": "8(A) DIRECT AWARD PURCHASE ORDER FOR DRONE AS FIRST RESPONDER",
+      "summary": "SUAS HURRICANE DRONES",
       "score": 30,
       "domains": [
         "air"
       ],
       "matched_terms": [
-        "drone",
-        "first responder"
+        "suas"
       ],
       "watchlist": null,
       "extra": {
-        "amount": 886539.9,
-        "award_type": "PURCHASE ORDER"
+        "amount": 49261281.69,
+        "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-21T05:57:06.938217+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:19AQMM25F1638",
@@ -3979,67 +3430,17 @@
       "is_new": false
     },
     {
-      "id": "USAspending:19AQMM26F0930",
+      "id": "USAspending:N0001925F0971",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "BERRY AVIATION, INC.: INL BOGOTA COUNTERUAS - DETECT AND DEFEAT PROJECT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0930_1900_19AQMM22D0045_1900",
-      "agency": "Department of State",
-      "identifier": "19AQMM26F0930",
-      "date": "2024-09-16",
+      "title": "SHIELD AI INC: V-BAT VTOL UNMANNED AIRCRAFT",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001925F0971_9700_FA865621DA045_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001925F0971",
+      "date": "2025-09-03",
       "deadline": null,
-      "summary": "INL BOGOTA COUNTERUAS - DETECT AND DEFEAT PROJECT",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 2999721.92,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:80NSSC24CA130",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "AERIAL VANTAGE, INC.: E014042 SBIR PHASE II FLEET AND FLIGHT OPERATIONS INTEGRATION AND OPTIMIZATION IN A MIXED-ADVANCED AIR MOBILITY ENVIRONM",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC24CA130_8000_-NONE-_-NONE-",
-      "agency": "National Aeronautics and Space Administration",
-      "identifier": "80NSSC24CA130",
-      "date": "2024-07-19",
-      "deadline": null,
-      "summary": "E014042 SBIR PHASE II FLEET AND FLIGHT OPERATIONS INTEGRATION AND OPTIMIZATION IN A MIXED-ADVANCED AIR MOBILITY ENVIRONMENT",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "advanced air mobility"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 899878.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-11-21T05:57:06.938217+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:697DCK23C00419",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "DELANEY ADVANTAGE TECHNOLOGIES L.L.C.: SERVICES TO PROVIDE PROGRAM / CASE MANAGEMENT SUPPORT FOR THE SALESFORCE PLATFORM IN SUPPORT OF THE UNMANNED AIRCRAFT SY",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_697DCK23C00419_6920_-NONE-_-NONE-",
-      "agency": "Department of Transportation",
-      "identifier": "697DCK23C00419",
-      "date": "2023-09-19",
-      "deadline": null,
-      "summary": "SERVICES TO PROVIDE PROGRAM / CASE MANAGEMENT SUPPORT FOR THE SALESFORCE PLATFORM IN SUPPORT OF THE UNMANNED AIRCRAFT SYSTEMS.",
+      "summary": "V-BAT VTOL UNMANNED AIRCRAFT",
       "score": 30,
       "domains": [
         "air"
@@ -4049,11 +3450,226 @@
       ],
       "watchlist": null,
       "extra": {
-        "amount": 885954.03,
+        "amount": 11564476.15,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0016425FJ608",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "PLATFORM SYSTEMS, INCORPORATED: VANILLA UAS AND ASSOCIATED EQUIPMENT AND TRAINING",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0016425FJ608_9700_N0016425GJR96_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0016425FJ608",
+      "date": "2025-08-25",
+      "deadline": null,
+      "summary": "VANILLA UAS AND ASSOCIATED EQUIPMENT AND TRAINING",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 39596289.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA239424CB063",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "NATIONAL CENTER FOR DEFENSE MANUFACTURING AND MACHINING: ADVANCED AIR MOBILITY FOR ADVANCING NORTHEAST OHIO (AAMEN)",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA239424CB063_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "FA239424CB063",
+      "date": "2024-09-30",
+      "deadline": null,
+      "summary": "ADVANCED AIR MOBILITY FOR ADVANCING NORTHEAST OHIO (AAMEN)",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "advanced air mobility"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 8641907.0,
         "award_type": "DEFINITIVE CONTRACT"
       },
-      "first_seen": "2026-11-21T05:57:06.938217+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:H9240824F0006",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "TECHNOLOGY SERVICE CORP: AV",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_H9240824F0006_9700_H9240821D0003_9700",
+      "agency": "Department of Defense",
+      "identifier": "H9240824F0006",
+      "date": "2024-08-26",
+      "deadline": null,
+      "summary": "AV",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 14738015.56,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA868924F2451",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 REAPER JOINT UNION OPERATIONAL NEED PROLIFERLATED LOW EARTH ORBIT PHASE II",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868924F2451_9700_FA868920D2020_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868924F2451",
+      "date": "2024-04-22",
+      "deadline": null,
+      "summary": "MQ-9 REAPER JOINT UNION OPERATIONAL NEED PROLIFERLATED LOW EARTH ORBIT PHASE II",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 95682956.59,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA868921F2805",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 AGILE REAPER ENTERPRISE SOLUTION (ARES) IDIQ FRANCE HARDWARE AIRCRAFT PROCUREMENT",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868921F2805_9700_FA868920D2020_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868921F2805",
+      "date": "2024-03-29",
+      "deadline": null,
+      "summary": "MQ-9 AGILE REAPER ENTERPRISE SOLUTION (ARES) IDIQ FRANCE HARDWARE AIRCRAFT PROCUREMENT",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 89786384.3,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0001923F0578",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "INSITU, INC.: THE PURPOSE OF THIS DELIVERY ORDER IS TO PROCURE HARDWARE AND SERVICES TO CONVERT THE LEBANON AIR FORCE (LAF) FLEET FROM",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F0578_9700_N0001922D0038_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001923F0578",
+      "date": "2024-03-08",
+      "deadline": null,
+      "summary": "THE PURPOSE OF THIS DELIVERY ORDER IS TO PROCURE HARDWARE AND SERVICES TO CONVERT THE LEBANON AIR FORCE (LAF) FLEET FROM ANALOG TO DIGITAL AND THE ABILITY TO OPERATE THE NEW DIGITAL AND VIDAR TECHNOLOGY.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 14407018.94,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA868923CB002",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "RAYTHEON COMPANY: MQ-9 REAPER MALET MTS-B III SOFTWARE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868923CB002_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "FA868923CB002",
+      "date": "2023-09-30",
+      "deadline": null,
+      "summary": "MQ-9 REAPER MALET MTS-B III SOFTWARE",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 17174570.6,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:H9240823F0013",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "TECHNOLOGY SERVICE CORP: AIRCRAFT & SOF MODIFICATIONS",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_H9240823F0013_9700_H9240821D0003_9700",
+      "agency": "Department of Defense",
+      "identifier": "H9240823F0013",
+      "date": "2023-09-29",
+      "deadline": null,
+      "summary": "AIRCRAFT & SOF MODIFICATIONS",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 35789170.93,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0001923F0041",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: THE PURPOSE OF THIS DELIVERY ORDER IS TO RETROFIT B9, B10, MB6P INTO THE IFC4.2 CONFIGURATION.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F0041_9700_N0001920G0005_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001923F0041",
+      "date": "2023-08-23",
+      "deadline": null,
+      "summary": "THE PURPOSE OF THIS DELIVERY ORDER IS TO RETROFIT B9, B10, MB6P INTO THE IFC4.2 CONFIGURATION.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 220525476.78,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:693KA823F00244",
@@ -4083,17 +3699,132 @@
       "is_new": false
     },
     {
-      "id": "USAspending:70RSAT21FR0000032",
+      "id": "USAspending:N0001923F2501",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "THE MITRE CORPORATION: THE PURPOSE OF DHS TASK ORDER 70RSAT21FR0000032 IS TO PROCURE THE AIR DOMAIN AWARENESS OF MANNED AND UNMANNED AIRCRAFT P",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70RSAT21FR0000032_7001_70RSAT20D00000001_7001",
-      "agency": "Department of Homeland Security",
-      "identifier": "70RSAT21FR0000032",
-      "date": "2021-03-29",
+      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: SAA SRR PHASE 0C",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F2501_9700_N0001920G0005_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001923F2501",
+      "date": "2023-05-02",
       "deadline": null,
-      "summary": "THE PURPOSE OF DHS TASK ORDER 70RSAT21FR0000032 IS TO PROCURE THE AIR DOMAIN AWARENESS OF MANNED AND UNMANNED AIRCRAFT PROGRAM.",
+      "summary": "SAA SRR PHASE 0C",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 30422301.37,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA868923C2018",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9B PRODUCTION FMS TAIWAN",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868923C2018_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "FA868923C2018",
+      "date": "2023-04-28",
+      "deadline": null,
+      "summary": "MQ-9B PRODUCTION FMS TAIWAN",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 471766933.17,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0001923C0033",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "THE SURVICE ENGINEERING COMPANY LLC: TRUAS TRV-150C SYSTEMS & ASSOCIATED SYSTEMS ENGINEERING/PROGRAM MANAGEMENT, SPARES, REPAIR OF REPAIRABLES, ETC.  NOTE: S",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923C0033_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "N0001923C0033",
+      "date": "2023-04-11",
+      "deadline": null,
+      "summary": "TRUAS TRV-150C SYSTEMS & ASSOCIATED SYSTEMS ENGINEERING/PROGRAM MANAGEMENT, SPARES, REPAIR OF REPAIRABLES, ETC.  NOTE: SOLE SOURCE AWARD PURSUANT TO 10 USC 4022(F), BUT CAR CODING DOES NOT INCLUDE THIS AS AN OPTION, AND HENCE FAR 6.302-1 SELECTED.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 56138901.79,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0001923F0319",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "INSITU, INC.: RQ-21A AIR VEHICLES, TRAINING, SUPPORT EQUIPMENT, AND SPARES",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F0319_9700_N0001922D0038_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001923F0319",
+      "date": "2023-04-01",
+      "deadline": null,
+      "summary": "RQ-21A AIR VEHICLES, TRAINING, SUPPORT EQUIPMENT, AND SPARES",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 19757957.68,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0001922C0048",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "THE BOEING COMPANY: LRIP LOT 1 LONG LEAD MATERIALS",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001922C0048_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "N0001922C0048",
+      "date": "2022-09-28",
+      "deadline": null,
+      "summary": "LRIP LOT 1 LONG LEAD MATERIALS",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 59447000.0,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA862222F8449",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "SUMARIA SYSTEMS, LLC: SCAT 1 ENGINEERING PROFESSIONAL AND ADMINISTRATIVE SUPPORT SERVICES (EPASS) FOR INTELLIGENCE SURVEILLANCE RECONNAISSANCE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA862222F8449_9700_GS00Q14OADS732_4732",
+      "agency": "Department of Defense",
+      "identifier": "FA862222F8449",
+      "date": "2022-06-01",
+      "deadline": null,
+      "summary": "SCAT 1 ENGINEERING PROFESSIONAL AND ADMINISTRATIVE SUPPORT SERVICES (EPASS) FOR INTELLIGENCE SURVEILLANCE RECONNAISSANCE/SPECIAL OPERATIONS FORCES (ISR/SOF) DIRECTORATE MEDIUM ALTITUDE UNMANNED AIRCRAFT SYSTEMS (MAUAS) DIVISION (AFLCMC/WII)",
       "score": 30,
       "domains": [
         "air"
@@ -4103,11 +3834,92 @@
       ],
       "watchlist": null,
       "extra": {
-        "amount": 1789091.71,
+        "amount": 217231307.47,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:W9127822C0004",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "BL HARBERT INTERNATIONAL LLC: CONSTRUCTION OF WEG SUBSCALE DRONE FACILITIES",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W9127822C0004_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "W9127822C0004",
+      "date": "2021-12-10",
+      "deadline": null,
+      "summary": "CONSTRUCTION OF WEG SUBSCALE DRONE FACILITIES",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 75941353.08,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA807522F0011",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "MANTECH TSG-2 JOINT VENTURE: UNMANNED AIRCRAFT SYSTEMS ENGINEERING AND ANALYSIS FOR NAVAL AIR SYSTEMS COMMAND AND NAVAL SURFACE WARFARE CENTER, CRANE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807522F0011_9700_FA807518D0011_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA807522F0011",
+      "date": "2021-12-09",
+      "deadline": null,
+      "summary": "UNMANNED AIRCRAFT SYSTEMS ENGINEERING AND ANALYSIS FOR NAVAL AIR SYSTEMS COMMAND AND NAVAL SURFACE WARFARE CENTER, CRANE DIVISION",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 104849799.97,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA807522F0008",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "AGILE INNOVATIVE SOLUTIONS JOINT VENTURE: INTERACTIVE MULTIMEDIA INSTRUCTION (IMI) ANALYSIS  FOR AIR FORCE LIFECYCLE MANAGEMENT CENTER, MEDIUM ALTITUDE UNMANNED A",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807522F0008_9700_FA807519D0019_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA807522F0008",
+      "date": "2021-12-01",
+      "deadline": null,
+      "summary": "INTERACTIVE MULTIMEDIA INSTRUCTION (IMI) ANALYSIS  FOR AIR FORCE LIFECYCLE MANAGEMENT CENTER, MEDIUM ALTITUDE UNMANNED AIRCRAFT",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 5487653.55,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:692M1521F00018",
@@ -4131,6 +3943,102 @@
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:W900KK21F0005",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "PINNACLE SOLUTIONS, LLC: THIS TASK ORDER SUPPLIES FORT HUACHUCA WITH UNMANNED AIRCRAFT SUPPORT INSTRUCTION, ALONG WITH MISSION SUPPORT. IN SERVIC",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK21F0005_9700_W900KK19D0006_9700",
+      "agency": "Department of Defense",
+      "identifier": "W900KK21F0005",
+      "date": "2020-11-01",
+      "deadline": null,
+      "summary": "THIS TASK ORDER SUPPLIES FORT HUACHUCA WITH UNMANNED AIRCRAFT SUPPORT INSTRUCTION, ALONG WITH MISSION SUPPORT. IN SERVICE TO THE UNITED STATES ARMY.",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 69208699.08,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA868920F2405",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 REAPER FY20 PRODUCTION ORDER",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868920F2405_9700_FA868920D2020_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868920F2405",
+      "date": "2020-09-20",
+      "deadline": null,
+      "summary": "MQ-9 REAPER FY20 PRODUCTION ORDER",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 202778286.38,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:FA868920C2013",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: BELGIUM MQ-9B SKYGUARDIAN",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868920C2013_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "FA868920C2013",
+      "date": "2020-08-14",
+      "deadline": null,
+      "summary": "BELGIUM MQ-9B SKYGUARDIAN",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 229668824.68,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:N0001919C0008",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: MQ-4C TRITON LRIP LOT 5 LONG LEAD ITEMS TO SUPPORT U.S. NAVY AND COOPERATIVE PARTNER AUSTRALIA.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001919C0008_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "N0001919C0008",
+      "date": "2019-05-29",
+      "deadline": null,
+      "summary": "MQ-4C TRITON LRIP LOT 5 LONG LEAD ITEMS TO SUPPORT U.S. NAVY AND COOPERATIVE PARTNER AUSTRALIA.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 1814774685.71,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:19AQMM18F4923",
@@ -4284,6 +4192,78 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-15610-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "BAMBAUER DRONE SERVICES LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15610-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15610",
+      "date": "2026-12-02",
+      "deadline": null,
+      "summary": "BAMBAUER DRONE SERVICES LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15589-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Aero Precision Drone Operations LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15589-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15589",
+      "date": "2026-12-02",
+      "deadline": null,
+      "summary": "Aero Precision Drone Operations LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2024-1133-0008",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Precision Drone LLC - Request for Extension",
+      "url": "https://www.regulations.gov/document/FAA-2024-1133-0008",
+      "agency": "FAA",
+      "identifier": "FAA-2024-1133",
+      "date": "2026-12-02",
+      "deadline": null,
+      "summary": "Precision Drone LLC - Request for Extension",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2026-14456-0004",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4433,17 +4413,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-15051-0001",
+      "id": "Regulations.gov:FAA-2007-0001-1022",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Top Flight Drone Co. LLC. - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15051-0001",
+      "title": "Top Flight Drone Co. LLC. - Petition/Rulemaking",
+      "url": "https://www.regulations.gov/document/FAA-2007-0001-1022",
       "agency": "FAA",
-      "identifier": "FAA-2026-15051",
+      "identifier": "FAA-2007-0001",
       "date": "2026-11-18",
       "deadline": null,
-      "summary": "Top Flight Drone Co. LLC. - Petition",
+      "summary": "Top Flight Drone Co. LLC. - Petition/Rulemaking",
       "score": 20,
       "domains": [
         "air"
@@ -4457,17 +4437,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2007-0001-1022",
+      "id": "Regulations.gov:FAA-2026-15051-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Top Flight Drone Co. LLC. - Petition/Rulemaking",
-      "url": "https://www.regulations.gov/document/FAA-2007-0001-1022",
+      "title": "Top Flight Drone Co. LLC. - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15051-0001",
       "agency": "FAA",
-      "identifier": "FAA-2007-0001",
+      "identifier": "FAA-2026-15051",
       "date": "2026-11-18",
       "deadline": null,
-      "summary": "Top Flight Drone Co. LLC. - Petition/Rulemaking",
+      "summary": "Top Flight Drone Co. LLC. - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4958,8 +4938,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "35 kept",
-      "count": 35
+      "detail": "38 kept",
+      "count": 38
     },
     {
       "name": "FCC ECFS",
@@ -4993,25 +4973,25 @@
     }
   ],
   "stats": {
-    "total": 176,
-    "new": 2,
+    "total": 179,
+    "new": 47,
     "by_category": {
-      "regulatory": 100,
+      "regulatory": 103,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 152,
+      "air": 138,
       "supply-chain": 81,
       "spectrum": 16,
-      "defense": 13,
+      "defense": 10,
       "ground": 6
     },
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 23,
+      "Regulations.gov": 26,
       "Federal Register": 15,
       "CourtListener": 12,
       "Congress.gov": 4
@@ -5201,7 +5181,7 @@
   "deadlines": [
     {
       "deadline": "2026-12-03",
-      "days": 1,
+      "days": 0,
       "title": "Privacy Act of 1974; System of Records",
       "identifier": "Docket No. DOT-OST-2026-3862",
       "category": "regulatory",
@@ -5210,7 +5190,7 @@
     },
     {
       "deadline": "2026-12-04",
-      "days": 2,
+      "days": 1,
       "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; SAFER SKIES State, Local, Tribal, and Territorial Counter-UAS Information Collection",
       "identifier": "OMB Number 1110-0090",
       "category": "regulatory",
