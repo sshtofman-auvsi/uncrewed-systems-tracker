@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:35:25.160773+00:00",
-  "generated_human": "2026-12-04 07:35 UTC",
+  "generated_at": "2026-12-04T20:27:32.096318+00:00",
+  "generated_human": "2026-12-04 20:27 UTC",
   "demo": false,
   "items": [
     {
@@ -647,41 +647,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083372",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083372/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083404",
+      "id": "FCC ECFS:26110083217",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083404/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083217/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -701,16 +672,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-04T07:35:25.160773+00:00",
+      "first_seen": "2026-12-04T20:27:32.096318+00:00",
       "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083346",
+      "id": "FCC ECFS:26110083239",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083346/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083239/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -730,7 +701,36 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-04T07:35:25.160773+00:00",
+      "first_seen": "2026-12-04T20:27:32.096318+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083283",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083283/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-04T20:27:32.096318+00:00",
       "is_new": true
     },
     {
@@ -2107,17 +2107,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1630",
+      "id": "Regulations.gov:FAA-2026-4558-1629",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from American Chemistry Council",
+      "summary": "Comment from Karin L",
       "score": 80,
       "domains": [
         "air"
@@ -2133,8 +2133,8 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
+      "first_seen": "2026-12-04T20:27:32.096318+00:00",
+      "is_new": true
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2667,7 +2667,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA875026FB005",
@@ -2758,7 +2758,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:70T05026F7500N003",
@@ -2787,7 +2787,7 @@
         "award_type": "BPA CALL"
       },
       "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:70T05026F6116N004",
@@ -4036,7 +4036,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001919C0008",
@@ -4234,7 +4234,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15610-0001",
@@ -4995,7 +4995,7 @@
   ],
   "stats": {
     "total": 179,
-    "new": 8,
+    "new": 4,
     "by_category": {
       "regulatory": 103,
       "procurement": 60,
