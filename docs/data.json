@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T06:28:07.324967+00:00",
-  "generated_human": "2026-12-03 06:28 UTC",
+  "generated_at": "2026-12-04T07:35:25.160773+00:00",
+  "generated_human": "2026-12-04 07:35 UTC",
   "demo": false,
   "items": [
     {
@@ -74,7 +74,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:112067301386",
@@ -522,7 +522,7 @@
         "label": "BVLOS / Part 108 NPRM"
       },
       "extra": {
-        "comment_url": "http://www.regulations.gov/commenton/DOT-OST-2026-3862-0001",
+        "comment_url": null,
         "dockets": [
           "Docket No. DOT-OST-2026-3862"
         ]
@@ -647,70 +647,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083217",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083217/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083192",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083192/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083280",
+      "id": "FCC ECFS:26110083372",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083372/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -730,7 +672,65 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083404",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083404/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083346",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083346/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
       "is_new": true
     },
     {
@@ -2134,7 +2134,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2636,6 +2636,37 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": false
+    },
+    {
+      "id": "USAspending:70RSAT26FR0000009",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "THE MITRE CORPORATION: THE PURPOSE OF THIS REQUISITION IS TO COMMIT $750,000.00 FOR A NEW TASK ORDER UNDER 70RSAT20D00000001 FOR UNMANNED AIRCR",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70RSAT26FR0000009_7001_70RSAT26D00000001_7001",
+      "agency": "Department of Homeland Security",
+      "identifier": "70RSAT26FR0000009",
+      "date": "2026-03-24",
+      "deadline": null,
+      "summary": "THE PURPOSE OF THIS REQUISITION IS TO COMMIT $750,000.00 FOR A NEW TASK ORDER UNDER 70RSAT20D00000001 FOR UNMANNED AIRCRAFT SYSTEMS (UAS) AND COUNTER-UNMANNED AIRCRAFT SYSTEMS (C-UAS), PROVIDES DHS WITH DATA-DRIVEN INSIGHTS, OPERATIONAL RECOMMENDATIO",
+      "score": 66,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "uas",
+        "c-uas",
+        "counter-unmanned"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 3676836.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
       "is_new": true
     },
     {
@@ -2667,7 +2698,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:HQ072723F1601",
@@ -2697,6 +2728,65 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": false
+    },
+    {
+      "id": "USAspending:70Z02325F71100013",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "ARETE CONSULTING LLC: SUBJECT MATTER EXPERTISE SERVICES TO ESTABLISH NEW ROBOTICS AND AUTONOMOUS SYSTEMS DOMAIN FOR \"DRONE\" AND COUNTER-UNMANN",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02325F71100013_7008_47QRCA25DA145_4732",
+      "agency": "Department of Homeland Security",
+      "identifier": "70Z02325F71100013",
+      "date": "2025-09-22",
+      "deadline": null,
+      "summary": "SUBJECT MATTER EXPERTISE SERVICES TO ESTABLISH NEW ROBOTICS AND AUTONOMOUS SYSTEMS DOMAIN FOR \"DRONE\" AND COUNTER-UNMANNED AUTONOMOUS SYSTEMS.",
+      "score": 46,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "drone",
+        "counter-unmanned",
+        "autonomous systems"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 4432225.82,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
+      "is_new": true
+    },
+    {
+      "id": "USAspending:70T05026F7500N003",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "RELI GROUP INC: COUNTER-UNMANNED AIRCRAFT SYSTEMS ENTERPRISE PROGRAM MANAGEMENT AND TECHNICAL SUPPORT SERVICES",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T05026F7500N003_7013_70T05024A7503N002_7013",
+      "agency": "Department of Homeland Security",
+      "identifier": "70T05026F7500N003",
+      "date": "2026-09-30",
+      "deadline": null,
+      "summary": "COUNTER-UNMANNED AIRCRAFT SYSTEMS ENTERPRISE PROGRAM MANAGEMENT AND TECHNICAL SUPPORT SERVICES",
+      "score": 38,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "counter-unmanned"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 3548464.0,
+        "award_type": "BPA CALL"
+      },
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
       "is_new": true
     },
     {
@@ -2784,7 +2874,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:692M1523F00178",
@@ -2840,7 +2930,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-22535",
@@ -2904,29 +2994,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:FA480326P0056",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "UAVIONICS TECHNOLOGIES SP. Z O.O.: FY26-7827-BATTLE LAB CTDO-30- Z0-20260714-KED-DINGOS UAVIONICS- ART 60430111635",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326P0056_9700_-NONE-_-NONE-",
-      "agency": "Department of Defense",
-      "identifier": "FA480326P0056",
-      "date": "2026-10-01",
-      "deadline": null,
-      "summary": "FY26-7827-BATTLE LAB CTDO-30- Z0-20260714-KED-DINGOS UAVIONICS- ART 60430111635",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 8352000.0,
-        "award_type": "PURCHASE ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
-    },
-    {
       "id": "USAspending:FA868926CB011",
       "source": "USAspending",
       "category": "procurement",
@@ -2947,7 +3014,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA862926FB063",
@@ -2970,7 +3037,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W58RGZ26F0399",
@@ -3020,7 +3087,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:89233126FNA400803",
@@ -3074,7 +3141,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W58RGZ26F0359",
@@ -3124,7 +3191,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W900KK26FA112",
@@ -3147,7 +3214,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001926F1093",
@@ -3170,7 +3237,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W900KK26FA104",
@@ -3193,7 +3260,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:89233126FNA400787",
@@ -3331,7 +3398,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:89233126FNA400748",
@@ -3404,7 +3471,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:19AQMM25F1638",
@@ -3454,7 +3521,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0016425FJ608",
@@ -3481,7 +3548,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA239424CB063",
@@ -3508,7 +3575,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:H9240824F0006",
@@ -3531,7 +3598,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA868924F2451",
@@ -3554,30 +3621,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
-    },
-    {
-      "id": "USAspending:FA868921F2805",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 AGILE REAPER ENTERPRISE SOLUTION (ARES) IDIQ FRANCE HARDWARE AIRCRAFT PROCUREMENT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868921F2805_9700_FA868920D2020_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA868921F2805",
-      "date": "2024-03-29",
-      "deadline": null,
-      "summary": "MQ-9 AGILE REAPER ENTERPRISE SOLUTION (ARES) IDIQ FRANCE HARDWARE AIRCRAFT PROCUREMENT",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 89786384.3,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001923F0578",
@@ -3600,7 +3644,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA868923CB002",
@@ -3623,7 +3667,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:H9240823F0013",
@@ -3646,7 +3690,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001923F0041",
@@ -3669,7 +3713,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:693KA823F00244",
@@ -3719,7 +3763,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA868923C2018",
@@ -3742,7 +3786,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001923C0033",
@@ -3765,30 +3809,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
-    },
-    {
-      "id": "USAspending:N0001923F0319",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "INSITU, INC.: RQ-21A AIR VEHICLES, TRAINING, SUPPORT EQUIPMENT, AND SPARES",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F0319_9700_N0001922D0038_9700",
-      "agency": "Department of Defense",
-      "identifier": "N0001923F0319",
-      "date": "2023-04-01",
-      "deadline": null,
-      "summary": "RQ-21A AIR VEHICLES, TRAINING, SUPPORT EQUIPMENT, AND SPARES",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 19757957.68,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001922C0048",
@@ -3811,7 +3832,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA862222F8449",
@@ -3838,7 +3859,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W9127822C0004",
@@ -3865,7 +3886,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA807522F0011",
@@ -3892,7 +3913,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA807522F0008",
@@ -3919,7 +3940,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:692M1521F00018",
@@ -3945,33 +3966,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:W900KK21F0005",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "PINNACLE SOLUTIONS, LLC: THIS TASK ORDER SUPPLIES FORT HUACHUCA WITH UNMANNED AIRCRAFT SUPPORT INSTRUCTION, ALONG WITH MISSION SUPPORT. IN SERVIC",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK21F0005_9700_W900KK19D0006_9700",
-      "agency": "Department of Defense",
-      "identifier": "W900KK21F0005",
-      "date": "2020-11-01",
-      "deadline": null,
-      "summary": "THIS TASK ORDER SUPPLIES FORT HUACHUCA WITH UNMANNED AIRCRAFT SUPPORT INSTRUCTION, ALONG WITH MISSION SUPPORT. IN SERVICE TO THE UNITED STATES ARMY.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 69208699.08,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
-    },
-    {
       "id": "USAspending:FA868920F2405",
       "source": "USAspending",
       "category": "procurement",
@@ -3992,7 +3986,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA868920C2013",
@@ -4015,6 +4009,33 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
+      "is_new": false
+    },
+    {
+      "id": "USAspending:FA002120F0017",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "CREATIVE IT SOLUTIONS LLC: UNMANNED AIRCRAFT SYSTEMS BRANCH SUPPORT SERVICES",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA002120F0017_9700_47QRAD20D1023_4732",
+      "agency": "Department of Defense",
+      "identifier": "FA002120F0017",
+      "date": "2020-08-03",
+      "deadline": null,
+      "summary": "UNMANNED AIRCRAFT SYSTEMS BRANCH SUPPORT SERVICES",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 4684072.08,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
       "is_new": true
     },
     {
@@ -4038,7 +4059,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:19AQMM18F4923",
@@ -4192,6 +4213,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2025-0359-0004",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Mountaineer Drone Services, LLC - Petition for Extension",
+      "url": "https://www.regulations.gov/document/FAA-2025-0359-0004",
+      "agency": "FAA",
+      "identifier": "FAA-2025-0359",
+      "date": "2026-12-03",
+      "deadline": null,
+      "summary": "Mountaineer Drone Services, LLC - Petition for Extension",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-04T07:35:25.160773+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2026-15610-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4213,7 +4258,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15589-0001",
@@ -4237,7 +4282,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-1133-0008",
@@ -4261,7 +4306,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-14456-0004",
@@ -4677,30 +4722,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2007-0001-1019",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Aucocisco Drone Services LLC - Petition for Exemption",
-      "url": "https://www.regulations.gov/document/FAA-2007-0001-1019",
-      "agency": "FAA",
-      "identifier": "FAA-2007-0001",
-      "date": "2026-11-09",
-      "deadline": null,
-      "summary": "Aucocisco Drone Services LLC - Petition for Exemption",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-09T15:27:42.662760+00:00",
-      "is_new": false
-    },
-    {
       "id": "Federal Register:2026-21053",
       "source": "Federal Register",
       "category": "regulatory",
@@ -4974,7 +4995,7 @@
   ],
   "stats": {
     "total": 179,
-    "new": 47,
+    "new": 8,
     "by_category": {
       "regulatory": 103,
       "procurement": 60,
@@ -4982,10 +5003,10 @@
       "legislative": 4
     },
     "by_domain": {
-      "air": 138,
+      "air": 141,
       "supply-chain": 81,
       "spectrum": 16,
-      "defense": 10,
+      "defense": 13,
       "ground": 6
     },
     "by_source": {
@@ -5024,18 +5045,6 @@
       "latest": "2026-11-17"
     },
     {
-      "key": "bvlos-part-108",
-      "label": "BVLOS / Part 108 NPRM",
-      "category": "regulatory",
-      "agency": "FAA",
-      "domain": [
-        "air"
-      ],
-      "deadline": "2026-12-03",
-      "count": 3,
-      "latest": "2026-11-03"
-    },
-    {
       "key": "gn-26-74",
       "label": "GN 26-74 (Unleashing American Drone Dominance)",
       "category": "regulatory",
@@ -5061,6 +5070,18 @@
       "deadline": null,
       "count": 9,
       "latest": "2026-11-04"
+    },
+    {
+      "key": "bvlos-part-108",
+      "label": "BVLOS / Part 108 NPRM",
+      "category": "regulatory",
+      "agency": "FAA",
+      "domain": [
+        "air"
+      ],
+      "deadline": null,
+      "count": 3,
+      "latest": "2026-11-03"
     },
     {
       "key": "dji-cadc-1260h",
@@ -5180,17 +5201,8 @@
   ],
   "deadlines": [
     {
-      "deadline": "2026-12-03",
-      "days": 0,
-      "title": "Privacy Act of 1974; System of Records",
-      "identifier": "Docket No. DOT-OST-2026-3862",
-      "category": "regulatory",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22436/privacy-act-of-1974-system-of-records"
-    },
-    {
       "deadline": "2026-12-04",
-      "days": 1,
+      "days": 0,
       "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; SAFER SKIES State, Local, Tribal, and Territorial Counter-UAS Information Collection",
       "identifier": "OMB Number 1110-0090",
       "category": "regulatory",
