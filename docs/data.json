@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:27:32.096318+00:00",
-  "generated_human": "2026-12-04 20:27 UTC",
+  "generated_at": "2026-12-05T06:29:59.432522+00:00",
+  "generated_human": "2026-12-05 06:29 UTC",
   "demo": false,
   "items": [
     {
@@ -647,6 +647,35 @@
       "is_new": false
     },
     {
+      "id": "FCC ECFS:26110083192",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083192/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
+    },
+    {
       "id": "FCC ECFS:26110083217",
       "source": "FCC ECFS",
       "category": "regulatory",
@@ -673,44 +702,15 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-04T20:27:32.096318+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083239",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083239/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-04T20:27:32.096318+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083283",
+      "id": "FCC ECFS:26110083287",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083283/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083287/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -730,7 +730,7 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-04T20:27:32.096318+00:00",
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
       "is_new": true
     },
     {
@@ -2134,7 +2134,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-04T20:27:32.096318+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2639,68 +2639,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:70RSAT26FR0000009",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "THE MITRE CORPORATION: THE PURPOSE OF THIS REQUISITION IS TO COMMIT $750,000.00 FOR A NEW TASK ORDER UNDER 70RSAT20D00000001 FOR UNMANNED AIRCR",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70RSAT26FR0000009_7001_70RSAT26D00000001_7001",
-      "agency": "Department of Homeland Security",
-      "identifier": "70RSAT26FR0000009",
-      "date": "2026-03-24",
-      "deadline": null,
-      "summary": "THE PURPOSE OF THIS REQUISITION IS TO COMMIT $750,000.00 FOR A NEW TASK ORDER UNDER 70RSAT20D00000001 FOR UNMANNED AIRCRAFT SYSTEMS (UAS) AND COUNTER-UNMANNED AIRCRAFT SYSTEMS (C-UAS), PROVIDES DHS WITH DATA-DRIVEN INSIGHTS, OPERATIONAL RECOMMENDATIO",
-      "score": 66,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "uas",
-        "c-uas",
-        "counter-unmanned"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 3676836.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:FA875026FB005",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "BOOZ ALLEN HAMILTON INC: THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LR",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA875026FB005_9700_FA875021D1100_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA875026FB005",
-      "date": "2026-03-13",
-      "deadline": null,
-      "summary": "THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LRIP) UNMANNED AIRCRAFT SYSTEM (UAS) AND COUNTER UAS SOLUTIONS SUCH AS THE SMALL UNCREWED AIR DEFENSE SYSTEM (SUADS).",
-      "score": 66,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "unmanned aircraft system",
-        "uas",
-        "counter uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 28267402.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:HQ072723F1601",
       "source": "USAspending",
       "category": "procurement",
@@ -2729,6 +2667,35 @@
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:692M1522F00169",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.: FUNDING FOR UNMANNED AIRCRAFT SYSTEM DETECTION AND MITIGATION TECHNOLOGIES/SYSTEMS AND REMOTE IDENTIFICATION SUPPORT.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_692M1522F00169_6920_692M1522D00005_6920",
+      "agency": "Department of Transportation",
+      "identifier": "692M1522F00169",
+      "date": "2022-08-30",
+      "deadline": null,
+      "summary": "FUNDING FOR UNMANNED AIRCRAFT SYSTEM DETECTION AND MITIGATION TECHNOLOGIES/SYSTEMS AND REMOTE IDENTIFICATION SUPPORT.",
+      "score": 51,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "unmanned aircraft system",
+        "remote identification"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 3283556.65,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:70Z02325F71100013",
@@ -2964,6 +2931,34 @@
       "is_new": false
     },
     {
+      "id": "USAspending:693KA824F00073",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "LS TECHNOLOGIES LLC: TORFP 2354 - UNMANNED AIRCRAFT SYSTEMS (UAS) TRAFFIC MANAGEMENT (UTM) SYSTEMS ENGINEERING",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_693KA824F00073_6920_693KA822D00027_6920",
+      "agency": "Department of Transportation",
+      "identifier": "693KA824F00073",
+      "date": "2024-01-22",
+      "deadline": null,
+      "summary": "TORFP 2354 - UNMANNED AIRCRAFT SYSTEMS (UAS) TRAFFIC MANAGEMENT (UTM) SYSTEMS ENGINEERING",
+      "score": 34,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 2804623.45,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-16628",
       "source": "Federal Register",
       "category": "regulatory",
@@ -3040,6 +3035,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W900KK26FA151",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GRIFFON AEROSPACE, INC.: DELIVERY ORDER (DO) #88 UNDER THE AIR DEFENSE ARTILLERY TARGETS (ADA-T) CONTRACT W900KK-22-D-0010 TO PROVIDE HARDWARE TO",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK26FA151_9700_W900KK22D0010_9700",
+      "agency": "Department of Defense",
+      "identifier": "W900KK26FA151",
+      "date": "2026-08-31",
+      "deadline": null,
+      "summary": "DELIVERY ORDER (DO) #88 UNDER THE AIR DEFENSE ARTILLERY TARGETS (ADA-T) CONTRACT W900KK-22-D-0010 TO PROVIDE HARDWARE TO REPLACE PDM TTS ITEMS USED IN PREVIOUS MISSIONS AND TO OBTAIN HARDWARE FOR SUPPORT OF UPCOMING MISSIONS AND TEST EVENTS.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 3399225.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W58RGZ26F0399",
       "source": "USAspending",
       "category": "procurement",
@@ -3067,27 +3085,31 @@
       "is_new": false
     },
     {
-      "id": "USAspending:SPE8EL26F1F2C",
+      "id": "USAspending:19AQMM26C0675",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "ATLANTIC DIVING SUPPLY, INC.: 4572616326!DRONESENTRYX MKII",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EL26F1F2C_9700_SPE8EJ21D1020_9700",
-      "agency": "Department of Defense",
-      "identifier": "SPE8EL26F1F2C",
-      "date": "2026-08-06",
+      "title": "HYLIO INC: UAS SYSTEMS, SPARE PARTS, AND SUPPORT.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26C0675_1900_-NONE-_-NONE-",
+      "agency": "Department of State",
+      "identifier": "19AQMM26C0675",
+      "date": "2026-08-07",
       "deadline": null,
-      "summary": "4572616326!DRONESENTRYX MKII",
+      "summary": "UAS SYSTEMS, SPARE PARTS, AND SUPPORT.",
       "score": 30,
-      "domains": [],
-      "matched_terms": [],
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas"
+      ],
       "watchlist": null,
       "extra": {
-        "amount": 7584940.0,
-        "award_type": "DELIVERY ORDER"
+        "amount": 2800995.8,
+        "award_type": "DEFINITIVE CONTRACT"
       },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:89233126FNA400803",
@@ -3169,6 +3191,29 @@
       },
       "first_seen": "2026-11-24T08:48:01.661051+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:N0001926F1059",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "SHIELD AI INC: SPARE PAYLOADS WITH LASER DESIGNATOR AND PROGRAM SUPPORT FOR FOR THE REPUBLIC OF IRAQ COUNTER TERRORISM SERVICE FMS CASE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001926F1059_9700_FA865621DA045_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001926F1059",
+      "date": "2026-07-02",
+      "deadline": null,
+      "summary": "SPARE PAYLOADS WITH LASER DESIGNATOR AND PROGRAM SUPPORT FOR FOR THE REPUBLIC OF IRAQ COUNTER TERRORISM SERVICE FMS CASE IQ-P-SBM.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 2859008.12,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA480326F0037",
@@ -3578,6 +3623,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:19AQMM26F0930",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "BERRY AVIATION, INC.: INL BOGOTA COUNTERUAS - DETECT AND DEFEAT PROJECT",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F0930_1900_19AQMM22D0045_1900",
+      "agency": "Department of State",
+      "identifier": "19AQMM26F0930",
+      "date": "2024-09-16",
+      "deadline": null,
+      "summary": "INL BOGOTA COUNTERUAS - DETECT AND DEFEAT PROJECT",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 2999721.92,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:H9240824F0006",
       "source": "USAspending",
       "category": "procurement",
@@ -3743,29 +3811,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:N0001923F2501",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: SAA SRR PHASE 0C",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F2501_9700_N0001920G0005_9700",
-      "agency": "Department of Defense",
-      "identifier": "N0001923F2501",
-      "date": "2023-05-02",
-      "deadline": null,
-      "summary": "SAA SRR PHASE 0C",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 30422301.37,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:FA868923C2018",
       "source": "USAspending",
       "category": "procurement",
@@ -3916,33 +3961,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:FA807522F0008",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "AGILE INNOVATIVE SOLUTIONS JOINT VENTURE: INTERACTIVE MULTIMEDIA INSTRUCTION (IMI) ANALYSIS  FOR AIR FORCE LIFECYCLE MANAGEMENT CENTER, MEDIUM ALTITUDE UNMANNED A",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807522F0008_9700_FA807519D0019_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA807522F0008",
-      "date": "2021-12-01",
-      "deadline": null,
-      "summary": "INTERACTIVE MULTIMEDIA INSTRUCTION (IMI) ANALYSIS  FOR AIR FORCE LIFECYCLE MANAGEMENT CENTER, MEDIUM ALTITUDE UNMANNED AIRCRAFT",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 5487653.55,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:692M1521F00018",
       "source": "USAspending",
       "category": "procurement",
@@ -3963,29 +3981,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:FA868920F2405",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 REAPER FY20 PRODUCTION ORDER",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868920F2405_9700_FA868920D2020_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA868920F2405",
-      "date": "2020-09-20",
-      "deadline": null,
-      "summary": "MQ-9 REAPER FY20 PRODUCTION ORDER",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 202778286.38,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
     },
     {
@@ -4211,6 +4206,30 @@
       },
       "first_seen": "2026-10-09T12:43:33.675357+00:00",
       "is_new": false
+    },
+    {
+      "id": "Regulations.gov:FAA-2024-2195-0005",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "KP Drone LLC - Petition for Amendment",
+      "url": "https://www.regulations.gov/document/FAA-2024-2195-0005",
+      "agency": "FAA",
+      "identifier": "FAA-2024-2195",
+      "date": "2026-12-04",
+      "deadline": null,
+      "summary": "KP Drone LLC - Petition for Amendment",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-05T06:29:59.432522+00:00",
+      "is_new": true
     },
     {
       "id": "Regulations.gov:FAA-2025-0359-0004",
@@ -4674,30 +4693,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-14687-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Aucocisco Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-14687-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-14687",
-      "date": "2026-11-09",
-      "deadline": null,
-      "summary": "Aucocisco Drone Services LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-09T15:27:42.662760+00:00",
-      "is_new": false
-    },
-    {
       "id": "Regulations.gov:FAA-2023-2180-0009",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4995,7 +4990,7 @@
   ],
   "stats": {
     "total": 179,
-    "new": 4,
+    "new": 9,
     "by_category": {
       "regulatory": 103,
       "procurement": 60,
@@ -5006,7 +5001,7 @@
       "air": 141,
       "supply-chain": 81,
       "spectrum": 16,
-      "defense": 13,
+      "defense": 11,
       "ground": 6
     },
     "by_source": {
@@ -5199,17 +5194,7 @@
       "latest": ""
     }
   ],
-  "deadlines": [
-    {
-      "deadline": "2026-12-04",
-      "days": 0,
-      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; SAFER SKIES State, Local, Tribal, and Territorial Counter-UAS Information Collection",
-      "identifier": "OMB Number 1110-0090",
-      "category": "regulatory",
-      "source": "Federal Register",
-      "url": "https://www.federalregister.gov/documents/2026/11/04/2026-22535/agency-information-collection-activities-proposed-ecollection-ecomments-requested-safer-skies-state"
-    }
-  ],
+  "deadlines": [],
   "domain_labels": {
     "air": "Air",
     "ground": "Ground",
