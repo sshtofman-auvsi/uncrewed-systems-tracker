@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T06:29:59.432522+00:00",
-  "generated_human": "2026-12-05 06:29 UTC",
+  "generated_at": "2026-12-05T20:01:39.292300+00:00",
+  "generated_human": "2026-12-05 20:01 UTC",
   "demo": false,
   "items": [
     {
@@ -673,7 +673,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083217",
@@ -731,7 +731,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2695,7 +2695,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:70Z02325F71100013",
@@ -2956,7 +2956,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-16628",
@@ -3055,7 +3055,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W58RGZ26F0399",
@@ -3109,7 +3109,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:89233126FNA400803",
@@ -3213,7 +3213,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA480326F0037",
@@ -3643,7 +3643,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:H9240824F0006",
@@ -4229,7 +4229,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-0359-0004",
@@ -4966,7 +4966,7 @@
     {
       "name": "Congress.gov",
       "status": "ok",
-      "detail": "4 kept",
+      "detail": "4 kept; 1 query error(s)",
       "count": 4
     },
     {
@@ -4990,7 +4990,7 @@
   ],
   "stats": {
     "total": 179,
-    "new": 9,
+    "new": 0,
     "by_category": {
       "regulatory": 103,
       "procurement": 60,
