@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T20:01:39.292300+00:00",
-  "generated_human": "2026-12-05 20:01 UTC",
+  "generated_at": "2026-12-06T06:19:54.960863+00:00",
+  "generated_human": "2026-12-06 06:19 UTC",
   "demo": false,
   "items": [
     {
@@ -705,12 +705,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083287",
+      "id": "FCC ECFS:26110083243",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083287/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -730,8 +730,8 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": false
+      "first_seen": "2026-12-06T06:19:54.960863+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2107,17 +2107,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1629",
+      "id": "Regulations.gov:FAA-2026-4558-1630",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from Karin L",
+      "summary": "Comment from American Chemistry Council",
       "score": 80,
       "domains": [
         "air"
@@ -2133,8 +2133,8 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-04T20:27:32.096318+00:00",
-      "is_new": false
+      "first_seen": "2026-12-06T06:19:54.960863+00:00",
+      "is_new": true
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2959,6 +2959,34 @@
       "is_new": false
     },
     {
+      "id": "USAspending:693KA823F00183",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "CROWN INNOVATIONS, INC.: TORFP 2222 ATO MISSION SUPPORT SERVICES UAS & ADVANCED AIR MOBILITY",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_693KA823F00183_6920_693KA822D00021_6920",
+      "agency": "Department of Transportation",
+      "identifier": "693KA823F00183",
+      "date": "2023-06-14",
+      "deadline": null,
+      "summary": "TORFP 2222 ATO MISSION SUPPORT SERVICES UAS & ADVANCED AIR MOBILITY",
+      "score": 34,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas",
+        "advanced air mobility"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 2733952.54,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-06T06:19:54.960863+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-16628",
       "source": "Federal Register",
       "category": "regulatory",
@@ -2987,6 +3015,33 @@
       },
       "first_seen": "2026-08-14T13:07:51.036627+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:89233127FNA400832",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "ANDURIL INDUSTRIES, INC.: THE TASK ORDER INCLUDES THE BASE YEAR TO INCLUDE OPERATIONS AND SUSTAINMENT. THE EFFORT SUPPORTS DEFENSE NUCLEAR SECURIT",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_89233127FNA400832_8900_89233126DNA000072_8900",
+      "agency": "Department of Energy",
+      "identifier": "89233127FNA400832",
+      "date": "2026-11-26",
+      "deadline": null,
+      "summary": "THE TASK ORDER INCLUDES THE BASE YEAR TO INCLUDE OPERATIONS AND SUSTAINMENT. THE EFFORT SUPPORTS DEFENSE NUCLEAR SECURITY (DNS/NA-70) IN THE DESIGN, DEVELOPMENT, INTEGRATION, TESTING, DEPLOYMENT, AND SUSTAINMENT OF COLLABORATIVE AUTONOMOUS SYSTEMS FO",
+      "score": 30,
+      "domains": [
+        "defense"
+      ],
+      "matched_terms": [
+        "autonomous systems"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 2691600.4,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-06T06:19:54.960863+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA868926CB011",
@@ -3082,33 +3137,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-11-29T06:02:04.140023+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:19AQMM26C0675",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "HYLIO INC: UAS SYSTEMS, SPARE PARTS, AND SUPPORT.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26C0675_1900_-NONE-_-NONE-",
-      "agency": "Department of State",
-      "identifier": "19AQMM26C0675",
-      "date": "2026-08-07",
-      "deadline": null,
-      "summary": "UAS SYSTEMS, SPARE PARTS, AND SUPPORT.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 2800995.8,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-05T06:29:59.432522+00:00",
       "is_new": false
     },
     {
@@ -4031,29 +4059,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:N0001919C0008",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: MQ-4C TRITON LRIP LOT 5 LONG LEAD ITEMS TO SUPPORT U.S. NAVY AND COOPERATIVE PARTNER AUSTRALIA.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001919C0008_9700_-NONE-_-NONE-",
-      "agency": "Department of Defense",
-      "identifier": "N0001919C0008",
-      "date": "2019-05-29",
-      "deadline": null,
-      "summary": "MQ-4C TRITON LRIP LOT 5 LONG LEAD ITEMS TO SUPPORT U.S. NAVY AND COOPERATIVE PARTNER AUSTRALIA.",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 1814774685.71,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
     },
     {
@@ -4990,7 +4995,7 @@
   ],
   "stats": {
     "total": 179,
-    "new": 0,
+    "new": 4,
     "by_category": {
       "regulatory": 103,
       "procurement": 60,
@@ -5001,7 +5006,7 @@
       "air": 141,
       "supply-chain": 81,
       "spectrum": 16,
-      "defense": 11,
+      "defense": 12,
       "ground": 6
     },
     "by_source": {
