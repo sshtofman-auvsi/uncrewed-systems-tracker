@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T06:44:18.289468+00:00",
-  "generated_human": "2026-12-07 06:44 UTC",
+  "generated_at": "2026-12-08T01:30:30.334996+00:00",
+  "generated_human": "2026-12-08 01:30 UTC",
   "demo": false,
   "items": [
     {
@@ -647,12 +647,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083192",
+      "id": "FCC ECFS:26110083324",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083192/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -672,45 +672,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-05T06:29:59.432522+00:00",
-      "is_new": false
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083217",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083217/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-04T20:27:32.096318+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083243",
+      "id": "FCC ECFS:26110083272",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083272/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -730,8 +701,37 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-06T06:19:54.960863+00:00",
-      "is_new": false
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083399",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083399/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2222,7 +2222,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Congress.gov:119-s-3481",
@@ -2344,7 +2344,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:72502129",
@@ -2370,87 +2370,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
-    },
-    {
-      "id": "CourtListener:72380208",
-      "source": "CourtListener",
-      "category": "litigation",
-      "type": "Court Docket",
-      "title": "Anthropic PBC v. United States Department of War",
-      "url": "https://www.courtlistener.com/docket/72380208/anthropic-pbc-v-united-states-department-of-war/",
-      "agency": "COURT OF APPEALS FOR THE D.C. CIRCUIT",
-      "identifier": "26-1049",
-      "date": "2026-03-09",
-      "deadline": null,
-      "summary": "Anthropic PBC v. United States Department of War",
-      "score": 70,
-      "domains": [
-        "supply-chain",
-        "air"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "dji-cadc-1260h",
-        "label": "DJI 1260H appeal (D.C. Circuit)"
-      },
-      "extra": {},
-      "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
-    },
-    {
-      "id": "CourtListener:71665018",
-      "source": "CourtListener",
-      "category": "litigation",
-      "type": "Court Docket",
-      "title": "SZ DJI Technology Co., Ltd. v. DOD",
-      "url": "https://www.courtlistener.com/docket/71665018/sz-dji-technology-co-ltd-v-dod/",
-      "agency": "COURT OF APPEALS FOR THE D.C. CIRCUIT",
-      "identifier": "25-5367",
-      "date": "2025-10-16",
-      "deadline": null,
-      "summary": "2899 Other Statutes APA/Review Agency",
-      "score": 70,
-      "domains": [
-        "supply-chain",
-        "air"
-      ],
-      "matched_terms": [
-        "dji"
-      ],
-      "watchlist": {
-        "key": "dji-cadc-1260h",
-        "label": "DJI 1260H appeal (D.C. Circuit)"
-      },
-      "extra": {},
-      "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
-    },
-    {
-      "id": "CourtListener:70808134",
-      "source": "CourtListener",
-      "category": "litigation",
-      "type": "Court Docket",
-      "title": "Hesai Technology Co., Ltd v. DOD",
-      "url": "https://www.courtlistener.com/docket/70808134/hesai-technology-co-ltd-v-dod/",
-      "agency": "COURT OF APPEALS FOR THE D.C. CIRCUIT",
-      "identifier": "25-5256",
-      "date": "2025-07-16",
-      "deadline": null,
-      "summary": "2899 Other Statutes APA/Review Agency",
-      "score": 70,
-      "domains": [
-        "supply-chain",
-        "air"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "dji-cadc-1260h",
-        "label": "DJI 1260H appeal (D.C. Circuit)"
-      },
-      "extra": {},
-      "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:73245454",
@@ -2476,7 +2396,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:69153875",
@@ -2502,7 +2422,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:67042850",
@@ -2528,7 +2448,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:4139710",
@@ -2554,7 +2474,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:6225353",
@@ -2580,7 +2500,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:4139469",
@@ -2606,7 +2526,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-07T06:44:18.289468+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W912CH26CA023",
@@ -4213,6 +4133,174 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-15852-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Next Row Ag & Drone LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15852-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15852",
+      "date": "2026-12-07",
+      "deadline": null,
+      "summary": "Next Row Ag & Drone LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15849-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Frascht Drone Service LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15849-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15849",
+      "date": "2026-12-07",
+      "deadline": null,
+      "summary": "Frascht Drone Service LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2023-0225-0007",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Frascht Drone Service, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2023-0225-0007",
+      "agency": "FAA",
+      "identifier": "FAA-2023-0225",
+      "date": "2026-12-07",
+      "deadline": null,
+      "summary": "Frascht Drone Service, LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2007-0001-1030",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Next Row Ag & Drone LLC. - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2007-0001-1030",
+      "agency": "FAA",
+      "identifier": "FAA-2007-0001",
+      "date": "2026-12-07",
+      "deadline": null,
+      "summary": "Next Row Ag & Drone LLC. - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2024-2115-0005",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "TexAg Drone Services - Petition for Renewal",
+      "url": "https://www.regulations.gov/document/FAA-2024-2115-0005",
+      "agency": "FAA",
+      "identifier": "FAA-2024-2115",
+      "date": "2026-12-07",
+      "deadline": null,
+      "summary": "TexAg Drone Services - Petition for Renewal",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15846-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Drone Yield - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15846-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15846",
+      "date": "2026-12-07",
+      "deadline": null,
+      "summary": "Drone Yield - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2024-2217-0008",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Total Reach Drone Solutions LLC. - Petition/Renewal",
+      "url": "https://www.regulations.gov/document/FAA-2024-2217-0008",
+      "agency": "FAA",
+      "identifier": "FAA-2024-2217",
+      "date": "2026-12-07",
+      "deadline": null,
+      "summary": "Total Reach Drone Solutions LLC. - Petition/Renewal",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-08T01:30:30.334996+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2024-2195-0005",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4578,126 +4666,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2024-1854-0004",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Veray Drone Services - Petition for Extension",
-      "url": "https://www.regulations.gov/document/FAA-2024-1854-0004",
-      "agency": "FAA",
-      "identifier": "FAA-2024-1854",
-      "date": "2026-11-17",
-      "deadline": null,
-      "summary": "Veray Drone Services - Petition for Extension",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-18T00:39:19.615283+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2024-0181-0006",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Ascension Drone Services, LLC - Amendment",
-      "url": "https://www.regulations.gov/document/FAA-2024-0181-0006",
-      "agency": "FAA",
-      "identifier": "FAA-2024-0181",
-      "date": "2026-11-12",
-      "deadline": null,
-      "summary": "Ascension Drone Services, LLC - Amendment",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-12T23:16:51.136954+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-14787-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Texas Precision Drone Works, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-14787-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-14787",
-      "date": "2026-11-10",
-      "deadline": null,
-      "summary": "Texas Precision Drone Works, LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-10T22:57:55.441177+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2024-2230-0004",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Wirz Drone LLC - Petition for Extension",
-      "url": "https://www.regulations.gov/document/FAA-2024-2230-0004",
-      "agency": "FAA",
-      "identifier": "FAA-2024-2230",
-      "date": "2026-11-10",
-      "deadline": null,
-      "summary": "Wirz Drone LLC - Petition for Extension",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-10T22:57:55.441177+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-14788-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Davidson Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-14788-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-14788",
-      "date": "2026-11-10",
-      "deadline": null,
-      "summary": "Davidson Drone Services, LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-10T22:57:55.441177+00:00",
-      "is_new": false
-    },
-    {
       "id": "Regulations.gov:FAA-2023-2180-0009",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4959,8 +4927,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "38 kept",
-      "count": 38
+      "detail": "40 kept",
+      "count": 40
     },
     {
       "name": "FCC ECFS",
@@ -4983,8 +4951,8 @@
     {
       "name": "CourtListener",
       "status": "ok",
-      "detail": "12 kept",
-      "count": 12
+      "detail": "9 kept; 1 query error(s)",
+      "count": 9
     },
     {
       "name": "USAspending",
@@ -4994,17 +4962,17 @@
     }
   ],
   "stats": {
-    "total": 179,
-    "new": 12,
+    "total": 178,
+    "new": 10,
     "by_category": {
-      "regulatory": 103,
+      "regulatory": 105,
       "procurement": 60,
-      "litigation": 12,
+      "litigation": 9,
       "legislative": 4
     },
     "by_domain": {
-      "air": 141,
-      "supply-chain": 81,
+      "air": 140,
+      "supply-chain": 78,
       "spectrum": 16,
       "defense": 12,
       "ground": 6
@@ -5012,9 +4980,9 @@
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 26,
+      "Regulations.gov": 28,
       "Federal Register": 15,
-      "CourtListener": 12,
+      "CourtListener": 9,
       "Congress.gov": 4
     }
   },
@@ -5082,19 +5050,6 @@
       "deadline": null,
       "count": 3,
       "latest": "2026-11-03"
-    },
-    {
-      "key": "dji-cadc-1260h",
-      "label": "DJI 1260H appeal (D.C. Circuit)",
-      "category": "litigation",
-      "agency": "",
-      "domain": [
-        "supply-chain",
-        "air"
-      ],
-      "deadline": null,
-      "count": 3,
-      "latest": "2026-03-09"
     },
     {
       "key": "commerce-icts-232",
@@ -5193,6 +5148,19 @@
       "agency": "",
       "domain": [
         "defense"
+      ],
+      "deadline": null,
+      "count": 0,
+      "latest": ""
+    },
+    {
+      "key": "dji-cadc-1260h",
+      "label": "DJI 1260H appeal (D.C. Circuit)",
+      "category": "litigation",
+      "agency": "",
+      "domain": [
+        "supply-chain",
+        "air"
       ],
       "deadline": null,
       "count": 0,
