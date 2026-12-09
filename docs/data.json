@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T03:22:26.872117+00:00",
-  "generated_human": "2026-12-09 03:22 UTC",
+  "generated_at": "2026-12-09T20:07:15.016448+00:00",
+  "generated_human": "2026-12-09 20:07 UTC",
   "demo": false,
   "items": [
     {
@@ -132,34 +132,6 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-11-20T19:41:12.092313+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:USTR-2026-0497-0007",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Supporting Material",
-      "title": "Russia's Implementation of Its WTO Commitments 10.14.26- Transcript",
-      "url": "https://www.regulations.gov/document/USTR-2026-0497-0007",
-      "agency": "USTR",
-      "identifier": "USTR-2026-0497",
-      "date": "2026-11-19",
-      "deadline": null,
-      "summary": "Russia's Implementation of Its WTO Commitments 10.14.26- Transcript",
-      "score": 80,
-      "domains": [
-        "air",
-        "supply-chain"
-      ],
-      "matched_terms": [
-        "ustr-2026"
-      ],
-      "watchlist": {
-        "key": "ustr-301",
-        "label": "USTR Section 301 (Drone Investigation)"
-      },
-      "extra": {},
-      "first_seen": "2026-11-20T06:04:08.501044+00:00",
       "is_new": false
     },
     {
@@ -647,12 +619,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083283",
+      "id": "FCC ECFS:26110083280",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083283/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -672,45 +644,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-09T03:22:26.872117+00:00",
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
       "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083239",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083239/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083399",
+      "id": "FCC ECFS:26110083263",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083399/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -730,7 +673,36 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-09T03:22:26.872117+00:00",
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083338",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
       "is_new": true
     },
     {
@@ -2222,7 +2194,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Congress.gov:119-s-3481",
@@ -2344,7 +2316,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:72502129",
@@ -2370,7 +2342,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:72380208",
@@ -2396,7 +2368,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:71665018",
@@ -2424,7 +2396,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:70808134",
@@ -2450,7 +2422,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:73245454",
@@ -2476,7 +2448,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:69153875",
@@ -2502,7 +2474,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:67042850",
@@ -2528,7 +2500,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:4139710",
@@ -2554,7 +2526,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:6225353",
@@ -2580,7 +2552,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "CourtListener:4139469",
@@ -2606,7 +2578,7 @@
       },
       "extra": {},
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W912CH26CA023",
@@ -3012,7 +2984,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:693KA824F00073",
@@ -3275,7 +3247,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-09T03:22:26.872117+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W912CH26FA127",
@@ -4278,6 +4250,198 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-15992-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "True American Drone Service LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15992-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15992",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "True American Drone Service LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15981-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "VIC’S DRONE SERVICES - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15981-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15981",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "VIC’S DRONE SERVICES - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15995-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "South Texas Precision Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15995-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15995",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "South Texas Precision Drone Services LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15993-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "PrecisionAg Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15993-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15993",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "PrecisionAg Drone Services, LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15999-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "BELLMAN DRONE SERVICE LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15999-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15999",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "BELLMAN DRONE SERVICE LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16003-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "TOP DRONE AG SERVICE LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16003-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16003",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "TOP DRONE AG SERVICE LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15980-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "ACG DRONE SPRAYING LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15980-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15980",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "ACG DRONE SPRAYING LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2024-0181-0007",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Ascension Drone Services, LLC - Additional Information",
+      "url": "https://www.regulations.gov/document/FAA-2024-0181-0007",
+      "agency": "FAA",
+      "identifier": "FAA-2024-0181",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "Ascension Drone Services, LLC - Additional Information",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-09T20:07:15.016448+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2026-15852-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4518,17 +4682,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-15589-0001",
+      "id": "Regulations.gov:FAA-2024-1133-0008",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Aero Precision Drone Operations LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15589-0001",
+      "title": "Precision Drone LLC - Request for Extension",
+      "url": "https://www.regulations.gov/document/FAA-2024-1133-0008",
       "agency": "FAA",
-      "identifier": "FAA-2026-15589",
+      "identifier": "FAA-2024-1133",
       "date": "2026-12-02",
       "deadline": null,
-      "summary": "Aero Precision Drone Operations LLC - Petition",
+      "summary": "Precision Drone LLC - Request for Extension",
       "score": 20,
       "domains": [
         "air"
@@ -4542,17 +4706,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2024-1133-0008",
+      "id": "Regulations.gov:FAA-2026-15589-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Precision Drone LLC - Request for Extension",
-      "url": "https://www.regulations.gov/document/FAA-2024-1133-0008",
+      "title": "Aero Precision Drone Operations LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15589-0001",
       "agency": "FAA",
-      "identifier": "FAA-2024-1133",
+      "identifier": "FAA-2026-15589",
       "date": "2026-12-02",
       "deadline": null,
-      "summary": "Precision Drone LLC - Request for Extension",
+      "summary": "Aero Precision Drone Operations LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4664,126 +4828,6 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-11-24T22:00:26.407888+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-15249-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Drone Wash, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15249-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15249",
-      "date": "2026-11-19",
-      "deadline": null,
-      "summary": "Drone Wash, LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-19T20:06:16.936137+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2007-0001-1023",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Drone Wash LLC. - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2007-0001-1023",
-      "agency": "FAA",
-      "identifier": "FAA-2007-0001",
-      "date": "2026-11-19",
-      "deadline": null,
-      "summary": "Drone Wash LLC. - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-19T20:06:16.936137+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2007-0001-1022",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Top Flight Drone Co. LLC. - Petition/Rulemaking",
-      "url": "https://www.regulations.gov/document/FAA-2007-0001-1022",
-      "agency": "FAA",
-      "identifier": "FAA-2007-0001",
-      "date": "2026-11-18",
-      "deadline": null,
-      "summary": "Top Flight Drone Co. LLC. - Petition/Rulemaking",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-18T23:59:04.310953+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-15051-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Top Flight Drone Co. LLC. - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15051-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15051",
-      "date": "2026-11-18",
-      "deadline": null,
-      "summary": "Top Flight Drone Co. LLC. - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-18T23:59:04.310953+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2023-1831-0003",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Ag Drone Applications LLC - Request for Extension",
-      "url": "https://www.regulations.gov/document/FAA-2023-1831-0003",
-      "agency": "FAA",
-      "identifier": "FAA-2023-1831",
-      "date": "2026-11-18",
-      "deadline": null,
-      "summary": "Ag Drone Applications LLC - Request for Extension",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-11-18T23:59:04.310953+00:00",
       "is_new": false
     },
     {
@@ -5048,8 +5092,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "40 kept",
-      "count": 40
+      "detail": "42 kept",
+      "count": 42
     },
     {
       "name": "FCC ECFS",
@@ -5083,17 +5127,17 @@
     }
   ],
   "stats": {
-    "total": 182,
-    "new": 17,
+    "total": 184,
+    "new": 11,
     "by_category": {
-      "regulatory": 106,
+      "regulatory": 108,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 146,
-      "supply-chain": 81,
+      "air": 148,
+      "supply-chain": 80,
       "spectrum": 16,
       "defense": 12,
       "ground": 6
@@ -5101,7 +5145,7 @@
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 28,
+      "Regulations.gov": 30,
       "Federal Register": 16,
       "CourtListener": 12,
       "Congress.gov": 4
@@ -5199,19 +5243,6 @@
       "latest": "2025-08-08"
     },
     {
-      "key": "ustr-301",
-      "label": "USTR Section 301 (Drone Investigation)",
-      "category": "regulatory",
-      "agency": "USTR",
-      "domain": [
-        "supply-chain",
-        "air"
-      ],
-      "deadline": null,
-      "count": 1,
-      "latest": "2026-11-19"
-    },
-    {
       "key": "guard-act",
       "label": "GUARD Act of 2026 (H.R. 9129, robotics on FCC Covered List)",
       "category": "legislative",
@@ -5262,6 +5293,19 @@
       "deadline": null,
       "count": 1,
       "latest": "2026-09-22"
+    },
+    {
+      "key": "ustr-301",
+      "label": "USTR Section 301 (Drone Investigation)",
+      "category": "regulatory",
+      "agency": "USTR",
+      "domain": [
+        "supply-chain",
+        "air"
+      ],
+      "deadline": null,
+      "count": 0,
+      "latest": ""
     },
     {
       "key": "ndaa",
