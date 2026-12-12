@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T08:57:53.412297+00:00",
-  "generated_human": "2026-12-11 08:57 UTC",
+  "generated_at": "2026-12-12T05:21:04.158144+00:00",
+  "generated_human": "2026-12-12 05:21 UTC",
   "demo": false,
   "items": [
     {
@@ -619,41 +619,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083280",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083263",
+      "id": "FCC ECFS:26110083380",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -673,16 +644,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
+      "first_seen": "2026-12-12T05:21:04.158144+00:00",
       "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083338",
+      "id": "FCC ECFS:26110083324",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -702,7 +673,36 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
+      "first_seen": "2026-12-12T05:21:04.158144+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083243",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-12T05:21:04.158144+00:00",
       "is_new": true
     },
     {
@@ -2726,7 +2726,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:OMB-2026-0133-0001",
@@ -2752,7 +2752,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:70Z02325F71100013",
@@ -2893,7 +2893,7 @@
       ],
       "watchlist": null,
       "extra": {
-        "amount": 17167346.83,
+        "amount": 17385578.13,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
@@ -2957,6 +2957,35 @@
       },
       "first_seen": "2026-11-04T13:54:42.431514+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:70T05026F6116N006",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "DEDRONE DEFENSE LLC: THIS SPLIT AWARD IS ISSUED UNDER THE EXISTING INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) 70RDA226D00000001 CONTRACT",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T05026F6116N006_7013_70RDA226D00000001_7001",
+      "agency": "Department of Homeland Security",
+      "identifier": "70T05026F6116N006",
+      "date": "2026-09-30",
+      "deadline": null,
+      "summary": "THIS SPLIT AWARD IS ISSUED UNDER THE EXISTING INDEFINITE DELIVERY, INDEFINITE QUANTITY (IDIQ) 70RDA226D00000001 CONTRACT TO OBTAIN FIXED-SITE AND PORTABLE COUNTER-UAS CAPABILITY CONSISTING OF A D-FEND ENFORCEAIR2 MITIGATION SYSTEM INTEGRATE.",
+      "score": 34,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "uas",
+        "counter-uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 1412398.64,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-12T05:21:04.158144+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA228026P0001",
@@ -3220,6 +3249,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:FA862926FB077",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "ANDURIL INDUSTRIES, INC.: THE CONTRACTOR MUST EXECUTE ALL REQUIREMENTS OF THIS DELIVERY ORDER IN ACCORDANCE WITH THE SOW ATTACHED TO THIS CONTRACT",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA862926FB077_9700_FA862926DB002_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA862926FB077",
+      "date": "2026-08-31",
+      "deadline": null,
+      "summary": "THE CONTRACTOR MUST EXECUTE ALL REQUIREMENTS OF THIS DELIVERY ORDER IN ACCORDANCE WITH THE SOW ATTACHED TO THIS CONTRACT, DATED 25 AUGUST 2026.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 1388900.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-12T05:21:04.158144+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W58RGZ26F0399",
       "source": "USAspending",
       "category": "procurement",
@@ -3271,7 +3323,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA489026F0120",
@@ -3298,7 +3350,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W912CH26CA048",
@@ -3318,33 +3370,6 @@
       "watchlist": null,
       "extra": {
         "amount": 1671550.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-10T13:24:54.091551+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:W50S9E26CA001",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "NANTRAK TACTICAL LLC: THIS AWARD IS A SEQUENTIAL PHASE II CONTRACT IAW SBIR/STTR POLICY DIRECTIVE 2025-3396, AND THE SUBJECT FIRST PHASE II AW",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W50S9E26CA001_9700_-NONE-_-NONE-",
-      "agency": "Department of Defense",
-      "identifier": "W50S9E26CA001",
-      "date": "2026-07-31",
-      "deadline": null,
-      "summary": "THIS AWARD IS A SEQUENTIAL PHASE II CONTRACT IAW SBIR/STTR POLICY DIRECTIVE 2025-3396, AND THE SUBJECT FIRST PHASE II AWARD IS FA864924P0523, AFX23D-TCSO1. DEVELOPMENT AND DELIVERY OF A 40MM LAUNCHED ELECTRONIC WARFARE DRONE WITH EW -BRAIN- DOCK.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 1800000.0,
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-10T13:24:54.091551+00:00",
@@ -3522,6 +3547,34 @@
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:140D0426F0680",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "OVERWATCH AERO LLC: EXCLUSIVE USE (EU) UNMANNED AIRCRAFT SYSTEMS (UAS) EMERGENCY FIRE FLIGHT SERVICES",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0680_1406_140D0426D0056_1406",
+      "agency": "Department of the Interior",
+      "identifier": "140D0426F0680",
+      "date": "2026-06-15",
+      "deadline": null,
+      "summary": "EXCLUSIVE USE (EU) UNMANNED AIRCRAFT SYSTEMS (UAS) EMERGENCY FIRE FLIGHT SERVICES",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 1395125.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-12T05:21:04.158144+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:W900KK26FA104",
@@ -3885,29 +3938,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:N0001923F0041",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: THE PURPOSE OF THIS DELIVERY ORDER IS TO RETROFIT B9, B10, MB6P INTO THE IFC4.2 CONFIGURATION.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F0041_9700_N0001920G0005_9700",
-      "agency": "Department of Defense",
-      "identifier": "N0001923F0041",
-      "date": "2023-08-23",
-      "deadline": null,
-      "summary": "THE PURPOSE OF THIS DELIVERY ORDER IS TO RETROFIT B9, B10, MB6P INTO THE IFC4.2 CONFIGURATION.",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 220525476.78,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:693KA823F00244",
       "source": "USAspending",
       "category": "procurement",
@@ -4108,33 +4138,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:FA002120F0017",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "CREATIVE IT SOLUTIONS LLC: UNMANNED AIRCRAFT SYSTEMS BRANCH SUPPORT SERVICES",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA002120F0017_9700_47QRAD20D1023_4732",
-      "agency": "Department of Defense",
-      "identifier": "FA002120F0017",
-      "date": "2020-08-03",
-      "deadline": null,
-      "summary": "UNMANNED AIRCRAFT SYSTEMS BRANCH SUPPORT SERVICES",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 4684072.08,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-04T07:35:25.160773+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:19AQMM18F4923",
       "source": "USAspending",
       "category": "procurement",
@@ -4231,7 +4234,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-20734",
@@ -4284,7 +4287,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15992-0001",
@@ -4308,7 +4311,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15995-0001",
@@ -4332,7 +4335,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15993-0001",
@@ -4356,7 +4359,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15999-0001",
@@ -4380,7 +4383,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-16003-0001",
@@ -4404,7 +4407,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15980-0001",
@@ -4428,7 +4431,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-0181-0007",
@@ -4452,7 +4455,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15981-0001",
@@ -4476,7 +4479,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15852-0001",
@@ -4500,7 +4503,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15849-0001",
@@ -4524,7 +4527,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2023-0225-0007",
@@ -4548,7 +4551,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2007-0001-1030",
@@ -4572,7 +4575,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-2115-0005",
@@ -4596,7 +4599,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15846-0001",
@@ -4620,7 +4623,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-2217-0008",
@@ -4644,7 +4647,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-2195-0005",
@@ -4668,7 +4671,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-0359-0004",
@@ -4692,7 +4695,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15610-0001",
@@ -4716,7 +4719,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-1133-0008",
@@ -4740,7 +4743,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-15589-0001",
@@ -4764,7 +4767,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-14456-0004",
@@ -4788,7 +4791,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-14456-0003",
@@ -4812,7 +4815,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-23953",
@@ -4865,7 +4868,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2023-2180-0009",
@@ -4889,7 +4892,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-21053",
@@ -5058,7 +5061,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-17375",
@@ -5165,7 +5168,7 @@
   ],
   "stats": {
     "total": 185,
-    "new": 34,
+    "new": 6,
     "by_category": {
       "regulatory": 109,
       "procurement": 60,
@@ -5176,7 +5179,7 @@
       "air": 152,
       "supply-chain": 80,
       "spectrum": 16,
-      "defense": 11,
+      "defense": 12,
       "ground": 6
     },
     "by_source": {
@@ -5372,7 +5375,7 @@
   "deadlines": [
     {
       "deadline": "2027-01-08",
-      "days": 28,
+      "days": 27,
       "title": "American Security Drone Act of 2023; Unmanned Aircraft System List of Associated Elements",
       "identifier": "OMB-2026-0133",
       "category": "regulatory",
