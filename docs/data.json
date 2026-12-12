@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T05:21:04.158144+00:00",
-  "generated_human": "2026-12-12 05:21 UTC",
+  "generated_at": "2026-12-12T21:42:56.952309+00:00",
+  "generated_human": "2026-12-12 21:42 UTC",
   "demo": false,
   "items": [
     {
@@ -645,7 +645,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-12T05:21:04.158144+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083324",
@@ -674,7 +674,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-12T05:21:04.158144+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083243",
@@ -703,7 +703,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-12T05:21:04.158144+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2079,17 +2079,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1629",
+      "id": "Regulations.gov:FAA-2026-4558-1630",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from Karin L",
+      "summary": "Comment from American Chemistry Council",
       "score": 80,
       "domains": [
         "air"
@@ -2105,8 +2105,8 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-06T20:02:31.203959+00:00",
-      "is_new": false
+      "first_seen": "2026-12-12T21:42:56.952309+00:00",
+      "is_new": true
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2985,7 +2985,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-12T05:21:04.158144+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA228026P0001",
@@ -3269,7 +3269,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-12T05:21:04.158144+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W58RGZ26F0399",
@@ -3574,7 +3574,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-12T05:21:04.158144+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W900KK26FA104",
@@ -5168,7 +5168,7 @@
   ],
   "stats": {
     "total": 185,
-    "new": 6,
+    "new": 1,
     "by_category": {
       "regulatory": 109,
       "procurement": 60,
