@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:42:56.952309+00:00",
-  "generated_human": "2026-12-12 21:42 UTC",
+  "generated_at": "2026-12-13T12:01:32.490938+00:00",
+  "generated_human": "2026-12-13 12:01 UTC",
   "demo": false,
   "items": [
     {
@@ -2079,17 +2079,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1630",
+      "id": "Regulations.gov:FAA-2026-4558-1629",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from American Chemistry Council",
+      "summary": "Comment from Karin L",
       "score": 80,
       "domains": [
         "air"
@@ -2105,7 +2105,7 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-12T21:42:56.952309+00:00",
+      "first_seen": "2026-12-13T12:01:32.490938+00:00",
       "is_new": true
     },
     {
@@ -3097,36 +3097,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-06T06:19:54.960863+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Federal Register:2026-16628",
-      "source": "Federal Register",
-      "category": "regulatory",
-      "type": "Final Rule",
-      "title": "Streamlining Export Controls for Drone Exports",
-      "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16628/streamlining-export-controls-for-drone-exports",
-      "agency": "Commerce Department, Industry and Security Bureau",
-      "identifier": "Docket No. 260723-0178",
-      "date": "2026-08-14",
-      "deadline": null,
-      "summary": "The Bureau of Industry and Security (BIS) is easing export controls on certain Unmanned Aerial Vehicles (UAVs or drones) and related parts, components, accessories, attachments, technology, and software under the Export Administration Regulations (EAR). Specifically, this rule: eliminates wind gust tolerance as a parameter for determining UAV controls under the EAR; increases the threshold for national security controls on certain UAVs from an endurance of 30 minutes to an endurance of 3 hours; makes conforming changes to remove national security controls on software and technology associated ",
-      "score": 32,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uav",
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "comment_url": null,
-        "dockets": [
-          "Docket No. 260723-0178"
-        ]
-      },
-      "first_seen": "2026-08-14T13:07:51.036627+00:00",
       "is_new": false
     },
     {
@@ -4177,7 +4147,7 @@
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 352834981.32,
+        "amount": 354111827.72,
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
@@ -5064,6 +5034,35 @@
       "is_new": false
     },
     {
+      "id": "Federal Register:C1-2026-16628",
+      "source": "Federal Register",
+      "category": "regulatory",
+      "type": "Final Rule",
+      "title": "Streamlining Export Controls for Drone Exports",
+      "url": "https://www.federalregister.gov/documents/2026/08/28/C1-2026-16628/streamlining-export-controls-for-drone-exports",
+      "agency": "Commerce Department, Industry and Security Bureau",
+      "identifier": "Docket No. 260723-0178",
+      "date": "2026-08-28",
+      "deadline": null,
+      "summary": "",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {
+        "comment_url": null,
+        "dockets": [
+          "Docket No. 260723-0178"
+        ]
+      },
+      "first_seen": "2026-12-13T12:01:32.490938+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-17375",
       "source": "Federal Register",
       "category": "regulatory",
@@ -5126,8 +5125,8 @@
     {
       "name": "Federal Register",
       "status": "ok",
-      "detail": "18 kept",
-      "count": 18
+      "detail": "17 kept",
+      "count": 17
     },
     {
       "name": "Regulations.gov",
@@ -5168,7 +5167,7 @@
   ],
   "stats": {
     "total": 185,
-    "new": 1,
+    "new": 2,
     "by_category": {
       "regulatory": 109,
       "procurement": 60,
@@ -5375,7 +5374,7 @@
   "deadlines": [
     {
       "deadline": "2027-01-08",
-      "days": 27,
+      "days": 26,
       "title": "American Security Drone Act of 2023; Unmanned Aircraft System List of Associated Elements",
       "identifier": "OMB-2026-0133",
       "category": "regulatory",
