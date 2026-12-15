@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T03:42:38.262997+00:00",
-  "generated_human": "2026-12-14 03:42 UTC",
+  "generated_at": "2026-12-15T00:49:09.238752+00:00",
+  "generated_human": "2026-12-15 00:49 UTC",
   "demo": false,
   "items": [
     {
@@ -645,7 +645,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-14T03:42:38.262997+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -674,7 +674,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-14T03:42:38.262997+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -703,7 +703,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-14T03:42:38.262997+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2079,17 +2079,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1630",
+      "id": "Regulations.gov:FAA-2026-4558-1629",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from American Chemistry Council",
+      "summary": "Comment from Karin L",
       "score": 80,
       "domains": [
         "air"
@@ -2105,7 +2105,7 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-14T03:42:38.262997+00:00",
+      "first_seen": "2026-12-15T00:49:09.238752+00:00",
       "is_new": true
     },
     {
@@ -4236,6 +4236,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-16171-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Drone Amplified - Petition/Rulemaking",
+      "url": "https://www.regulations.gov/document/FAA-2026-16171-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16171",
+      "date": "2026-12-14",
+      "deadline": null,
+      "summary": "Drone Amplified - Petition/Rulemaking",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-15T00:49:09.238752+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2024-2659-0004",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -5131,8 +5155,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "43 kept",
-      "count": 43
+      "detail": "44 kept",
+      "count": 44
     },
     {
       "name": "FCC ECFS",
@@ -5166,16 +5190,16 @@
     }
   ],
   "stats": {
-    "total": 185,
-    "new": 4,
+    "total": 186,
+    "new": 2,
     "by_category": {
-      "regulatory": 109,
+      "regulatory": 110,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 152,
+      "air": 153,
       "supply-chain": 80,
       "spectrum": 16,
       "defense": 12,
@@ -5184,7 +5208,7 @@
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 31,
+      "Regulations.gov": 32,
       "Federal Register": 16,
       "CourtListener": 12,
       "Congress.gov": 4
@@ -5374,7 +5398,7 @@
   "deadlines": [
     {
       "deadline": "2027-01-08",
-      "days": 25,
+      "days": 24,
       "title": "American Security Drone Act of 2023; Unmanned Aircraft System List of Associated Elements",
       "identifier": "OMB-2026-0133",
       "category": "regulatory",
