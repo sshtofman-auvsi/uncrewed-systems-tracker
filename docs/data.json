@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T16:48:25.685235+00:00",
-  "generated_human": "2026-12-16 16:48 UTC",
+  "generated_at": "2026-12-16T23:49:30.500856+00:00",
+  "generated_human": "2026-12-16 23:49 UTC",
   "demo": false,
   "items": [
     {
@@ -680,7 +680,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-16T16:48:25.685235+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -709,7 +709,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-16T16:48:25.685235+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -738,7 +738,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-16T16:48:25.685235+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -4189,6 +4189,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2023-1271-0031",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "List of Approved Unmanned Aircraft Systems under Section 44807 (December 15, 2026)",
+      "url": "https://www.regulations.gov/document/FAA-2023-1271-0031",
+      "agency": "FAA",
+      "identifier": "FAA-2023-1271",
+      "date": "2026-12-16",
+      "deadline": null,
+      "summary": "List of Approved Unmanned Aircraft Systems under Section 44807 (December 15, 2026)",
+      "score": 22,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-16T23:49:30.500856+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-22953",
       "source": "Federal Register",
       "category": "regulatory",
@@ -4269,6 +4293,30 @@
       },
       "first_seen": "2026-10-09T12:43:33.675357+00:00",
       "is_new": false
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16308-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "RUSH POINT DRONE SOLUTIONS, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16308-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16308",
+      "date": "2026-12-16",
+      "deadline": null,
+      "summary": "RUSH POINT DRONE SOLUTIONS, LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-16T23:49:30.500856+00:00",
+      "is_new": true
     },
     {
       "id": "Federal Register:2026-25477",
@@ -4516,6 +4564,54 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2024-0181-0007",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Ascension Drone Services, LLC - Additional Information",
+      "url": "https://www.regulations.gov/document/FAA-2024-0181-0007",
+      "agency": "FAA",
+      "identifier": "FAA-2024-0181",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "Ascension Drone Services, LLC - Additional Information",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-11T08:57:53.412297+00:00",
+      "is_new": false
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-15981-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "VIC’S DRONE SERVICES - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-15981-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-15981",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "VIC’S DRONE SERVICES - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-11T08:57:53.412297+00:00",
+      "is_new": false
+    },
+    {
       "id": "Regulations.gov:FAA-2026-15993-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4575,54 +4671,6 @@
       "date": "2026-12-09",
       "deadline": null,
       "summary": "TOP DRONE AG SERVICE LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2024-0181-0007",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Ascension Drone Services, LLC - Additional Information",
-      "url": "https://www.regulations.gov/document/FAA-2024-0181-0007",
-      "agency": "FAA",
-      "identifier": "FAA-2024-0181",
-      "date": "2026-12-09",
-      "deadline": null,
-      "summary": "Ascension Drone Services, LLC - Additional Information",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-15981-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "VIC’S DRONE SERVICES - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15981-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15981",
-      "date": "2026-12-09",
-      "deadline": null,
-      "summary": "VIC’S DRONE SERVICES - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5278,7 +5326,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-16T16:48:25.685235+00:00",
-      "is_new": true
+      "is_new": false
     }
   ],
   "sources": [
@@ -5291,8 +5339,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "47 kept",
-      "count": 47
+      "detail": "49 kept",
+      "count": 49
     },
     {
       "name": "FCC ECFS",
@@ -5326,16 +5374,16 @@
     }
   ],
   "stats": {
-    "total": 191,
-    "new": 4,
+    "total": 193,
+    "new": 2,
     "by_category": {
-      "regulatory": 115,
+      "regulatory": 117,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 158,
+      "air": 160,
       "supply-chain": 81,
       "spectrum": 16,
       "defense": 11,
@@ -5344,7 +5392,7 @@
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 35,
+      "Regulations.gov": 37,
       "Federal Register": 18,
       "CourtListener": 12,
       "Congress.gov": 4
