@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T04:55:56.669707+00:00",
-  "generated_human": "2026-12-17 04:55 UTC",
+  "generated_at": "2026-12-17T12:32:56.418713+00:00",
+  "generated_human": "2026-12-17 12:32 UTC",
   "demo": false,
   "items": [
     {
@@ -654,70 +654,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083380",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083324",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083243",
+      "id": "FCC ECFS:26110083280",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -737,7 +679,65 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-17T04:55:56.669707+00:00",
+      "first_seen": "2026-12-17T12:32:56.418713+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083263",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-17T12:32:56.418713+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083338",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-17T12:32:56.418713+00:00",
       "is_new": true
     },
     {
@@ -2114,17 +2114,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1629",
+      "id": "Regulations.gov:FAA-2026-4558-1630",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from Karin L",
+      "summary": "Comment from American Chemistry Council",
       "score": 80,
       "domains": [
         "air"
@@ -2140,8 +2140,8 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-15T00:49:09.238752+00:00",
-      "is_new": false
+      "first_seen": "2026-12-17T12:32:56.418713+00:00",
+      "is_new": true
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2961,7 +2961,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W912CH26FA117",
@@ -2990,7 +2990,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA228026P0001",
@@ -3129,7 +3129,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:89233127FNA400832",
@@ -3302,7 +3302,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:89233126FNA400803",
@@ -3356,7 +3356,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W912CH26FA127",
@@ -3406,7 +3406,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001926F1059",
@@ -3771,7 +3771,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001923F0578",
@@ -3867,7 +3867,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001923C0033",
@@ -3913,7 +3913,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:N0001922C0048",
@@ -4086,7 +4086,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:19AQMM18F4923",
@@ -4132,7 +4132,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:NNG17FD73C",
@@ -4178,7 +4178,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2023-1271-0031",
@@ -5338,7 +5338,7 @@
   ],
   "stats": {
     "total": 192,
-    "new": 15,
+    "new": 4,
     "by_category": {
       "regulatory": 116,
       "procurement": 60,
