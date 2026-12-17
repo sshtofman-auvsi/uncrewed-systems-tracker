@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T12:32:56.418713+00:00",
-  "generated_human": "2026-12-17 12:32 UTC",
+  "generated_at": "2026-12-17T21:52:14.352595+00:00",
+  "generated_human": "2026-12-17 21:52 UTC",
   "demo": false,
   "items": [
     {
@@ -680,7 +680,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-17T12:32:56.418713+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -709,7 +709,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-17T12:32:56.418713+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -738,7 +738,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-17T12:32:56.418713+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2141,7 +2141,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-17T12:32:56.418713+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -4287,6 +4287,198 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-16438-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Coastal Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16438",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Coastal Drone Services LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16451-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "PA Drone Works LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16451",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "PA Drone Works LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16447-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Erickson Drone AG Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16447-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16447",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Erickson Drone AG Services LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16455-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Outdoor Mafia Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16455-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16455",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Outdoor Mafia Drone Services LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16445-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Smart Agri Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16445-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16445",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Smart Agri Drone Services LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16436-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "B-Line AG Drone LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16436-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16436",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "B-Line AG Drone LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16440-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Precision AG Drone LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16440-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16440",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Precision AG Drone LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16448-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Golden Prairie Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16448-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16448",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Golden Prairie Drone Services, LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2026-16308-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4364,54 +4556,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16282-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Palmetto Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16282-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-16282",
-      "date": "2026-12-15",
-      "deadline": null,
-      "summary": "Palmetto Drone Services LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-16T02:00:31.721362+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-16271-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Simper Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16271-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-16271",
-      "date": "2026-12-15",
-      "deadline": null,
-      "summary": "Simper Drone Services LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-16T02:00:31.721362+00:00",
-      "is_new": false
-    },
-    {
       "id": "Regulations.gov:FAA-2025-0044-0004",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4447,6 +4591,54 @@
       "date": "2026-12-15",
       "deadline": null,
       "summary": "712 AG Drone Spraying LLC - Petition for Extension",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-16T02:00:31.721362+00:00",
+      "is_new": false
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16282-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Palmetto Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16282-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16282",
+      "date": "2026-12-15",
+      "deadline": null,
+      "summary": "Palmetto Drone Services LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-16T02:00:31.721362+00:00",
+      "is_new": false
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16271-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Simper Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16271-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16271",
+      "date": "2026-12-15",
+      "deadline": null,
+      "summary": "Simper Drone Services LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4508,6 +4700,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2024-0181-0007",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Ascension Drone Services, LLC - Additional Information",
+      "url": "https://www.regulations.gov/document/FAA-2024-0181-0007",
+      "agency": "FAA",
+      "identifier": "FAA-2024-0181",
+      "date": "2026-12-09",
+      "deadline": null,
+      "summary": "Ascension Drone Services, LLC - Additional Information",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-11T08:57:53.412297+00:00",
+      "is_new": false
+    },
+    {
       "id": "Regulations.gov:FAA-2026-15992-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4543,30 +4759,6 @@
       "date": "2026-12-09",
       "deadline": null,
       "summary": "South Texas Precision Drone Services LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2024-0181-0007",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Ascension Drone Services, LLC - Additional Information",
-      "url": "https://www.regulations.gov/document/FAA-2024-0181-0007",
-      "agency": "FAA",
-      "identifier": "FAA-2024-0181",
-      "date": "2026-12-09",
-      "deadline": null,
-      "summary": "Ascension Drone Services, LLC - Additional Information",
       "score": 20,
       "domains": [
         "air"
@@ -4807,174 +4999,6 @@
       "date": "2026-12-07",
       "deadline": null,
       "summary": "TexAg Drone Services - Petition for Renewal",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-15846-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Drone Yield - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15846-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15846",
-      "date": "2026-12-07",
-      "deadline": null,
-      "summary": "Drone Yield - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2024-2217-0008",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Total Reach Drone Solutions LLC. - Petition/Renewal",
-      "url": "https://www.regulations.gov/document/FAA-2024-2217-0008",
-      "agency": "FAA",
-      "identifier": "FAA-2024-2217",
-      "date": "2026-12-07",
-      "deadline": null,
-      "summary": "Total Reach Drone Solutions LLC. - Petition/Renewal",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2024-2195-0005",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "KP Drone LLC - Petition for Amendment",
-      "url": "https://www.regulations.gov/document/FAA-2024-2195-0005",
-      "agency": "FAA",
-      "identifier": "FAA-2024-2195",
-      "date": "2026-12-04",
-      "deadline": null,
-      "summary": "KP Drone LLC - Petition for Amendment",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2025-0359-0004",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Mountaineer Drone Services, LLC - Petition for Extension",
-      "url": "https://www.regulations.gov/document/FAA-2025-0359-0004",
-      "agency": "FAA",
-      "identifier": "FAA-2025-0359",
-      "date": "2026-12-03",
-      "deadline": null,
-      "summary": "Mountaineer Drone Services, LLC - Petition for Extension",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-15610-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "BAMBAUER DRONE SERVICES LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15610-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15610",
-      "date": "2026-12-02",
-      "deadline": null,
-      "summary": "BAMBAUER DRONE SERVICES LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2024-1133-0008",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Precision Drone LLC - Request for Extension",
-      "url": "https://www.regulations.gov/document/FAA-2024-1133-0008",
-      "agency": "FAA",
-      "identifier": "FAA-2024-1133",
-      "date": "2026-12-02",
-      "deadline": null,
-      "summary": "Precision Drone LLC - Request for Extension",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-15589-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Aero Precision Drone Operations LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15589-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15589",
-      "date": "2026-12-02",
-      "deadline": null,
-      "summary": "Aero Precision Drone Operations LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5302,8 +5326,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "49 kept",
-      "count": 49
+      "detail": "50 kept",
+      "count": 50
     },
     {
       "name": "FCC ECFS",
@@ -5337,16 +5361,16 @@
     }
   ],
   "stats": {
-    "total": 192,
-    "new": 4,
+    "total": 193,
+    "new": 8,
     "by_category": {
-      "regulatory": 116,
+      "regulatory": 117,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 158,
+      "air": 159,
       "supply-chain": 81,
       "spectrum": 16,
       "defense": 11,
@@ -5355,7 +5379,7 @@
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 37,
+      "Regulations.gov": 38,
       "Federal Register": 17,
       "CourtListener": 12,
       "Congress.gov": 4
