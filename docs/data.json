@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T04:13:09.863878+00:00",
-  "generated_human": "2026-12-19 04:13 UTC",
+  "generated_at": "2026-12-19T11:36:49.315054+00:00",
+  "generated_human": "2026-12-19 11:36 UTC",
   "demo": false,
   "items": [
     {
@@ -755,7 +755,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-19T04:13:09.863878+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083324",
@@ -784,7 +784,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-19T04:13:09.863878+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083243",
@@ -813,7 +813,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-19T04:13:09.863878+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2216,7 +2216,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-19T04:13:09.863878+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2836,6 +2836,34 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W15P7T21F0110",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "AMENTUM SERVICES, INC.: PURPOSE OF THIS ACTION IS TO AWARD RS3-20-0003 CONTRACT TASK ORDER W15P7T-17-D-0155 W15P7T-21-F-0110 FOR PMA 263 SMALL U",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W15P7T21F0110_9700_W15P7T17D0155_9700",
+      "agency": "Department of Defense",
+      "identifier": "W15P7T21F0110",
+      "date": "2021-05-19",
+      "deadline": null,
+      "summary": "PURPOSE OF THIS ACTION IS TO AWARD RS3-20-0003 CONTRACT TASK ORDER W15P7T-17-D-0155 W15P7T-21-F-0110 FOR PMA 263 SMALL UNMANNED AIRCRAFT SYSTEMS SERVICES IN PROGRAM EXECUTIVE OFFICE FOR UNMANNED AVIATION AND STRIKE WEAPONS (PEO U&W).",
+      "score": 36,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "small unmanned"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 99846965.62,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-19T11:36:49.315054+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-22535",
       "source": "Federal Register",
       "category": "regulatory",
@@ -2896,6 +2924,35 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W56KGU25C0009",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY: BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGU25C0009_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "W56KGU25C0009",
+      "date": "2025-03-18",
+      "deadline": null,
+      "summary": "BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
+      "score": 34,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "uas",
+        "counter uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 9220000.0,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-19T11:36:49.315054+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:FA807518F1658",
       "source": "USAspending",
       "category": "procurement",
@@ -2918,33 +2975,6 @@
       "watchlist": null,
       "extra": {
         "amount": 45587782.8,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:W912CH26FA153",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ANDURIL INDUSTRIES, INC.: MULTI-LAYERED, FIXED-SITE CUAS CAPABILITY AT THE DESIGNATED NORTHCOM FACILITY TO DETECT, TRACK, IDENTIFY, AND DEFEAT GRO",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA153_9700_W9128Z26DA001_9700",
-      "agency": "Department of Defense",
-      "identifier": "W912CH26FA153",
-      "date": "2027-03-10",
-      "deadline": null,
-      "summary": "MULTI-LAYERED, FIXED-SITE CUAS CAPABILITY AT THE DESIGNATED NORTHCOM FACILITY TO DETECT, TRACK, IDENTIFY, AND DEFEAT GROUP 1-3 UAS THREATS.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 7860465.0,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
@@ -3139,6 +3169,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W58RGZ26F0403",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "INTEGRATE DG LLC: PROJECT OFFICE LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE ITEMS IN SUPPORT OF CENTCOM.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0403_9700_W58RGZ26G0068_9700",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ26F0403",
+      "date": "2026-08-27",
+      "deadline": null,
+      "summary": "PROJECT OFFICE LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE ITEMS IN SUPPORT OF CENTCOM.",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 27827350.38,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-19T11:36:49.315054+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W58RGZ26F0399",
       "source": "USAspending",
       "category": "procurement",
@@ -3187,33 +3240,6 @@
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
       "is_new": false
-    },
-    {
-      "id": "USAspending:89233126FNA400803",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ANDURIL INDUSTRIES, INC.: THE TASK ORDER INCLUDES THE BASE YEAR TO INCLUDE OPERATIONS AND SUSTAINMENT. THE EFFORT SUPPORTS DEFENSE NUCLEAR SECURIT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_89233126FNA400803_8900_89233126DNA000072_8900",
-      "agency": "Department of Energy",
-      "identifier": "89233126FNA400803",
-      "date": "2026-07-28",
-      "deadline": null,
-      "summary": "THE TASK ORDER INCLUDES THE BASE YEAR TO INCLUDE OPERATIONS AND SUSTAINMENT. THE EFFORT SUPPORTS DEFENSE NUCLEAR SECURITY (DNS/NA-70) IN THE DESIGN, DEVELOPMENT, INTEGRATION, TESTING, DEPLOYMENT, AND SUSTAINMENT OF COLLABORATIVE AUTONOMOUS SYSTEMS FO",
-      "score": 30,
-      "domains": [
-        "defense"
-      ],
-      "matched_terms": [
-        "autonomous systems"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 5769619.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-19T04:13:09.863878+00:00",
-      "is_new": true
     },
     {
       "id": "USAspending:W58RGZ26F0365",
@@ -3270,6 +3296,33 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W58RGZ26F0359",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "INTEGRATE DG LLC: UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0359_9700_W58RGZ26G0068_9700",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ26F0359",
+      "date": "2026-07-09",
+      "deadline": null,
+      "summary": "UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 64015279.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-19T11:36:49.315054+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:FA480326F0037",
       "source": "USAspending",
       "category": "procurement",
@@ -3287,29 +3340,6 @@
       "watchlist": null,
       "extra": {
         "amount": 18811293.7,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:W900KK26FA112",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "KRATOS UNMANNED AERIAL SYSTEMS, INC: TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TARGET SYSTEMS FOR USE IN SENSOR PRESENTATIONS OR LIVE FIRE",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK26FA112_9700_W900KK23D0015_9700",
-      "agency": "Department of Defense",
-      "identifier": "W900KK26FA112",
-      "date": "2026-06-24",
-      "deadline": null,
-      "summary": "TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TARGET SYSTEMS FOR USE IN SENSOR PRESENTATIONS OR LIVE FIRE TRACKING AND ENGAGEMENT FOR WEAPONS SYSTEMS TESTING.",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 8308088.44,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
@@ -3435,29 +3465,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:N0001925F2571",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "INSITU, INC.: THE PURPOSE OF THIS TASK ORDER IS TO PROCURE EQUIPMENT AND SERVICES FOR FMS CASE PB-P-LFI TO SUPPORT THE ESTABLISHMENT O",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001925F2571_9700_N0001922D0038_9700",
-      "agency": "Department of Defense",
-      "identifier": "N0001925F2571",
-      "date": "2026-01-01",
-      "deadline": null,
-      "summary": "THE PURPOSE OF THIS TASK ORDER IS TO PROCURE EQUIPMENT AND SERVICES FOR FMS CASE PB-P-LFI TO SUPPORT THE ESTABLISHMENT OF A SECOND LAND SITE.",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 5793516.07,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:89233126FNA400749",
       "source": "USAspending",
       "category": "procurement",
@@ -3558,29 +3565,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:FA867824FB008",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "KRATOS UNMANNED AERIAL SYSTEMS, INC: AFSAT PECULIAR SPARES LOT 20",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA867824FB008_9700_FA867821D0001_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA867824FB008",
-      "date": "2024-09-05",
-      "deadline": null,
-      "summary": "AFSAT PECULIAR SPARES LOT 20",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 6777356.43,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:N0001424C1324",
       "source": "USAspending",
       "category": "procurement",
@@ -3602,6 +3586,29 @@
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:W58RGZ24C0031",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: GRAY EAGLE PERFORMANCE BASED LOGISTICS 2024-2029",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ24C0031_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ24C0031",
+      "date": "2024-04-23",
+      "deadline": null,
+      "summary": "GRAY EAGLE PERFORMANCE BASED LOGISTICS 2024-2029",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 805945536.0,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-19T11:36:49.315054+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA868921F2805",
@@ -3627,33 +3634,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:HQ003424C0028",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "EDGESOURCE CORPORATION: LABOR- DRONE FEATURE REQUEST",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_HQ003424C0028_9700_-NONE-_-NONE-",
-      "agency": "Department of Defense",
-      "identifier": "HQ003424C0028",
-      "date": "2024-03-23",
-      "deadline": null,
-      "summary": "LABOR- DRONE FEATURE REQUEST",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 6606401.85,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:N0001923F0578",
       "source": "USAspending",
       "category": "procurement",
@@ -3675,6 +3655,29 @@
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:W58RGZ24C0021",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: PRODUCTION READY TEST ASSET UNDEFINITIZED CONTRACT ACTION",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ24C0021_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ24C0021",
+      "date": "2023-12-01",
+      "deadline": null,
+      "summary": "PRODUCTION READY TEST ASSET UNDEFINITIZED CONTRACT ACTION",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 423974276.15,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-19T11:36:49.315054+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA868923CB002",
@@ -5342,7 +5345,7 @@
   ],
   "stats": {
     "total": 193,
-    "new": 5,
+    "new": 6,
     "by_category": {
       "regulatory": 117,
       "procurement": 60,
@@ -5350,7 +5353,7 @@
       "legislative": 4
     },
     "by_domain": {
-      "air": 151,
+      "air": 152,
       "supply-chain": 83,
       "spectrum": 18,
       "defense": 6,
