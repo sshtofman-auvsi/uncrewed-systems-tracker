@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T21:11:31.890003+00:00",
-  "generated_human": "2026-12-20 21:11 UTC",
+  "generated_at": "2026-12-21T04:24:37.631620+00:00",
+  "generated_human": "2026-12-21 04:24 UTC",
   "demo": false,
   "items": [
     {
@@ -755,7 +755,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -784,7 +784,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -813,7 +813,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2216,7 +2216,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -5338,7 +5338,7 @@
   ],
   "stats": {
     "total": 193,
-    "new": 4,
+    "new": 0,
     "by_category": {
       "regulatory": 117,
       "procurement": 60,
