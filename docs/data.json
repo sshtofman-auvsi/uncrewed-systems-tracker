@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T04:24:37.631620+00:00",
-  "generated_human": "2026-12-21 04:24 UTC",
+  "generated_at": "2026-12-21T14:29:11.025054+00:00",
+  "generated_human": "2026-12-21 14:29 UTC",
   "demo": false,
   "items": [
     {
@@ -729,41 +729,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083280",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083263",
+      "id": "FCC ECFS:26110083380",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -783,16 +754,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": false
+      "first_seen": "2026-12-21T14:29:11.025054+00:00",
+      "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083338",
+      "id": "FCC ECFS:26110083324",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -812,8 +783,37 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": false
+      "first_seen": "2026-12-21T14:29:11.025054+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083243",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-21T14:29:11.025054+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2189,17 +2189,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1629",
+      "id": "Regulations.gov:FAA-2026-4558-1630",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from Karin L",
+      "summary": "Comment from American Chemistry Council",
       "score": 80,
       "domains": [
         "air"
@@ -2215,8 +2215,8 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-20T21:11:31.890003+00:00",
-      "is_new": false
+      "first_seen": "2026-12-21T14:29:11.025054+00:00",
+      "is_new": true
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2248,6 +2248,39 @@
       },
       "first_seen": "2026-12-01T01:17:40.893382+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:W58RGZ26F0363",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GRIFFON AEROSPACE, INC.: IN SUPPORT OF EXECUTIVE ORDER- UNLEASHING DRONE DOMINANCE, THE ARMY CONTRACTING COMMAND-REDSTONE ARSENAL ESTABLISHED THE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0363_9700_W58RGZ26G0061_9700",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ26F0363",
+      "date": "2026-07-09",
+      "deadline": null,
+      "summary": "IN SUPPORT OF EXECUTIVE ORDER- UNLEASHING DRONE DOMINANCE, THE ARMY CONTRACTING COMMAND-REDSTONE ARSENAL ESTABLISHED THE BASIC ORDERING AGREEMENT TO PROCURE DRONES AND DRONE DOMINANT COMPONENTS.",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [
+        "drone",
+        "drone dominance"
+      ],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "amount": 37004023.84,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-21T14:29:11.025054+00:00",
+      "is_new": true
     },
     {
       "id": "Congress.gov:119-hr-8870",
@@ -2923,6 +2956,34 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W31P4Q24FE001",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "THE TOLLIVER GROUP, INC: LOGISTICS SUPPORT TO THE UNMANNED AIRCRAFT SYSTEMS (UAS) PROJECT OFFICE.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q24FE001_9700_GS00F0013W_4730",
+      "agency": "Department of Defense",
+      "identifier": "W31P4Q24FE001",
+      "date": "2023-11-30",
+      "deadline": null,
+      "summary": "LOGISTICS SUPPORT TO THE UNMANNED AIRCRAFT SYSTEMS (UAS) PROJECT OFFICE.",
+      "score": 34,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 41848169.7,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-21T14:29:11.025054+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:FA807518F1658",
       "source": "USAspending",
       "category": "procurement",
@@ -2948,33 +3009,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:W912CH26FA153",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ANDURIL INDUSTRIES, INC.: MULTI-LAYERED, FIXED-SITE CUAS CAPABILITY AT THE DESIGNATED NORTHCOM FACILITY TO DETECT, TRACK, IDENTIFY, AND DEFEAT GRO",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA153_9700_W9128Z26DA001_9700",
-      "agency": "Department of Defense",
-      "identifier": "W912CH26FA153",
-      "date": "2027-03-10",
-      "deadline": null,
-      "summary": "MULTI-LAYERED, FIXED-SITE CUAS CAPABILITY AT THE DESIGNATED NORTHCOM FACILITY TO DETECT, TRACK, IDENTIFY, AND DEFEAT GROUP 1-3 UAS THREATS.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 7860465.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-20T03:57:05.494352+00:00",
       "is_new": false
     },
     {
@@ -3316,29 +3350,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:W900KK26FA112",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "KRATOS UNMANNED AERIAL SYSTEMS, INC: TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TARGET SYSTEMS FOR USE IN SENSOR PRESENTATIONS OR LIVE FIRE",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK26FA112_9700_W900KK23D0015_9700",
-      "agency": "Department of Defense",
-      "identifier": "W900KK26FA112",
-      "date": "2026-06-24",
-      "deadline": null,
-      "summary": "TO PROVIDE ACCREDITED, THREAT REPRESENTATIVE UNMANNED AERIAL TARGET SYSTEMS FOR USE IN SENSOR PRESENTATIONS OR LIVE FIRE TRACKING AND ENGAGEMENT FOR WEAPONS SYSTEMS TESTING.",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 8308088.44,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-20T03:57:05.494352+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:N0001926F1093",
       "source": "USAspending",
       "category": "procurement",
@@ -3558,29 +3569,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:FA867824FB008",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "KRATOS UNMANNED AERIAL SYSTEMS, INC: AFSAT PECULIAR SPARES LOT 20",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA867824FB008_9700_FA867821D0001_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA867824FB008",
-      "date": "2024-09-05",
-      "deadline": null,
-      "summary": "AFSAT PECULIAR SPARES LOT 20",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 6777356.43,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-20T03:57:05.494352+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:N0001424C1324",
       "source": "USAspending",
       "category": "procurement",
@@ -3744,6 +3732,29 @@
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:FA868923F2250",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 REAPER PROLIFERATED LOW EARTH ORBIT (PLEO)",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868923F2250_9700_FA868920D2020_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868923F2250",
+      "date": "2023-06-10",
+      "deadline": null,
+      "summary": "MQ-9 REAPER PROLIFERATED LOW EARTH ORBIT (PLEO)",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 42791065.96,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-21T14:29:11.025054+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA868923C2018",
@@ -4964,30 +4975,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-15980-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "ACG DRONE SPRAYING LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15980-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15980",
-      "date": "2026-12-09",
-      "deadline": null,
-      "summary": "ACG DRONE SPRAYING LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
       "id": "Federal Register:2026-23953",
       "source": "Federal Register",
       "category": "regulatory",
@@ -5302,8 +5289,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "48 kept",
-      "count": 48
+      "detail": "47 kept",
+      "count": 47
     },
     {
       "name": "FCC ECFS",
@@ -5337,25 +5324,25 @@
     }
   ],
   "stats": {
-    "total": 193,
-    "new": 0,
+    "total": 192,
+    "new": 7,
     "by_category": {
-      "regulatory": 117,
+      "regulatory": 116,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
       "air": 151,
-      "supply-chain": 83,
-      "spectrum": 18,
+      "supply-chain": 84,
+      "spectrum": 19,
       "defense": 6,
       "ground": 6
     },
     "by_source": {
       "FCC ECFS": 62,
       "USAspending": 60,
-      "Regulations.gov": 36,
+      "Regulations.gov": 35,
       "Federal Register": 19,
       "CourtListener": 12,
       "Congress.gov": 4
@@ -5398,7 +5385,7 @@
         "supply-chain"
       ],
       "deadline": null,
-      "count": 18,
+      "count": 19,
       "latest": "2026-12-18"
     },
     {
