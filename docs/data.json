@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:11:57.694426+00:00",
-  "generated_human": "2026-12-22 00:11 UTC",
+  "generated_at": "2026-12-22T13:38:01.537055+00:00",
+  "generated_human": "2026-12-22 13:38 UTC",
   "demo": false,
   "items": [
     {
@@ -103,7 +103,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-22T00:11:57.694426+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110087404",
@@ -131,7 +131,7 @@
         "proceeding": "26-22"
       },
       "first_seen": "2026-12-22T00:11:57.694426+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-25770",
@@ -786,41 +786,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083280",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-22T00:11:57.694426+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083263",
+      "id": "FCC ECFS:26110083380",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -840,16 +811,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-22T00:11:57.694426+00:00",
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
       "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083338",
+      "id": "FCC ECFS:26110083324",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -869,7 +840,36 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-22T00:11:57.694426+00:00",
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083243",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
       "is_new": true
     },
     {
@@ -2245,7 +2245,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-22T00:11:57.694426+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2338,6 +2338,35 @@
       "extra": {},
       "first_seen": "2026-06-22T17:58:20.979820+00:00",
       "is_new": false
+    },
+    {
+      "id": "CourtListener:72313063",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "SZ DJI Technology Co., Ltd., et al. v. Federal Communications Commission, et al.",
+      "url": "https://www.courtlistener.com/docket/72313063/sz-dji-technology-co-ltd-et-al-v-federal-communications-commission/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "26-1029",
+      "date": "2026-02-20",
+      "deadline": null,
+      "summary": "SZ DJI Technology Co., Ltd., et al. v. Federal Communications Commission, et al.",
+      "score": 80,
+      "domains": [
+        "air",
+        "supply-chain"
+      ],
+      "matched_terms": [
+        "dji",
+        "26-1029"
+      ],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
     },
     {
       "id": "Congress.gov:119-s-3481",
@@ -2434,6 +2463,60 @@
       "is_new": false
     },
     {
+      "id": "CourtListener:75075868",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "SZ DJI Technology Co., Ltd., et al. v. Federal Communications Commission, et al.",
+      "url": "https://www.courtlistener.com/docket/75075868/sz-dji-technology-co-ltd-et-al-v-federal-communications-commission/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "26-7367",
+      "date": "2026-11-04",
+      "deadline": null,
+      "summary": "SZ DJI Technology Co., Ltd., et al. v. Federal Communications Commission, et al.",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [
+        "dji"
+      ],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "CourtListener:72502129",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "Amazon.com Services, LLC v. Perplexity AI, Inc.",
+      "url": "https://www.courtlistener.com/docket/72502129/amazoncom-services-llc-v-perplexity-ai-inc/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "26-1444",
+      "date": "2026-03-11",
+      "deadline": null,
+      "summary": "Amazon.com Services, LLC v. Perplexity AI, Inc.",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
       "id": "CourtListener:72380208",
       "source": "CourtListener",
       "category": "litigation",
@@ -2514,6 +2597,162 @@
       "is_new": false
     },
     {
+      "id": "CourtListener:73245454",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "Wolstenholme v. Riot Games, Inc.",
+      "url": "https://www.courtlistener.com/docket/73245454/wolstenholme-v-riot-games-inc/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "25-3163",
+      "date": "2025-05-16",
+      "deadline": null,
+      "summary": "Wolstenholme v. Riot Games, Inc.",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "CourtListener:69153875",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "Knife Rights, Inc., et al. v. Bonta",
+      "url": "https://www.courtlistener.com/docket/69153875/knife-rights-inc-et-al-v-bonta/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "24-5536",
+      "date": "2024-09-11",
+      "deadline": null,
+      "summary": "Knife Rights, Inc., et al. v. Bonta",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "CourtListener:67042850",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "United States v. Ramesh Balwani",
+      "url": "https://www.courtlistener.com/docket/67042850/united-states-v-ramesh-balwani/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "22-10338",
+      "date": "2022-12-21",
+      "deadline": null,
+      "summary": "United States v. Ramesh Balwani",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "CourtListener:4139710",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "Gregory Yount v. S.M.R. Jewell",
+      "url": "https://www.courtlistener.com/docket/4139710/gregory-yount-v-smr-jewell/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "14-17374",
+      "date": "2014-12-03",
+      "deadline": null,
+      "summary": "2380 Other Personal Property Damage",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "CourtListener:6225353",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "United States v. Steven Zinnel",
+      "url": "https://www.courtlistener.com/docket/6225353/united-states-v-steven-zinnel/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "14-10141",
+      "date": "2014-03-25",
+      "deadline": null,
+      "summary": "United States v. Steven Zinnel",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "CourtListener:4139469",
+      "source": "CourtListener",
+      "category": "litigation",
+      "type": "Court Docket",
+      "title": "Padres Hacia Una Vida Mejor v. Lisa Jackson",
+      "url": "https://www.courtlistener.com/docket/4139469/padres-hacia-una-vida-mejor-v-lisa-jackson/",
+      "agency": "COURT OF APPEALS FOR THE NINTH CIRCUIT",
+      "identifier": "13-15633",
+      "date": "2013-04-04",
+      "deadline": null,
+      "summary": "2890 Other Statutory Actions",
+      "score": 70,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "dji-ca9",
+        "label": "DJI petition (9th Circuit, 26-1029)"
+      },
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-24845",
       "source": "Federal Register",
       "category": "regulatory",
@@ -2571,6 +2810,35 @@
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:FA807521F0060",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "HII MISSION TECHNOLOGIES CORP: ENDURANCE UAS (EUAS), TACTICAL UAS (TUAS), SOLDIER UAS (SUAS), AND COMMAND CONTROL AND EFFECTS (C2E) FOR ARMY PROGRAM EX",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807521F0060_9700_FA807518D0002_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA807521F0060",
+      "date": "2021-06-07",
+      "deadline": null,
+      "summary": "ENDURANCE UAS (EUAS), TACTICAL UAS (TUAS), SOLDIER UAS (SUAS), AND COMMAND CONTROL AND EFFECTS (C2E) FOR ARMY PROGRAM EXECUTIVE OFFICE (PEO) AVIATION (AVN), UNMANNED AIRCRAFT SYSTEMS PROJECT OFFICE (UASPO)",
+      "score": 48,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "uas",
+        "suas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 68935771.69,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:692M1523F00178",
@@ -2717,35 +2985,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:W56KGU25C0009",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY: BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGU25C0009_9700_-NONE-_-NONE-",
-      "agency": "Department of Defense",
-      "identifier": "W56KGU25C0009",
-      "date": "2025-03-18",
-      "deadline": null,
-      "summary": "BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
-      "score": 34,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "uas",
-        "counter uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 9220000.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-19T11:36:49.315054+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:W31P4Q24FE001",
       "source": "USAspending",
       "category": "procurement",
@@ -2772,6 +3011,34 @@
       },
       "first_seen": "2026-12-21T14:29:11.025054+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:FA807519FA056",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "MANTECH TSG-2 JOINT VENTURE: UNMANNED AIRCRAFT SYSTEMS (UAS) SUPPORT FOR NAVAL AIR SYSTEMS COMMAND (NAVAIR)",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807519FA056_9700_FA807518D0011_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA807519FA056",
+      "date": "2019-09-30",
+      "deadline": null,
+      "summary": "UNMANNED AIRCRAFT SYSTEMS (UAS) SUPPORT FOR NAVAL AIR SYSTEMS COMMAND (NAVAIR)",
+      "score": 34,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 81323938.3,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA807518F1658",
@@ -2892,29 +3159,6 @@
       "watchlist": null,
       "extra": {
         "amount": 120338558.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:FA480326F0063",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "KRAUS HAMDANI AEROSPACE, INC.: FY26-F7827-29-BATTLE LAB FM9 K-1000S",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326F0063_9700_FA480326D0001_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA480326F0063",
-      "date": "2026-09-02",
-      "deadline": null,
-      "summary": "FY26-F7827-29-BATTLE LAB FM9 K-1000S",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 8538773.32,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
@@ -3163,29 +3407,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:89233126FNA400787",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "ANDURIL INDUSTRIES, INC.: PROCURE THE BASE YEAR COSTS WITH BASE YEAR OPERATIONS AND SUSTAINMENT, AND 5-YEAR OPERATIONS AND SUSTAINMENT SUPPORT WIT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_89233126FNA400787_8900_89233126DNA000072_8900",
-      "agency": "Department of Energy",
-      "identifier": "89233126FNA400787",
-      "date": "2026-05-15",
-      "deadline": null,
-      "summary": "PROCURE THE BASE YEAR COSTS WITH BASE YEAR OPERATIONS AND SUSTAINMENT, AND 5-YEAR OPERATIONS AND SUSTAINMENT SUPPORT WITH OPTIONS. LOS ALAMOS NATIONAL LABORATORY (LANL) SITE. PROVIDING A COUNTER UNCREWED AIRCRAFT SYSTEM (CUAS) PLATFORM FOR THE NATION",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 9073144.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-20T06:04:08.501044+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:80NM0026F7025",
       "source": "USAspending",
       "category": "procurement",
@@ -3359,29 +3580,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:N0001424C1324",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "UNIVERSITY OF MAINE SYSTEM: INVESTIGATE AND ENHANCE THE MANUFACTURING TECHNOLOGIES USED FOR THE FABRICATION OF UNMANNED SURFACE VESSELS (USVS) AND R",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001424C1324_9700_-NONE-_-NONE-",
-      "agency": "Department of Defense",
-      "identifier": "N0001424C1324",
-      "date": "2024-07-12",
-      "deadline": null,
-      "summary": "INVESTIGATE AND ENHANCE THE MANUFACTURING TECHNOLOGIES USED FOR THE FABRICATION OF UNMANNED SURFACE VESSELS (USVS) AND RELATED MARITIME STRUCTURES DEVELOP DIGITAL MANUFACTURING SOFTWARE TOOLS WHICH ARE PROCESS-AWARE THAT DRIVE DESIGN CHOICES TOWARDS",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 9000000.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:W58RGZ24C0031",
       "source": "USAspending",
       "category": "procurement",
@@ -3398,11 +3596,34 @@
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 805945536.0,
+        "amount": 806153211.0,
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-19T11:36:49.315054+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:FA868924F2451",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 REAPER JOINT UNION OPERATIONAL NEED PROLIFERLATED LOW EARTH ORBIT PHASE II",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868924F2451_9700_FA868920D2020_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868924F2451",
+      "date": "2024-04-22",
+      "deadline": null,
+      "summary": "MQ-9 REAPER JOINT UNION OPERATIONAL NEED PROLIFERLATED LOW EARTH ORBIT PHASE II",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 96090723.59,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA868921F2805",
@@ -3835,6 +4056,33 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W900KK21F0005",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "PINNACLE SOLUTIONS, LLC: THIS TASK ORDER SUPPLIES FORT HUACHUCA WITH UNMANNED AIRCRAFT SUPPORT INSTRUCTION, ALONG WITH MISSION SUPPORT. IN SERVIC",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK21F0005_9700_W900KK19D0006_9700",
+      "agency": "Department of Defense",
+      "identifier": "W900KK21F0005",
+      "date": "2020-11-01",
+      "deadline": null,
+      "summary": "THIS TASK ORDER SUPPLIES FORT HUACHUCA WITH UNMANNED AIRCRAFT SUPPORT INSTRUCTION, ALONG WITH MISSION SUPPORT. IN SERVICE TO THE UNITED STATES ARMY.",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 69519343.94,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:N0001919C0008",
       "source": "USAspending",
       "category": "procurement",
@@ -3998,7 +4246,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-22T00:11:57.694426+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-22953",
@@ -4083,6 +4331,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-1343-0004",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "4 Corners Precision Drone Services, LLC. - Petition (Name change)",
+      "url": "https://www.regulations.gov/document/FAA-2026-1343-0004",
+      "agency": "FAA",
+      "identifier": "FAA-2026-1343",
+      "date": "2026-12-22",
+      "deadline": null,
+      "summary": "4 Corners Precision Drone Services, LLC. - Petition (Name change)",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-22T13:38:01.537055+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4104,7 +4376,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-22T00:11:57.694426+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-2735-0134",
@@ -4128,7 +4400,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-22T00:11:57.694426+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-25787",
@@ -4693,54 +4965,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-15995-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "South Texas Precision Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15995-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15995",
-      "date": "2026-12-09",
-      "deadline": null,
-      "summary": "South Texas Precision Drone Services LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-15981-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "VIC’S DRONE SERVICES - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-15981-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-15981",
-      "date": "2026-12-09",
-      "deadline": null,
-      "summary": "VIC’S DRONE SERVICES - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
-    },
-    {
       "id": "Federal Register:2026-23953",
       "source": "Federal Register",
       "category": "regulatory",
@@ -5031,8 +5255,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "45 kept",
-      "count": 45
+      "detail": "44 kept",
+      "count": 44
     },
     {
       "name": "FCC ECFS",
@@ -5055,8 +5279,8 @@
     {
       "name": "CourtListener",
       "status": "ok",
-      "detail": "3 kept; 1 query error(s)",
-      "count": 3
+      "detail": "12 kept",
+      "count": 12
     },
     {
       "name": "USAspending",
@@ -5066,28 +5290,28 @@
     }
   ],
   "stats": {
-    "total": 182,
-    "new": 9,
+    "total": 190,
+    "new": 17,
     "by_category": {
-      "regulatory": 115,
+      "regulatory": 114,
       "procurement": 60,
-      "legislative": 4,
-      "litigation": 3
+      "litigation": 12,
+      "legislative": 4
     },
     "by_domain": {
-      "air": 141,
-      "supply-chain": 76,
+      "air": 151,
+      "supply-chain": 85,
       "spectrum": 20,
-      "defense": 6,
-      "ground": 6
+      "ground": 6,
+      "defense": 5
     },
     "by_source": {
       "FCC ECFS": 63,
       "USAspending": 60,
-      "Regulations.gov": 33,
+      "Regulations.gov": 32,
       "Federal Register": 19,
-      "Congress.gov": 4,
-      "CourtListener": 3
+      "CourtListener": 12,
+      "Congress.gov": 4
     }
   },
   "watchlist": [
@@ -5129,6 +5353,19 @@
       "deadline": null,
       "count": 20,
       "latest": "2026-12-21"
+    },
+    {
+      "key": "dji-ca9",
+      "label": "DJI petition (9th Circuit, 26-1029)",
+      "category": "litigation",
+      "agency": "",
+      "domain": [
+        "supply-chain",
+        "air"
+      ],
+      "deadline": null,
+      "count": 9,
+      "latest": "2026-11-04"
     },
     {
       "key": "bvlos-part-108",
@@ -5252,19 +5489,6 @@
       "agency": "",
       "domain": [
         "defense"
-      ],
-      "deadline": null,
-      "count": 0,
-      "latest": ""
-    },
-    {
-      "key": "dji-ca9",
-      "label": "DJI petition (9th Circuit, 26-1029)",
-      "category": "litigation",
-      "agency": "",
-      "domain": [
-        "supply-chain",
-        "air"
       ],
       "deadline": null,
       "count": 0,
