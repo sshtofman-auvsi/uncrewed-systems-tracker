@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T05:11:40.032170+00:00",
-  "generated_human": "2026-12-24 05:11 UTC",
+  "generated_at": "2026-12-24T13:24:39.552106+00:00",
+  "generated_human": "2026-12-24 13:24 UTC",
   "demo": false,
   "items": [
     {
@@ -812,7 +812,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -841,7 +841,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -870,7 +870,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2781,7 +2781,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Federal Register:2026-24845",
@@ -2897,7 +2897,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:692M1523F00178",
@@ -3436,7 +3436,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:80NM0026F7025",
@@ -3747,7 +3747,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA868923F2250",
@@ -5296,7 +5296,7 @@
   ],
   "stats": {
     "total": 190,
-    "new": 7,
+    "new": 0,
     "by_category": {
       "regulatory": 114,
       "procurement": 60,
