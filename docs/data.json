@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T22:39:40.134468+00:00",
-  "generated_human": "2026-12-23 22:39 UTC",
+  "generated_at": "2026-12-24T05:11:40.032170+00:00",
+  "generated_human": "2026-12-24 05:11 UTC",
   "demo": false,
   "items": [
     {
@@ -786,70 +786,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083380",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-23T13:16:31.879698+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083324",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-23T13:16:31.879698+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083243",
+      "id": "FCC ECFS:26110083280",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -869,8 +811,66 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-23T13:16:31.879698+00:00",
-      "is_new": false
+      "first_seen": "2026-12-24T05:11:40.032170+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083263",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-24T05:11:40.032170+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083338",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-24T05:11:40.032170+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2753,6 +2753,37 @@
       "is_new": false
     },
     {
+      "id": "USAspending:FA875026FB005",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "BOOZ ALLEN HAMILTON INC: THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LR",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA875026FB005_9700_FA875021D1100_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA875026FB005",
+      "date": "2026-03-13",
+      "deadline": null,
+      "summary": "THE OBJECTIVE OF THIS EFFORT IS TO PROCURE, INTEGRATE, DEPLOY, AND SUSTAIN PROTOTYPE AND LOW-RATE INITIAL PRODUCTION (LRIP) UNMANNED AIRCRAFT SYSTEM (UAS) AND COUNTER UAS SOLUTIONS SUCH AS THE SMALL UNCREWED AIR DEFENSE SYSTEM (SUADS).",
+      "score": 66,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "unmanned aircraft system",
+        "uas",
+        "counter uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 33685364.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-24T05:11:40.032170+00:00",
+      "is_new": true
+    },
+    {
       "id": "Federal Register:2026-24845",
       "source": "Federal Register",
       "category": "regulatory",
@@ -2839,6 +2870,34 @@
       },
       "first_seen": "2026-12-22T13:38:01.537055+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:W31P4Q26F0176",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "DRS SUSTAINMENT SYSTEMS, INC: SUSTAINMENT SPARE PARTS FOR THE MOBILE, LOW, SLOW UNMANNED AIRCRAFT SYSTEM INTEGRATED DEFEAT SYSTEM (M-LIDS) SINGLE VEHI",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q26F0176_9700_W31P4Q20D0031_9700",
+      "agency": "Department of Defense",
+      "identifier": "W31P4Q26F0176",
+      "date": "2026-08-14",
+      "deadline": null,
+      "summary": "SUSTAINMENT SPARE PARTS FOR THE MOBILE, LOW, SLOW UNMANNED AIRCRAFT SYSTEM INTEGRATED DEFEAT SYSTEM (M-LIDS) SINGLE VEHICLE INCREMENT 2.1 AND DUAL VEHICLE INCREMENT 2.0.",
+      "score": 38,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "unmanned aircraft",
+        "unmanned aircraft system"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 15951302.57,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-24T05:11:40.032170+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:692M1523F00178",
@@ -2985,35 +3044,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:W56KGU25C0009",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY: BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGU25C0009_9700_-NONE-_-NONE-",
-      "agency": "Department of Defense",
-      "identifier": "W56KGU25C0009",
-      "date": "2025-03-18",
-      "deadline": null,
-      "summary": "BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
-      "score": 34,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "uas",
-        "counter uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 10794200.0,
-        "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-23T05:05:02.682775+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:W31P4Q24FE001",
       "source": "USAspending",
       "category": "procurement",
@@ -3142,29 +3172,6 @@
       "watchlist": null,
       "extra": {
         "amount": 17515468.86,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:W58RGZ26FA026",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "SKYETON INC.: SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26FA026_9700_W58RGZ26G0084_9700",
-      "agency": "Department of Defense",
-      "identifier": "W58RGZ26FA026",
-      "date": "2026-09-04",
-      "deadline": null,
-      "summary": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 10640000.0,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
@@ -3336,33 +3343,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:W58RGZ26F0365",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "AEVEX AEROSPACE, LLC: UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0365_9700_W58RGZ26G0046_9700",
-      "agency": "Department of Defense",
-      "identifier": "W58RGZ26F0365",
-      "date": "2026-07-27",
-      "deadline": null,
-      "summary": "UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 10339776.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-17T04:55:56.669707+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:W58RGZ26F0359",
       "source": "USAspending",
       "category": "procurement",
@@ -3434,6 +3414,29 @@
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:FA868926FB001",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: QATAR MQ-9B GREEN AC PURCHASE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868926FB001_9700_FA868925DB001_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868926FB001",
+      "date": "2026-05-26",
+      "deadline": null,
+      "summary": "QATAR MQ-9B GREEN AC PURCHASE",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 91345865.59,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-24T05:11:40.032170+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:80NM0026F7025",
@@ -3678,29 +3681,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:N0001923F0578",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "INSITU, INC.: THE PURPOSE OF THIS DELIVERY ORDER IS TO PROCURE HARDWARE AND SERVICES TO CONVERT THE LEBANON AIR FORCE (LAF) FLEET FROM",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001923F0578_9700_N0001922D0038_9700",
-      "agency": "Department of Defense",
-      "identifier": "N0001923F0578",
-      "date": "2024-03-08",
-      "deadline": null,
-      "summary": "THE PURPOSE OF THIS DELIVERY ORDER IS TO PROCURE HARDWARE AND SERVICES TO CONVERT THE LEBANON AIR FORCE (LAF) FLEET FROM ANALOG TO DIGITAL AND THE ABILITY TO OPERATE THE NEW DIGITAL AND VIDAR TECHNOLOGY.",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 14407018.94,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:W58RGZ24C0021",
       "source": "USAspending",
       "category": "procurement",
@@ -3745,6 +3725,29 @@
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:FA868923F2850",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: MQ-9 REAPER FOREIGN MILITARY SALES (FMS) ITALY MID LIFE MODERNIZATION LOT 2",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868923F2850_9700_FA868920D2020_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868923F2850",
+      "date": "2023-07-14",
+      "deadline": null,
+      "summary": "MQ-9 REAPER FOREIGN MILITARY SALES (FMS) ITALY MID LIFE MODERNIZATION LOT 2",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 129655990.88,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-24T05:11:40.032170+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA868923F2250",
@@ -5293,7 +5296,7 @@
   ],
   "stats": {
     "total": 190,
-    "new": 0,
+    "new": 7,
     "by_category": {
       "regulatory": 114,
       "procurement": 60,
