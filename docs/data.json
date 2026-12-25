@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:33:57.519693+00:00",
-  "generated_human": "2026-12-24 22:33 UTC",
+  "generated_at": "2026-12-25T04:56:13.757390+00:00",
+  "generated_human": "2026-12-25 04:56 UTC",
   "demo": false,
   "items": [
     {
@@ -812,7 +812,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-24T22:33:57.519693+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083324",
@@ -841,7 +841,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-24T22:33:57.519693+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083243",
@@ -870,7 +870,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-24T22:33:57.519693+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2218,17 +2218,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-4558-1629",
+      "id": "Regulations.gov:FAA-2026-4558-1630",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from Karin L",
+      "summary": "Comment from American Chemistry Council",
       "score": 80,
       "domains": [
         "air"
@@ -2244,7 +2244,7 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-24T22:33:57.519693+00:00",
+      "first_seen": "2026-12-25T04:56:13.757390+00:00",
       "is_new": true
     },
     {
@@ -2872,6 +2872,35 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W58RGZ26F0244",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "PERFORMANCE DRONE WORKS LLC: THE SMALL UNCREWED AIRCRAFT SYSTEMS (SUAS) PRODUCT OFFICE HAS AN URGENT REQUIREMENT TO PROCURE C100X UAS SYSTEMS AND ASS",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0244_9700_W58RGZ26G0060_9700",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ26F0244",
+      "date": "2026-03-27",
+      "deadline": null,
+      "summary": "THE SMALL UNCREWED AIRCRAFT SYSTEMS (SUAS) PRODUCT OFFICE HAS AN URGENT REQUIREMENT TO PROCURE C100X UAS SYSTEMS AND ASSOCIATED COMPONENTS.",
+      "score": 46,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas",
+        "drone",
+        "suas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 15259840.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-25T04:56:13.757390+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W31P4Q26F0176",
       "source": "USAspending",
       "category": "procurement",
@@ -3044,6 +3073,35 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W56KGU25C0009",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "VIRGINIA POLYTECHNIC INSTITUTE & STATE UNIVERSITY: BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W56KGU25C0009_9700_-NONE-_-NONE-",
+      "agency": "Department of Defense",
+      "identifier": "W56KGU25C0009",
+      "date": "2025-03-18",
+      "deadline": null,
+      "summary": "BROAD AGENCY ANNOUNCEMENT FOR VIRGINIA TECH WITHIN AN EXISTING COUNTER UAS (CUAS) SOFTWARE",
+      "score": 34,
+      "domains": [
+        "air",
+        "defense"
+      ],
+      "matched_terms": [
+        "uas",
+        "counter uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 10794200.0,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-25T04:56:13.757390+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W31P4Q24FE001",
       "source": "USAspending",
       "category": "procurement",
@@ -3128,6 +3186,33 @@
       "is_new": false
     },
     {
+      "id": "USAspending:SPE8EL26F1QF6",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "ATLANTIC DIVING SUPPLY, INC.: 4573264462!UNMANNED SURFACE VESSEL SQUADRON EARLY E",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EL26F1QF6_9700_SPE8EJ21D1020_9700",
+      "agency": "Department of Defense",
+      "identifier": "SPE8EL26F1QF6",
+      "date": "2026-09-25",
+      "deadline": null,
+      "summary": "4573264462!UNMANNED SURFACE VESSEL SQUADRON EARLY E",
+      "score": 30,
+      "domains": [
+        "maritime"
+      ],
+      "matched_terms": [
+        "unmanned surface vessel"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 13757115.7,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-25T04:56:13.757390+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:FA862926FB074",
       "source": "USAspending",
       "category": "procurement",
@@ -3176,6 +3261,29 @@
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:W58RGZ26FA026",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "SKYETON INC.: SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26FA026_9700_W58RGZ26G0084_9700",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ26FA026",
+      "date": "2026-09-04",
+      "deadline": null,
+      "summary": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 10640000.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-25T04:56:13.757390+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA868926FB011",
@@ -3290,33 +3398,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-19T11:36:49.315054+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:W58RGZ26F0399",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "AEVEX AEROSPACE, LLC: RAPID ACQUISITION FOR MARKETPLACE BOA ORDER (RAMBO) ORDER. THE  UNCREWED AIRCRAFT SYSTEMS (UAS) PROJECT OFFICE, LAUNCHED",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0399_9700_W58RGZ26G0046_9700",
-      "agency": "Department of Defense",
-      "identifier": "W58RGZ26F0399",
-      "date": "2026-08-26",
-      "deadline": null,
-      "summary": "RAPID ACQUISITION FOR MARKETPLACE BOA ORDER (RAMBO) ORDER. THE  UNCREWED AIRCRAFT SYSTEMS (UAS) PROJECT OFFICE, LAUNCHED EFFECTS HAS  A REQUIREMENT TO PROCURE CASPER 1 AND 3 SYSTEMS, SUPPORT EQUIPMENT,",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 77771982.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-11-29T06:02:04.140023+00:00",
       "is_new": false
     },
     {
@@ -3489,29 +3570,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:FA868126FB012",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "BAE SYSTEMS INFORMATION AND ELECTRONIC SYSTEMS INTEGRATION INC.: A2A DUAL MODE",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868126FB012_9700_FA868126DB001_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA868126FB012",
-      "date": "2026-02-12",
-      "deadline": null,
-      "summary": "A2A DUAL MODE",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 44676662.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:89233126FNA400749",
       "source": "USAspending",
       "category": "procurement",
@@ -3582,33 +3640,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:N0016425FJ608",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "PLATFORM SYSTEMS, INCORPORATED: VANILLA UAS AND ASSOCIATED EQUIPMENT AND TRAINING",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0016425FJ608_9700_N0016425GJR96_9700",
-      "agency": "Department of Defense",
-      "identifier": "N0016425FJ608",
-      "date": "2025-08-25",
-      "deadline": null,
-      "summary": "VANILLA UAS AND ASSOCIATED EQUIPMENT AND TRAINING",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 39596289.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
     },
     {
@@ -3988,33 +4019,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:FA807522F0011",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "MANTECH TSG-2 JOINT VENTURE: UNMANNED AIRCRAFT SYSTEMS ENGINEERING AND ANALYSIS FOR NAVAL AIR SYSTEMS COMMAND AND NAVAL SURFACE WARFARE CENTER, CRANE",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA807522F0011_9700_FA807518D0011_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA807522F0011",
-      "date": "2021-12-09",
-      "deadline": null,
-      "summary": "UNMANNED AIRCRAFT SYSTEMS ENGINEERING AND ANALYSIS FOR NAVAL AIR SYSTEMS COMMAND AND NAVAL SURFACE WARFARE CENTER, CRANE DIVISION",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 104849799.97,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:N0001921F0806",
       "source": "USAspending",
       "category": "procurement",
@@ -4104,7 +4108,7 @@
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 1814774685.71,
+        "amount": 1815504685.71,
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-17T04:55:56.669707+00:00",
@@ -4456,17 +4460,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -4480,17 +4484,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5219,43 +5223,14 @@
       },
       "first_seen": "2026-12-13T12:01:32.490938+00:00",
       "is_new": false
-    },
-    {
-      "id": "Federal Register:2026-17375",
-      "source": "Federal Register",
-      "category": "regulatory",
-      "type": "Final Rule",
-      "title": "Safety Zone; Spring Lake, Fruitport, MI",
-      "url": "https://www.federalregister.gov/documents/2026/08/26/2026-17375/safety-zone-spring-lake-fruitport-mi",
-      "agency": "Homeland Security Department, Coast Guard",
-      "identifier": "Docket Number USCG-2026-1027",
-      "date": "2026-08-26",
-      "deadline": null,
-      "summary": "The Coast Guard is establishing a temporary safety zone for navigable waters on Spring Lake, in the vicinity of Fruitport, MI. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with an overwater aerial drone show. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port, Sector Lake Michigan, or their designated representative.",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "comment_url": null,
-        "dockets": [
-          "Docket Number USCG-2026-1027"
-        ]
-      },
-      "first_seen": "2026-08-26T12:54:03.583267+00:00",
-      "is_new": false
     }
   ],
   "sources": [
     {
       "name": "Federal Register",
       "status": "ok",
-      "detail": "20 kept",
-      "count": 20
+      "detail": "19 kept",
+      "count": 19
     },
     {
       "name": "Regulations.gov",
@@ -5295,26 +5270,27 @@
     }
   ],
   "stats": {
-    "total": 190,
-    "new": 4,
+    "total": 189,
+    "new": 5,
     "by_category": {
-      "regulatory": 114,
+      "regulatory": 113,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 151,
+      "air": 149,
       "supply-chain": 85,
       "spectrum": 20,
-      "defense": 6,
-      "ground": 6
+      "defense": 7,
+      "ground": 6,
+      "maritime": 1
     },
     "by_source": {
       "FCC ECFS": 63,
       "USAspending": 60,
       "Regulations.gov": 32,
-      "Federal Register": 19,
+      "Federal Register": 18,
       "CourtListener": 12,
       "Congress.gov": 4
     }
