@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T12:34:38.261492+00:00",
-  "generated_human": "2026-12-26 12:34 UTC",
+  "generated_at": "2026-12-26T21:29:23.082500+00:00",
+  "generated_human": "2026-12-26 21:29 UTC",
   "demo": false,
   "items": [
     {
@@ -812,7 +812,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-26T12:34:38.261492+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -841,7 +841,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-26T12:34:38.261492+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -870,7 +870,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-26T12:34:38.261492+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2245,7 +2245,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-26T12:34:38.261492+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -4468,17 +4468,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -4492,17 +4492,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5279,7 +5279,7 @@
   ],
   "stats": {
     "total": 189,
-    "new": 4,
+    "new": 0,
     "by_category": {
       "regulatory": 113,
       "procurement": 60,
