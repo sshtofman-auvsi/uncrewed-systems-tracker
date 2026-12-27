@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T12:47:09.833791+00:00",
-  "generated_human": "2026-12-27 12:47 UTC",
+  "generated_at": "2026-12-27T21:56:58.032069+00:00",
+  "generated_human": "2026-12-27 21:56 UTC",
   "demo": false,
   "items": [
     {
@@ -786,41 +786,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083280",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-27T12:47:09.833791+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083263",
+      "id": "FCC ECFS:26110083380",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -840,16 +811,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-27T12:47:09.833791+00:00",
+      "first_seen": "2026-12-27T21:56:58.032069+00:00",
       "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083338",
+      "id": "FCC ECFS:26110083324",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -869,7 +840,36 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-27T12:47:09.833791+00:00",
+      "first_seen": "2026-12-27T21:56:58.032069+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083243",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-27T21:56:58.032069+00:00",
       "is_new": true
     },
     {
@@ -2245,7 +2245,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-27T12:47:09.833791+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -5254,7 +5254,7 @@
   ],
   "stats": {
     "total": 188,
-    "new": 4,
+    "new": 3,
     "by_category": {
       "regulatory": 112,
       "procurement": 60,
