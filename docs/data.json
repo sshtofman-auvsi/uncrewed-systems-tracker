@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T21:29:23.082500+00:00",
-  "generated_human": "2026-12-26 21:29 UTC",
+  "generated_at": "2026-12-27T04:42:20.234365+00:00",
+  "generated_human": "2026-12-27 04:42 UTC",
   "demo": false,
   "items": [
     {
@@ -786,41 +786,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083280",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-26T12:34:38.261492+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083263",
+      "id": "FCC ECFS:26110083380",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -840,16 +811,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-26T12:34:38.261492+00:00",
-      "is_new": false
+      "first_seen": "2026-12-27T04:42:20.234365+00:00",
+      "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083338",
+      "id": "FCC ECFS:26110083324",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -869,8 +840,37 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-26T12:34:38.261492+00:00",
-      "is_new": false
+      "first_seen": "2026-12-27T04:42:20.234365+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083243",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-27T04:42:20.234365+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -3186,6 +3186,33 @@
       "is_new": false
     },
     {
+      "id": "USAspending:70T03027C6120N001",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "COGNITION AI, INC.: COGNITION AI - DEVIN PRODUCT AND ENGINEERING - COUNTER DRONE PROGRAM",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70T03027C6120N001_7013_-NONE-_-NONE-",
+      "agency": "Department of Homeland Security",
+      "identifier": "70T03027C6120N001",
+      "date": "2026-12-14",
+      "deadline": null,
+      "summary": "COGNITION AI - DEVIN PRODUCT AND ENGINEERING - COUNTER DRONE PROGRAM",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 10000000.0,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-27T04:42:20.234365+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:SPE8EL26F1QF6",
       "source": "USAspending",
       "category": "procurement",
@@ -3350,29 +3377,6 @@
       "extra": {
         "amount": 14447345.0,
         "award_type": "DEFINITIVE CONTRACT"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:FA862926FB063",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "TANDEM DEFENSE LLC: THIS ORDER PROCURES GUARDIAN SYSTEM VARIANTS INCLUSIVE OF SUPPORT EQUIPMENT, TRAINING, TRAVEL, AND SHIPPING PROVIDED BY",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA862926FB063_9700_FA862926DB006_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA862926FB063",
-      "date": "2026-08-31",
-      "deadline": null,
-      "summary": "THIS ORDER PROCURES GUARDIAN SYSTEM VARIANTS INCLUSIVE OF SUPPORT EQUIPMENT, TRAINING, TRAVEL, AND SHIPPING PROVIDED BY THE OEM",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 82371705.0,
-        "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
@@ -4468,17 +4472,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4492,17 +4496,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -5202,43 +5206,14 @@
       "extra": {},
       "first_seen": "2026-12-11T08:57:53.412297+00:00",
       "is_new": false
-    },
-    {
-      "id": "Federal Register:C1-2026-16628",
-      "source": "Federal Register",
-      "category": "regulatory",
-      "type": "Final Rule",
-      "title": "Streamlining Export Controls for Drone Exports",
-      "url": "https://www.federalregister.gov/documents/2026/08/28/C1-2026-16628/streamlining-export-controls-for-drone-exports",
-      "agency": "Commerce Department, Industry and Security Bureau",
-      "identifier": "Docket No. 260723-0178",
-      "date": "2026-08-28",
-      "deadline": null,
-      "summary": "",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "comment_url": null,
-        "dockets": [
-          "Docket No. 260723-0178"
-        ]
-      },
-      "first_seen": "2026-12-13T12:01:32.490938+00:00",
-      "is_new": false
     }
   ],
   "sources": [
     {
       "name": "Federal Register",
       "status": "ok",
-      "detail": "19 kept",
-      "count": 19
+      "detail": "18 kept",
+      "count": 18
     },
     {
       "name": "Regulations.gov",
@@ -5278,10 +5253,10 @@
     }
   ],
   "stats": {
-    "total": 189,
-    "new": 0,
+    "total": 188,
+    "new": 4,
     "by_category": {
-      "regulatory": 113,
+      "regulatory": 112,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
@@ -5298,7 +5273,7 @@
       "FCC ECFS": 63,
       "USAspending": 60,
       "Regulations.gov": 32,
-      "Federal Register": 18,
+      "Federal Register": 17,
       "CourtListener": 12,
       "Congress.gov": 4
     }
