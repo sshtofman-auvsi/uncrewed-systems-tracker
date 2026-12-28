@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T21:56:58.032069+00:00",
-  "generated_human": "2026-12-27 21:56 UTC",
+  "generated_at": "2026-12-28T05:06:07.553272+00:00",
+  "generated_human": "2026-12-28 05:06 UTC",
   "demo": false,
   "items": [
     {
@@ -812,7 +812,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-27T21:56:58.032069+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083324",
@@ -841,7 +841,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-27T21:56:58.032069+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083243",
@@ -870,7 +870,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-27T21:56:58.032069+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -3186,31 +3186,27 @@
       "is_new": false
     },
     {
-      "id": "USAspending:70T03027C6120N001",
+      "id": "USAspending:W912CH26FA226",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "COGNITION AI, INC.: COGNITION AI - DEVIN PRODUCT AND ENGINEERING - COUNTER DRONE PROGRAM",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70T03027C6120N001_7013_-NONE-_-NONE-",
-      "agency": "Department of Homeland Security",
-      "identifier": "70T03027C6120N001",
-      "date": "2026-12-14",
+      "title": "SRCTEC, LLC: SRC IS TO PROVIDE UNIQUE TOWER GRYPHON R1440 PRICED AT A 1X RATE OF $2.8M AND R1540 UNITS ARE $3.5M EACH. REMOTE, ON-SIT",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA226_9700_W912CH26DA074_9700",
+      "agency": "Department of Defense",
+      "identifier": "W912CH26FA226",
+      "date": "2026-09-28",
       "deadline": null,
-      "summary": "COGNITION AI - DEVIN PRODUCT AND ENGINEERING - COUNTER DRONE PROGRAM",
+      "summary": "SRC IS TO PROVIDE UNIQUE TOWER GRYPHON R1440 PRICED AT A 1X RATE OF $2.8M AND R1540 UNITS ARE $3.5M EACH. REMOTE, ON-SITE, AND TRAINING SUPPORT COSTS ARE PER-UNIT AND TBD BASED ON FINAL PROGRAM NEEDS.",
       "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
+      "domains": [],
+      "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 10000000.0,
-        "award_type": "DEFINITIVE CONTRACT"
+        "amount": 10240000.0,
+        "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-12-27T04:42:20.234365+00:00",
-      "is_new": false
+      "first_seen": "2026-12-28T05:06:07.553272+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:SPE8EL26F1QF6",
@@ -4047,7 +4043,7 @@
       ],
       "watchlist": null,
       "extra": {
-        "amount": 217382801.08,
+        "amount": 217382814.65,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
@@ -4216,7 +4212,7 @@
       ],
       "watchlist": null,
       "extra": {
-        "amount": 66680892.72,
+        "amount": 66680892.95,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
@@ -5254,7 +5250,7 @@
   ],
   "stats": {
     "total": 188,
-    "new": 3,
+    "new": 1,
     "by_category": {
       "regulatory": 112,
       "procurement": 60,
@@ -5262,7 +5258,7 @@
       "legislative": 4
     },
     "by_domain": {
-      "air": 151,
+      "air": 150,
       "supply-chain": 85,
       "spectrum": 20,
       "defense": 7,
