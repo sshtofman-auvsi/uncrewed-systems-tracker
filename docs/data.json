@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:46:23.707900+00:00",
-  "generated_human": "2026-12-28 15:46 UTC",
+  "generated_at": "2026-12-29T01:33:15.866055+00:00",
+  "generated_human": "2026-12-29 01:33 UTC",
   "demo": false,
   "items": [
     {
@@ -75,6 +75,34 @@
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
+    },
+    {
+      "id": "FCC ECFS:26110087578",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "COMPLAINT",
+      "title": "Bob Hambuchen: COMPLAINT (FCC 26-22)",
+      "url": "https://www.fcc.gov/ecfs/document/26110087578/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-22",
+      "date": "2026-12-28",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "supply-chain",
+        "air"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "et-26-22",
+        "label": "ET 26-22 / DA-26-592 (DJI Security Assessment — comment by Aug 28, 2026)"
+      },
+      "extra": {
+        "proceeding": "26-22"
+      },
+      "first_seen": "2026-12-29T01:33:15.866055+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:122197910928",
@@ -2190,45 +2218,17 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110073481",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Devon Hemmingson: COMMENT (FCC 26-22)",
-      "url": "https://www.fcc.gov/ecfs/search/search-filings/filing/26110073481",
-      "agency": "FCC",
-      "identifier": "FCC 26-22",
-      "date": "2026-08-28",
-      "deadline": null,
-      "summary": "Please do not ban drones",
-      "score": 80,
-      "domains": [
-        "supply-chain",
-        "air"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "et-26-22",
-        "label": "ET 26-22 / DA-26-592 (DJI Security Assessment — comment by Aug 28, 2026)"
-      },
-      "extra": {
-        "proceeding": "26-22"
-      },
-      "first_seen": "2026-08-28T21:47:14.838038+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-4558-1630",
+      "id": "Regulations.gov:FAA-2026-4558-1629",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Comment",
-      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from American Chemistry Council",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1630",
+      "title": "Comment on Designation – Restrict the Operation of Unmanned Aircraft in Close Proximity  to a Fixed Site Facility: Comment from Karin L",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1629",
       "agency": "FAA",
       "identifier": "FAA-2026-4558",
       "date": "2026-08-06",
       "deadline": null,
-      "summary": "Comment from American Chemistry Council",
+      "summary": "Comment from Karin L",
       "score": 80,
       "domains": [
         "air"
@@ -2244,7 +2244,7 @@
       "extra": {
         "docket_total_comments": 1669
       },
-      "first_seen": "2026-12-28T15:46:23.707900+00:00",
+      "first_seen": "2026-12-29T01:33:15.866055+00:00",
       "is_new": true
     },
     {
@@ -4348,6 +4348,54 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2025-0425-0003",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Deadeye Drone Services LLC. - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0425-0003",
+      "agency": "FAA",
+      "identifier": "FAA-2025-0425",
+      "date": "2026-12-28",
+      "deadline": null,
+      "summary": "Deadeye Drone Services LLC. - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-29T01:33:15.866055+00:00",
+      "is_new": true
+    },
+    {
+      "id": "Regulations.gov:FAA-2024-2188-0004",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Aerial Advantage, L.L.C. DBA KY Drone Clean - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2024-2188-0004",
+      "agency": "FAA",
+      "identifier": "FAA-2024-2188",
+      "date": "2026-12-28",
+      "deadline": null,
+      "summary": "Aerial Advantage, L.L.C. DBA KY Drone Clean - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-29T01:33:15.866055+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2026-16766-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4593,17 +4641,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16438-0001",
+      "id": "Regulations.gov:FAA-2026-16451-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Coastal Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
+      "title": "PA Drone Works LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16438",
+      "identifier": "FAA-2026-16451",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "Coastal Drone Services LLC - Petition",
+      "summary": "PA Drone Works LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4617,17 +4665,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16451-0001",
+      "id": "Regulations.gov:FAA-2026-16438-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "PA Drone Works LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
+      "title": "Coastal Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16451",
+      "identifier": "FAA-2026-16438",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "PA Drone Works LLC - Petition",
+      "summary": "Coastal Drone Services LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4886,78 +4934,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0233-0007",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Tex-Air Drone LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0233-0007",
-      "agency": "FAA",
-      "identifier": "FAA-2025-0233",
-      "date": "2026-12-15",
-      "deadline": null,
-      "summary": "Tex-Air Drone LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-18T21:40:54.365859+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-16277-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Tex-Air Drone LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16277-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-16277",
-      "date": "2026-12-15",
-      "deadline": null,
-      "summary": "Tex-Air Drone LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-16T02:00:31.721362+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-16282-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Palmetto Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16282-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-16282",
-      "date": "2026-12-15",
-      "deadline": null,
-      "summary": "Palmetto Drone Services LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-16T02:00:31.721362+00:00",
-      "is_new": false
-    },
-    {
       "id": "Federal Register:2026-23953",
       "source": "Federal Register",
       "category": "regulatory",
@@ -5190,8 +5166,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "43 kept",
-      "count": 43
+      "detail": "42 kept",
+      "count": 42
     },
     {
       "name": "FCC ECFS",
@@ -5225,16 +5201,16 @@
     }
   ],
   "stats": {
-    "total": 187,
-    "new": 1,
+    "total": 186,
+    "new": 4,
     "by_category": {
-      "regulatory": 111,
+      "regulatory": 110,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 149,
+      "air": 148,
       "supply-chain": 85,
       "spectrum": 20,
       "defense": 7,
@@ -5244,7 +5220,7 @@
     "by_source": {
       "FCC ECFS": 63,
       "USAspending": 60,
-      "Regulations.gov": 31,
+      "Regulations.gov": 30,
       "Federal Register": 17,
       "CourtListener": 12,
       "Congress.gov": 4
@@ -5274,7 +5250,7 @@
       ],
       "deadline": "2026-08-28",
       "count": 48,
-      "latest": "2026-12-21"
+      "latest": "2026-12-28"
     },
     {
       "key": "gn-26-74",
