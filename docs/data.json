@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T01:33:15.866055+00:00",
-  "generated_human": "2026-12-29 01:33 UTC",
+  "generated_at": "2026-12-29T14:40:45.967120+00:00",
+  "generated_human": "2026-12-29 14:40 UTC",
   "demo": false,
   "items": [
     {
@@ -102,7 +102,7 @@
         "proceeding": "26-22"
       },
       "first_seen": "2026-12-29T01:33:15.866055+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:122197910928",
@@ -814,70 +814,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083380",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-27T21:56:58.032069+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083324",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-27T21:56:58.032069+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083243",
+      "id": "FCC ECFS:26110083280",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -897,8 +839,66 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-27T21:56:58.032069+00:00",
-      "is_new": false
+      "first_seen": "2026-12-29T14:40:45.967120+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083263",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-29T14:40:45.967120+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083338",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-29T14:40:45.967120+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -2245,7 +2245,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-29T01:33:15.866055+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -3686,7 +3686,7 @@
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 806153211.0,
+        "amount": 919255379.0,
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-19T11:36:49.315054+00:00",
@@ -3782,33 +3782,6 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:693KA823F00244",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "LS TECHNOLOGIES LLC: TORFP 2315 UNMANNED AIRCRAFT SYSTEMS SERVICES PROGRAM SUPPORT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_693KA823F00244_6920_693KA822D00027_6920",
-      "agency": "Department of Transportation",
-      "identifier": "693KA823F00244",
-      "date": "2023-08-22",
-      "deadline": null,
-      "summary": "TORFP 2315 UNMANNED AIRCRAFT SYSTEMS SERVICES PROGRAM SUPPORT",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "unmanned aircraft"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 10077699.08,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-26T04:55:19.127103+00:00",
       "is_new": false
     },
     {
@@ -4048,6 +4021,33 @@
       },
       "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:N0001921F0188",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "NORTHROP GRUMMAN SYSTEMS CORPORATION: IN SUPPORT OF THE NON-DESTRUCTIVE TEST AND INSPECTION (NDI) (REFERENCE STANDARDS) SUPPORT EQUIPMENT EFFORT FOR THE MQ-4C",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0001921F0188_9700_N0001920G0005_9700",
+      "agency": "Department of Defense",
+      "identifier": "N0001921F0188",
+      "date": "2021-09-22",
+      "deadline": null,
+      "summary": "IN SUPPORT OF THE NON-DESTRUCTIVE TEST AND INSPECTION (NDI) (REFERENCE STANDARDS) SUPPORT EQUIPMENT EFFORT FOR THE MQ-4C TRITON UAS PROGRAM FOR USN AND RAAF.",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 20050144.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-29T14:40:45.967120+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:N0001921F0806",
@@ -4369,7 +4369,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-29T01:33:15.866055+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-2188-0004",
@@ -4393,7 +4393,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-29T01:33:15.866055+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-16766-0001",
@@ -4641,17 +4641,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16451-0001",
+      "id": "Regulations.gov:FAA-2026-16438-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "PA Drone Works LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
+      "title": "Coastal Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16451",
+      "identifier": "FAA-2026-16438",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "PA Drone Works LLC - Petition",
+      "summary": "Coastal Drone Services LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4665,17 +4665,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16438-0001",
+      "id": "Regulations.gov:FAA-2026-16451-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Coastal Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
+      "title": "PA Drone Works LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16438",
+      "identifier": "FAA-2026-16451",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "Coastal Drone Services LLC - Petition",
+      "summary": "PA Drone Works LLC - Petition",
       "score": 20,
       "domains": [
         "air"
