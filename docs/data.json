@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T23:12:12.962779+00:00",
-  "generated_human": "2026-12-29 23:12 UTC",
+  "generated_at": "2026-12-30T05:19:19.607937+00:00",
+  "generated_human": "2026-12-30 05:19 UTC",
   "demo": false,
   "items": [
     {
@@ -45,38 +45,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:M6785426F0244",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "INVARIANT CORPORATION: PM GBAD HAS A REQUIREMENT FOR COUNTER-UNMANNED AIRCRAFT SYSTEM (C-UAS) ENGAGEMENT SYSTEM (CES) LOW-RATE INITIAL PRODUCTI",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_M6785426F0244_9700_M6785425D0056_9700",
-      "agency": "Department of Defense",
-      "identifier": "M6785426F0244",
-      "date": "2026-08-31",
-      "deadline": null,
-      "summary": "PM GBAD HAS A REQUIREMENT FOR COUNTER-UNMANNED AIRCRAFT SYSTEM (C-UAS) ENGAGEMENT SYSTEM (CES) LOW-RATE INITIAL PRODUCTION (LRIP) UNITS.",
-      "score": 82,
-      "domains": [
-        "air",
-        "defense"
-      ],
-      "matched_terms": [
-        "unmanned aircraft",
-        "unmanned aircraft system",
-        "uas",
-        "c-uas",
-        "counter-unmanned"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 20493179.41,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
-      "is_new": false
-    },
-    {
       "id": "FCC ECFS:26110087669",
       "source": "FCC ECFS",
       "category": "regulatory",
@@ -105,7 +73,7 @@
         "proceeding": "26-22"
       },
       "first_seen": "2026-12-29T23:12:12.962779+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110087578",
@@ -845,70 +813,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083380",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-29T23:12:12.962779+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083324",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-29T23:12:12.962779+00:00",
-      "is_new": true
-    },
-    {
-      "id": "FCC ECFS:26110083243",
+      "id": "FCC ECFS:26110083280",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -928,7 +838,65 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-29T23:12:12.962779+00:00",
+      "first_seen": "2026-12-30T05:19:19.607937+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083263",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-30T05:19:19.607937+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083338",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-30T05:19:19.607937+00:00",
       "is_new": true
     },
     {
@@ -2244,7 +2212,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2026-12-29T23:12:12.962779+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -2776,7 +2744,7 @@
       ],
       "watchlist": null,
       "extra": {
-        "amount": 33685364.0,
+        "amount": 38477408.0,
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-24T05:11:40.032170+00:00",
@@ -3185,27 +3153,27 @@
       "is_new": false
     },
     {
-      "id": "USAspending:W912CH26FA226",
+      "id": "USAspending:FA868926FB014",
       "source": "USAspending",
       "category": "procurement",
       "type": "Award",
-      "title": "SRCTEC, LLC: SRC IS TO PROVIDE UNIQUE TOWER GRYPHON R1440 PRICED AT A 1X RATE OF $2.8M AND R1540 UNITS ARE $3.5M EACH. REMOTE, ON-SIT",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA226_9700_W912CH26DA074_9700",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: BLOCK 1 AIRCRAFT RECONSTITUTION AND BLOCK 5 IME DEVELOPMENT.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868926FB014_9700_FA868920D2020_9700",
       "agency": "Department of Defense",
-      "identifier": "W912CH26FA226",
-      "date": "2026-09-28",
+      "identifier": "FA868926FB014",
+      "date": "2026-09-30",
       "deadline": null,
-      "summary": "SRC IS TO PROVIDE UNIQUE TOWER GRYPHON R1440 PRICED AT A 1X RATE OF $2.8M AND R1540 UNITS ARE $3.5M EACH. REMOTE, ON-SITE, AND TRAINING SUPPORT COSTS ARE PER-UNIT AND TBD BASED ON FINAL PROGRAM NEEDS.",
+      "summary": "BLOCK 1 AIRCRAFT RECONSTITUTION AND BLOCK 5 IME DEVELOPMENT.",
       "score": 30,
       "domains": [],
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 10240000.0,
+        "amount": 159564280.0,
         "award_type": "DELIVERY ORDER"
       },
-      "first_seen": "2026-12-28T05:06:07.553272+00:00",
-      "is_new": false
+      "first_seen": "2026-12-30T05:19:19.607937+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:SPE8EL26F1QF6",
@@ -3420,33 +3388,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-18T12:07:28.697304+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:W58RGZ26F0365",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "AEVEX AEROSPACE, LLC: UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0365_9700_W58RGZ26G0046_9700",
-      "agency": "Department of Defense",
-      "identifier": "W58RGZ26F0365",
-      "date": "2026-07-27",
-      "deadline": null,
-      "summary": "UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "uas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 10339776.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-26T04:55:19.127103+00:00",
       "is_new": false
     },
     {
@@ -3669,6 +3610,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:FA868925FB009",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: PLEO RETROFIT PH IV FOLLOW-ON",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA868925FB009_9700_FA868920D2020_9700",
+      "agency": "Department of Defense",
+      "identifier": "FA868925FB009",
+      "date": "2025-09-09",
+      "deadline": null,
+      "summary": "PLEO RETROFIT PH IV FOLLOW-ON",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 24737937.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-30T05:19:19.607937+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W58RGZ24C0031",
       "source": "USAspending",
       "category": "procurement",
@@ -3754,7 +3718,7 @@
       "matched_terms": [],
       "watchlist": null,
       "extra": {
-        "amount": 423974276.15,
+        "amount": 561704880.81,
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-19T11:36:49.315054+00:00",
@@ -4241,6 +4205,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:0034",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "GENERAL ATOMICS AERONAUTICAL SYSTEMS, INC.: SPAIN MQ-9 BLOCK 5 SYSTEM UCA",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_0034_9700_FA862015G4040_9700",
+      "agency": "Department of Defense",
+      "identifier": "0034",
+      "date": "2017-01-04",
+      "deadline": null,
+      "summary": "SPAIN MQ-9 BLOCK 5 SYSTEM UCA",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 82519337.93,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2026-12-30T05:19:19.607937+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2023-1271-0032",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4368,7 +4355,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-29T23:12:12.962779+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2024-2075-0005",
@@ -4392,7 +4379,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-29T23:12:12.962779+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2023-0115-0007",
@@ -4416,7 +4403,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-29T23:12:12.962779+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-0425-0003",
@@ -4587,17 +4574,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4611,17 +4598,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -4712,17 +4699,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16438-0001",
+      "id": "Regulations.gov:FAA-2026-16451-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Coastal Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
+      "title": "PA Drone Works LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16438",
+      "identifier": "FAA-2026-16451",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "Coastal Drone Services LLC - Petition",
+      "summary": "PA Drone Works LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4736,17 +4723,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16451-0001",
+      "id": "Regulations.gov:FAA-2026-16438-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "PA Drone Works LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
+      "title": "Coastal Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16451",
+      "identifier": "FAA-2026-16438",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "PA Drone Works LLC - Petition",
+      "summary": "Coastal Drone Services LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5129,30 +5116,6 @@
       },
       "first_seen": "2026-09-01T11:15:06.324377+00:00",
       "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-10895-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "California AG Drone system Inc - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-10895-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-10895",
-      "date": "2026-08-31",
-      "deadline": null,
-      "summary": "California AG Drone system Inc - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-11T08:57:53.412297+00:00",
-      "is_new": false
     }
   ],
   "sources": [
@@ -5165,8 +5128,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "42 kept",
-      "count": 42
+      "detail": "41 kept",
+      "count": 41
     },
     {
       "name": "FCC ECFS",
@@ -5200,26 +5163,26 @@
     }
   ],
   "stats": {
-    "total": 186,
-    "new": 8,
+    "total": 185,
+    "new": 6,
     "by_category": {
-      "regulatory": 110,
+      "regulatory": 109,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 148,
+      "air": 145,
       "supply-chain": 85,
       "spectrum": 20,
-      "defense": 7,
+      "defense": 6,
       "ground": 6,
       "maritime": 1
     },
     "by_source": {
       "FCC ECFS": 63,
       "USAspending": 60,
-      "Regulations.gov": 30,
+      "Regulations.gov": 29,
       "Federal Register": 17,
       "CourtListener": 12,
       "Congress.gov": 4
