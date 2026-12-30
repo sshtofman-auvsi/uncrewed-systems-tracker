@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T05:19:19.607937+00:00",
-  "generated_human": "2026-12-30 05:19 UTC",
+  "generated_at": "2026-12-30T13:47:19.895493+00:00",
+  "generated_human": "2026-12-30 13:47 UTC",
   "demo": false,
   "items": [
     {
@@ -839,7 +839,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -868,7 +868,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -897,7 +897,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -3173,7 +3173,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:SPE8EL26F1QF6",
@@ -3630,7 +3630,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:W58RGZ24C0031",
@@ -4225,7 +4225,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2023-1271-0032",
@@ -4574,17 +4574,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -4598,17 +4598,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4699,17 +4699,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16451-0001",
+      "id": "Regulations.gov:FAA-2026-16438-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "PA Drone Works LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
+      "title": "Coastal Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16451",
+      "identifier": "FAA-2026-16438",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "PA Drone Works LLC - Petition",
+      "summary": "Coastal Drone Services LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4723,17 +4723,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16438-0001",
+      "id": "Regulations.gov:FAA-2026-16451-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Coastal Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
+      "title": "PA Drone Works LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16438",
+      "identifier": "FAA-2026-16451",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "Coastal Drone Services LLC - Petition",
+      "summary": "PA Drone Works LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4819,6 +4819,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-16448-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Golden Prairie Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16448-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16448",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Golden Prairie Drone Services, LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": false
+    },
+    {
       "id": "Regulations.gov:FAA-2026-16436-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4854,30 +4878,6 @@
       "date": "2026-12-17",
       "deadline": null,
       "summary": "Precision AG Drone LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-17T21:52:14.352595+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-16448-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Golden Prairie Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16448-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-16448",
-      "date": "2026-12-17",
-      "deadline": null,
-      "summary": "Golden Prairie Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5164,7 +5164,7 @@
   ],
   "stats": {
     "total": 185,
-    "new": 6,
+    "new": 0,
     "by_category": {
       "regulatory": 109,
       "procurement": 60,
