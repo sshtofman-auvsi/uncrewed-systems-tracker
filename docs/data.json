@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T05:22:06.111308+00:00",
-  "generated_human": "2026-12-31 05:22 UTC",
+  "generated_at": "2026-12-31T13:59:13.627929+00:00",
+  "generated_human": "2026-12-31 13:59 UTC",
   "demo": false,
   "items": [
     {
@@ -839,7 +839,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-31T05:22:06.111308+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083324",
@@ -868,7 +868,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-31T05:22:06.111308+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083243",
@@ -897,7 +897,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-31T05:22:06.111308+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -3507,7 +3507,7 @@
         "award_type": "DEFINITIVE CONTRACT"
       },
       "first_seen": "2026-12-31T05:22:06.111308+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:FA865022F2611",
@@ -4334,6 +4334,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2026-17029-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "OAHE DRONE - Petition/Rulemaking",
+      "url": "https://www.regulations.gov/document/FAA-2026-17029-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-17029",
+      "date": "2026-12-31",
+      "deadline": null,
+      "summary": "OAHE DRONE - Petition/Rulemaking",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-31T13:59:13.627929+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2026-16864-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -5099,8 +5123,8 @@
     {
       "name": "Regulations.gov",
       "status": "ok",
-      "detail": "41 kept",
-      "count": 41
+      "detail": "42 kept",
+      "count": 42
     },
     {
       "name": "FCC ECFS",
@@ -5134,16 +5158,16 @@
     }
   ],
   "stats": {
-    "total": 184,
-    "new": 4,
+    "total": 185,
+    "new": 1,
     "by_category": {
-      "regulatory": 108,
+      "regulatory": 109,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 144,
+      "air": 145,
       "supply-chain": 85,
       "spectrum": 20,
       "defense": 6,
@@ -5153,7 +5177,7 @@
     "by_source": {
       "FCC ECFS": 63,
       "USAspending": 60,
-      "Regulations.gov": 29,
+      "Regulations.gov": 30,
       "Federal Register": 16,
       "CourtListener": 12,
       "Congress.gov": 4
