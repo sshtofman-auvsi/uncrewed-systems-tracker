@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T13:59:13.627929+00:00",
-  "generated_human": "2026-12-31 13:59 UTC",
+  "generated_at": "2026-12-31T23:14:49.184148+00:00",
+  "generated_human": "2026-12-31 23:14 UTC",
   "demo": false,
   "items": [
     {
@@ -813,70 +813,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083380",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-31T05:22:06.111308+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083324",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-31T05:22:06.111308+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083243",
+      "id": "FCC ECFS:26110083280",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -896,8 +838,66 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-31T05:22:06.111308+00:00",
-      "is_new": false
+      "first_seen": "2026-12-31T23:14:49.184148+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083263",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-31T23:14:49.184148+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083338",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-31T23:14:49.184148+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -4355,7 +4355,7 @@
       "watchlist": null,
       "extra": {},
       "first_seen": "2026-12-31T13:59:13.627929+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2026-16864-0001",
@@ -4598,17 +4598,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -4622,17 +4622,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5159,7 +5159,7 @@
   ],
   "stats": {
     "total": 185,
-    "new": 1,
+    "new": 3,
     "by_category": {
       "regulatory": 109,
       "procurement": 60,
