@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:20:48.915449+00:00",
-  "generated_human": "2026-12-30 23:20 UTC",
+  "generated_at": "2026-12-31T05:22:06.111308+00:00",
+  "generated_human": "2026-12-31 05:22 UTC",
   "demo": false,
   "items": [
     {
@@ -813,41 +813,12 @@
       "is_new": false
     },
     {
-      "id": "FCC ECFS:26110083280",
-      "source": "FCC ECFS",
-      "category": "regulatory",
-      "type": "Comment",
-      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083280/1",
-      "agency": "FCC",
-      "identifier": "FCC 26-74",
-      "date": "2026-10-22",
-      "deadline": null,
-      "summary": "",
-      "score": 80,
-      "domains": [
-        "air",
-        "spectrum",
-        "supply-chain"
-      ],
-      "matched_terms": [],
-      "watchlist": {
-        "key": "gn-26-74",
-        "label": "GN 26-74 (Unleashing American Drone Dominance)"
-      },
-      "extra": {
-        "proceeding": "26-74"
-      },
-      "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": false
-    },
-    {
-      "id": "FCC ECFS:26110083263",
+      "id": "FCC ECFS:26110083380",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director at CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083263/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083380/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -867,16 +838,16 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": false
+      "first_seen": "2026-12-31T05:22:06.111308+00:00",
+      "is_new": true
     },
     {
-      "id": "FCC ECFS:26110083338",
+      "id": "FCC ECFS:26110083324",
       "source": "FCC ECFS",
       "category": "regulatory",
       "type": "Comment",
       "title": "Kevin Mottus, Outreach Director CA Brain Tumor Assn.: COMMENT (FCC 26-74)",
-      "url": "https://www.fcc.gov/ecfs/document/26110083338/1",
+      "url": "https://www.fcc.gov/ecfs/document/26110083324/1",
       "agency": "FCC",
       "identifier": "FCC 26-74",
       "date": "2026-10-22",
@@ -896,8 +867,37 @@
       "extra": {
         "proceeding": "26-74"
       },
-      "first_seen": "2026-12-30T05:19:19.607937+00:00",
-      "is_new": false
+      "first_seen": "2026-12-31T05:22:06.111308+00:00",
+      "is_new": true
+    },
+    {
+      "id": "FCC ECFS:26110083243",
+      "source": "FCC ECFS",
+      "category": "regulatory",
+      "type": "Comment",
+      "title": "Kevin Mottus, Outreach Director at California Brain Tumor Association: COMMENT (FCC 26-74)",
+      "url": "https://www.fcc.gov/ecfs/document/26110083243/1",
+      "agency": "FCC",
+      "identifier": "FCC 26-74",
+      "date": "2026-10-22",
+      "deadline": null,
+      "summary": "",
+      "score": 80,
+      "domains": [
+        "air",
+        "spectrum",
+        "supply-chain"
+      ],
+      "matched_terms": [],
+      "watchlist": {
+        "key": "gn-26-74",
+        "label": "GN 26-74 (Unleashing American Drone Dominance)"
+      },
+      "extra": {
+        "proceeding": "26-74"
+      },
+      "first_seen": "2026-12-31T05:22:06.111308+00:00",
+      "is_new": true
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -3253,29 +3253,6 @@
       "is_new": false
     },
     {
-      "id": "USAspending:W58RGZ26FA026",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "SKYETON INC.: SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26FA026_9700_W58RGZ26G0084_9700",
-      "agency": "Department of Defense",
-      "identifier": "W58RGZ26FA026",
-      "date": "2026-09-04",
-      "deadline": null,
-      "summary": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 10640000.0,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-25T04:56:13.757390+00:00",
-      "is_new": false
-    },
-    {
       "id": "USAspending:FA868926FB011",
       "source": "USAspending",
       "category": "procurement",
@@ -3508,6 +3485,29 @@
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
       "is_new": false
+    },
+    {
+      "id": "USAspending:19AQMM26C0264",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "STREAM TECHNO LLC: INL DRONES AND GROUND CONTROL STATIONS",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26C0264_1900_-NONE-_-NONE-",
+      "agency": "Department of State",
+      "identifier": "19AQMM26C0264",
+      "date": "2026-02-19",
+      "deadline": null,
+      "summary": "INL DRONES AND GROUND CONTROL STATIONS",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 14994135.0,
+        "award_type": "DEFINITIVE CONTRACT"
+      },
+      "first_seen": "2026-12-31T05:22:06.111308+00:00",
+      "is_new": true
     },
     {
       "id": "USAspending:FA865022F2611",
@@ -4574,17 +4574,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4598,17 +4598,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -4819,30 +4819,6 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16448-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Golden Prairie Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16448-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-16448",
-      "date": "2026-12-17",
-      "deadline": null,
-      "summary": "Golden Prairie Drone Services, LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-17T21:52:14.352595+00:00",
-      "is_new": false
-    },
-    {
       "id": "Regulations.gov:FAA-2026-16436-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4878,6 +4854,30 @@
       "date": "2026-12-17",
       "deadline": null,
       "summary": "Precision AG Drone LLC - Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2026-12-17T21:52:14.352595+00:00",
+      "is_new": false
+    },
+    {
+      "id": "Regulations.gov:FAA-2026-16448-0001",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Golden Prairie Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16448-0001",
+      "agency": "FAA",
+      "identifier": "FAA-2026-16448",
+      "date": "2026-12-17",
+      "deadline": null,
+      "summary": "Golden Prairie Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5087,43 +5087,14 @@
       },
       "first_seen": "2026-09-11T10:46:04.082198+00:00",
       "is_new": false
-    },
-    {
-      "id": "Federal Register:2026-17776",
-      "source": "Federal Register",
-      "category": "regulatory",
-      "type": "Notice",
-      "title": "60-Day Notice of Proposed Information Collection: Information Collection Request (ICR) for the Drone Infrastructure Inspection Grant (DIIG) Program",
-      "url": "https://www.federalregister.gov/documents/2026/09/01/2026-17776/60-day-notice-of-proposed-information-collection-information-collection-request-icr-for-the-drone",
-      "agency": "Transportation Department, Transportation Statistics Bureau",
-      "identifier": "Docket No. DOT-OST-2026-3367",
-      "date": "2026-09-01",
-      "deadline": "2026-10-27",
-      "summary": "In accordance with the Paperwork Reduction Act of 1995, and its implementing regulations, the Office of the Assistant Secretary for Research and Technology (OST-R) invites the general public and all other interested entities to comment on a new information collection request associated with a new Federal Assistance program entitled \"2026 Drone Infrastructure Inspection Grant (DIIG) Program.\" This program was established under the FAA Reauthorization Act of 2024 to support government entities in deploying and enhancing highly automated drone systems for critical infrastructure safety inspection",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {
-        "comment_url": null,
-        "dockets": [
-          "Docket No. DOT-OST-2026-3367"
-        ]
-      },
-      "first_seen": "2026-09-01T11:15:06.324377+00:00",
-      "is_new": false
     }
   ],
   "sources": [
     {
       "name": "Federal Register",
       "status": "ok",
-      "detail": "18 kept",
-      "count": 18
+      "detail": "16 kept",
+      "count": 16
     },
     {
       "name": "Regulations.gov",
@@ -5163,16 +5134,16 @@
     }
   ],
   "stats": {
-    "total": 185,
-    "new": 0,
+    "total": 184,
+    "new": 4,
     "by_category": {
-      "regulatory": 109,
+      "regulatory": 108,
       "procurement": 60,
       "litigation": 12,
       "legislative": 4
     },
     "by_domain": {
-      "air": 145,
+      "air": 144,
       "supply-chain": 85,
       "spectrum": 20,
       "defense": 6,
@@ -5183,7 +5154,7 @@
       "FCC ECFS": 63,
       "USAspending": 60,
       "Regulations.gov": 29,
-      "Federal Register": 17,
+      "Federal Register": 16,
       "CourtListener": 12,
       "Congress.gov": 4
     }
