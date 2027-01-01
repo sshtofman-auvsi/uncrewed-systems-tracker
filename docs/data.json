@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T14:38:39.329948+00:00",
-  "generated_human": "2027-01-01 14:38 UTC",
+  "generated_at": "2027-01-01T23:19:29.177793+00:00",
+  "generated_human": "2027-01-01 23:19 UTC",
   "demo": false,
   "items": [
     {
@@ -2212,7 +2212,7 @@
         "docket_total_comments": 1669
       },
       "first_seen": "2027-01-01T14:38:39.329948+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "Regulations.gov:FAA-2025-1908-3964",
@@ -4334,6 +4334,30 @@
       "is_new": false
     },
     {
+      "id": "Regulations.gov:FAA-2024-1863-0008",
+      "source": "Regulations.gov",
+      "category": "regulatory",
+      "type": "Document",
+      "title": "Bayou Drone Services, LLC. -  Petition",
+      "url": "https://www.regulations.gov/document/FAA-2024-1863-0008",
+      "agency": "FAA",
+      "identifier": "FAA-2024-1863",
+      "date": "2027-01-01",
+      "deadline": null,
+      "summary": "Bayou Drone Services, LLC. -  Petition",
+      "score": 20,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "drone"
+      ],
+      "watchlist": null,
+      "extra": {},
+      "first_seen": "2027-01-01T23:19:29.177793+00:00",
+      "is_new": true
+    },
+    {
       "id": "Regulations.gov:FAA-2026-17029-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
@@ -4598,17 +4622,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -4622,17 +4646,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4878,30 +4902,6 @@
       "date": "2026-12-17",
       "deadline": null,
       "summary": "Precision AG Drone LLC - Petition",
-      "score": 20,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "drone"
-      ],
-      "watchlist": null,
-      "extra": {},
-      "first_seen": "2026-12-17T21:52:14.352595+00:00",
-      "is_new": false
-    },
-    {
-      "id": "Regulations.gov:FAA-2026-16448-0001",
-      "source": "Regulations.gov",
-      "category": "regulatory",
-      "type": "Document",
-      "title": "Golden Prairie Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16448-0001",
-      "agency": "FAA",
-      "identifier": "FAA-2026-16448",
-      "date": "2026-12-17",
-      "deadline": null,
-      "summary": "Golden Prairie Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
