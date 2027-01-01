@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T23:14:49.184148+00:00",
-  "generated_human": "2026-12-31 23:14 UTC",
+  "generated_at": "2027-01-01T05:43:57.738670+00:00",
+  "generated_human": "2027-01-01 05:43 UTC",
   "demo": false,
   "items": [
     {
@@ -839,7 +839,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-31T23:14:49.184148+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083263",
@@ -868,7 +868,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-31T23:14:49.184148+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083338",
@@ -897,7 +897,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2026-12-31T23:14:49.184148+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -3253,6 +3253,29 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W58RGZ26FA026",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "SKYETON INC.: SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26FA026_9700_W58RGZ26G0084_9700",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ26FA026",
+      "date": "2026-09-04",
+      "deadline": null,
+      "summary": "SKYETRON RAYBIRD, STROMBIRD, ALTICAM PAYLOAD W/ LRF, QUAD REMORA FPV STRIKE DRONES (MOQ), TRAINING PACKAGE, AND TEST FSR SUPPORT",
+      "score": 30,
+      "domains": [],
+      "matched_terms": [],
+      "watchlist": null,
+      "extra": {
+        "amount": 10640000.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2027-01-01T05:43:57.738670+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:FA868926FB011",
       "source": "USAspending",
       "category": "procurement",
@@ -3368,6 +3391,33 @@
       "is_new": false
     },
     {
+      "id": "USAspending:W58RGZ26F0365",
+      "source": "USAspending",
+      "category": "procurement",
+      "type": "Award",
+      "title": "AEVEX AEROSPACE, LLC: UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W58RGZ26F0365_9700_W58RGZ26G0046_9700",
+      "agency": "Department of Defense",
+      "identifier": "W58RGZ26F0365",
+      "date": "2026-07-27",
+      "deadline": null,
+      "summary": "UAS PROJECT OFFICE, LAUNCHED EFFECTS HAS A REQUIREMENT TO PURCHASE DRONES.",
+      "score": 30,
+      "domains": [
+        "air"
+      ],
+      "matched_terms": [
+        "uas"
+      ],
+      "watchlist": null,
+      "extra": {
+        "amount": 10339776.0,
+        "award_type": "DELIVERY ORDER"
+      },
+      "first_seen": "2027-01-01T05:43:57.738670+00:00",
+      "is_new": true
+    },
+    {
       "id": "USAspending:W58RGZ26F0359",
       "source": "USAspending",
       "category": "procurement",
@@ -3392,29 +3442,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-12-19T11:36:49.315054+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:FA480326F0037",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "KRAUS HAMDANI AEROSPACE, INC.: FY26-CTDO-17-20260511-K1000 TO4 - ART 60506132525/60430111635 - 11 MAY 26 - 9 MAY 27 EST $1.855M 3080",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA480326F0037_9700_FA480326D0001_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA480326F0037",
-      "date": "2026-06-29",
-      "deadline": null,
-      "summary": "FY26-CTDO-17-20260511-K1000 TO4 - ART 60506132525/60430111635 - 11 MAY 26 - 9 MAY 27 EST $1.855M 3080",
-      "score": 30,
-      "domains": [],
-      "matched_terms": [],
-      "watchlist": null,
-      "extra": {
-        "amount": 18811293.7,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
     },
     {
@@ -3557,33 +3584,6 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2026-11-16T15:02:00.576370+00:00",
-      "is_new": false
-    },
-    {
-      "id": "USAspending:FA862926FB002",
-      "source": "USAspending",
-      "category": "procurement",
-      "type": "Award",
-      "title": "AEROVIRONMENT, INC: SUAS HURRICANE DRONES",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA862926FB002_9700_FA862926DB001_9700",
-      "agency": "Department of Defense",
-      "identifier": "FA862926FB002",
-      "date": "2025-10-03",
-      "deadline": null,
-      "summary": "SUAS HURRICANE DRONES",
-      "score": 30,
-      "domains": [
-        "air"
-      ],
-      "matched_terms": [
-        "suas"
-      ],
-      "watchlist": null,
-      "extra": {
-        "amount": 49261281.69,
-        "award_type": "DELIVERY ORDER"
-      },
-      "first_seen": "2026-12-03T06:28:07.324967+00:00",
       "is_new": false
     },
     {
@@ -4598,17 +4598,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-2735-0134",
+      "id": "Regulations.gov:FAA-2025-0320-0003",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Drone Research Lab, LLC - Letter of Intent",
-      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
+      "title": "South Alabama Drone Services, LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
       "agency": "FAA",
-      "identifier": "FAA-2026-2735",
+      "identifier": "FAA-2025-0320",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "Drone Research Lab, LLC - Letter of Intent",
+      "summary": "South Alabama Drone Services, LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4622,17 +4622,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2025-0320-0003",
+      "id": "Regulations.gov:FAA-2026-2735-0134",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "South Alabama Drone Services, LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2025-0320-0003",
+      "title": "Drone Research Lab, LLC - Letter of Intent",
+      "url": "https://www.regulations.gov/document/FAA-2026-2735-0134",
       "agency": "FAA",
-      "identifier": "FAA-2025-0320",
+      "identifier": "FAA-2026-2735",
       "date": "2026-12-21",
       "deadline": null,
-      "summary": "South Alabama Drone Services, LLC - Petition",
+      "summary": "Drone Research Lab, LLC - Letter of Intent",
       "score": 20,
       "domains": [
         "air"
@@ -5159,7 +5159,7 @@
   ],
   "stats": {
     "total": 185,
-    "new": 3,
+    "new": 2,
     "by_category": {
       "regulatory": 109,
       "procurement": 60,
