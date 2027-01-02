@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-02T05:10:08.394094+00:00",
-  "generated_human": "2027-01-02 05:10 UTC",
+  "generated_at": "2027-01-02T13:10:36.798971+00:00",
+  "generated_human": "2027-01-02 13:10 UTC",
   "demo": false,
   "items": [
     {
@@ -839,7 +839,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2027-01-02T05:10:08.394094+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083324",
@@ -868,7 +868,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2027-01-02T05:10:08.394094+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110083243",
@@ -897,7 +897,7 @@
         "proceeding": "26-74"
       },
       "first_seen": "2027-01-02T05:10:08.394094+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "FCC ECFS:26110081760",
@@ -3196,7 +3196,7 @@
         "award_type": "DELIVERY ORDER"
       },
       "first_seen": "2027-01-02T05:10:08.394094+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "USAspending:SPE8EL26F1QF6",
@@ -4747,17 +4747,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16438-0001",
+      "id": "Regulations.gov:FAA-2026-16451-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "Coastal Drone Services LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
+      "title": "PA Drone Works LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16438",
+      "identifier": "FAA-2026-16451",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "Coastal Drone Services LLC - Petition",
+      "summary": "PA Drone Works LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -4771,17 +4771,17 @@
       "is_new": false
     },
     {
-      "id": "Regulations.gov:FAA-2026-16451-0001",
+      "id": "Regulations.gov:FAA-2026-16438-0001",
       "source": "Regulations.gov",
       "category": "regulatory",
       "type": "Document",
-      "title": "PA Drone Works LLC - Petition",
-      "url": "https://www.regulations.gov/document/FAA-2026-16451-0001",
+      "title": "Coastal Drone Services LLC - Petition",
+      "url": "https://www.regulations.gov/document/FAA-2026-16438-0001",
       "agency": "FAA",
-      "identifier": "FAA-2026-16451",
+      "identifier": "FAA-2026-16438",
       "date": "2026-12-17",
       "deadline": null,
-      "summary": "PA Drone Works LLC - Petition",
+      "summary": "Coastal Drone Services LLC - Petition",
       "score": 20,
       "domains": [
         "air"
@@ -5159,7 +5159,7 @@
   ],
   "stats": {
     "total": 185,
-    "new": 4,
+    "new": 0,
     "by_category": {
       "regulatory": 109,
       "procurement": 60,
